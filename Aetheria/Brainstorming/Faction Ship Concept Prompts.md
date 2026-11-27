@@ -15,12 +15,28 @@ The pipeline is image model, then Tripo3D, then cleanup, then game. A prompt suc
 3. **Thick, closed, symmetric.** Fins, blades, vanes and sponsons read as thick slabs with rounded edges. Nothing is wire-thin. Make the hull mirror-symmetric about its long axis so Tripo can infer the hidden side. Put any deliberate asymmetry on the side facing the camera.
 4. **Few counts, few colours, each tied to a place.** Keep counts to four or fewer and give each one a location. Use three or four colour zones, each assigned to a named part.
 5. **Say what to show.** A negated noun primes the very thing it negates. Write "one continuous cast body", not "not a train of modules". Keep the frame clause positive too.
-6. **Matte and opaque.** Transparent sections, chrome, mirror gloss, iridescence and glowing seams confuse Tripo's surface reading. Show contained water or light through small opaque ports and painted bands.
+6. **Matte and opaque (an observation of Tripo in the October 2026 runs, to re-test against current Tripo; not a standing ban).** In those runs transparent sections, chrome, mirror gloss, iridescence and glowing seams confused Tripo's surface reading. When a hull must go to Tripo before the re-test, show contained water or light through small opaque ports and painted bands. The glossy Flux renders of the Nibu bench are the re-test material (operator, 2026-11-27).
 7. **Geometry, not adjectives.** Words like "authoritative", "protective" and "measured" draw nothing. Turn each quality into a shape, a material or a placement.
 8. **Frame.** End every prompt with the standard frame clause below. Generate at the image model's highest resolution; Tripo's guidance recommends about 2048 px.
 9. **Extra views, only if they match.** Tripo accepts up to four views (front, left, right, back). Use them for asymmetric hulls, but only when the image model produces views that actually agree with each other.
+10. **The subject noun is the spacecraft.** An object noun that names the subject's own class ("yacht", "private jet") replaces the ship instead of lending it a layout; rule 1 borrows an object's anatomy for a spacecraft that stays a spacecraft. Reference objects lend properties, never identity. Nautical part words (bow, stern, deck) are fine. Scale comes from contents (windows, decks, rooms), not from a comparison object. Evidence from the Nibu bench, 2026-11-27: the "perfume bottle" prompt rendered a perfume bottle, the yacht round read as boats, and the prompt upsampler set "space yacht" on open water. The check is the caption preview (`raven-image --caption-only`), which shows the upsampler's text before a render is spent.
 
 **Standard frame clause:** One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows; matte finishes throughout.
+
+### Structural screen
+
+The Concept Mill's bench driver (`scripts/concept-mill/bench.mjs screen`) grades each render with a small local vision model, using the block below as its prompt. The checks are rules 1-3 (closed, symmetric, attached, solid), self-consistent perspective, and rule 10 (reads as a spacecraft). A render is graded `pass` when every check is true, `fail` when "spacecraft" is false or three or more checks are false, and `doubt` otherwise. The grade ranks and annotates; it never hides or filters a render, a row or a round. An operator's override of a grade is recorded beside the model's and is the evidence for revising this rubric; a revised rubric re-screens every round.
+
+```
+You are grading one concept render of a single spacecraft for rebuilding into a 3D model from this one view. Answer each check with true or false.
+closed: the hull is one closed mass, with no through-gaps, arches, rings or bridges you can see through.
+symmetric: the hull looks mirror-symmetric about its long axis.
+attached: every fin, blade, wing, sponson and pod joins the hull with a wide base, not a thin strut.
+solid: fins, blades and vanes are thick slabs; nothing is wire-thin or lattice.
+perspective: the view is one self-consistent three-quarter view, with no extreme lens distortion.
+spacecraft: the subject reads as a spacecraft, not a boat, car, aircraft, bottle or other object, and floats clear of water, ground and landing gear.
+Reply with one JSON object and nothing else: {"closed": true, "symmetric": true, "attached": true, "solid": true, "perspective": true, "spacecraft": true, "reason": "one short sentence naming the failed checks"}
+```
 
 **Audit of the remaining prompts against these guidelines:**
 
