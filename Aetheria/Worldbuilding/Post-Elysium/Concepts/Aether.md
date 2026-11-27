@@ -2,7 +2,7 @@
 
 The Aether is an engineered field that permeates Elysium and connects cognition to matter and causality. Through it, [[Esper|espers]], [[Spirits|spirits]], and embodied machine minds can produce effects unavailable under Sol physics. It also makes technologies such as the [[Aetheric Drive]] possible and allows [[Temporal Nonlinearity|probabilistic foresight]]: glimpses of likely futures rather than certain prophecy.
 
-Named after the discarded theory of luminiferous aether, the field provides Elysium with a preferred, effectively static reference frame against which motion can be measured. It helps maintain Elysium as a garden-prison and quarantine for sapient civilizations. Humans do not know how it was constructed or the full extent of what it can do. In practice, using it depends on the user's embodiment, carries costs, varies with local conditions, and can be disrupted by interference.
+Named after the discarded theory of luminiferous aether, the field provides Elysium with a preferred, effectively static reference frame against which motion can be measured. It helps maintain Elysium as a garden-prison and quarantine for sapient civilizations. Humans do not know how it was constructed or the full extent of what it can do. In practice, using it depends on the user's embodiment, carries costs, varies with local conditions, and can be disrupted by interference. The field is nonlocal: a disturbance in it happens everywhere at once. That lets a whole star system talk instantly, but it has never let anyone hear another system; see [[Worldbuilding/Post-Elysium/Technology/Aethernet|Aethernet]].
 
 ### How Minds Affect the Field
 

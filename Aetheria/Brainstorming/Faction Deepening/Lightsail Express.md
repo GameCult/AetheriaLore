@@ -18,7 +18,7 @@ So the faction's logic is: **the promise outlived the ability to keep it, and th
 
 ### Day to Day and Under Pressure
 
-Lightsail life is the cab. Drivers live in it for months, decorate it, cook in it and talk on **the Line**, the drivers' own radio net, which runs alongside Dispatch and is more trusted than it. Every rumor in Aetheria passes over the Line within a week.
+Lightsail life is the cab. Drivers live in it for months, decorate it, cook in it and talk on **the Line**, the drivers' own net, which runs alongside Dispatch and is more trusted than it. Inside a system the Line is radio. Between systems it is whatever the last cab through the gate remembers, traded in the beacon queue while drivers wait their turn to jump. Every rumor in Aetheria passes over the Line within a week.
 
 Under pressure a driver runs straight for the next station and talks the whole way: to Dispatch, to the Line, to the attacker, to the load. Drivers who survive a raid describe it as a conversation.
 

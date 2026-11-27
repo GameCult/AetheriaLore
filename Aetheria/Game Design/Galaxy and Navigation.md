@@ -33,6 +33,8 @@ Every displayed claim needs provenance. Route knowledge falls into four useful s
 
 The interface should expose source, age, and confidence without pretending confidence is truth. A patrol bulletin, insurer warning, crew report, market quote, faction map, and private sensor pass may disagree for material reasons.
 
+Nothing travels between systems faster than a ship (see [[Worldbuilding/Post-Elysium/Technology/Aethernet|Aethernet]]). Every claim about a distant place arrived in someone's hold, so it is at least as old as the trip that brought it, and the interface should show that age.
+
 ## Navigation Loop
 
 The player identifies a destination or obligation, compares plausible routes, inspects what is known and missing, then commits fuel, time, cargo exposure, credentials, or other capacity. New evidence may justify rerouting, pressing on, hiding, seeking confirmation, abandoning cargo, or accepting a worse arrival window.

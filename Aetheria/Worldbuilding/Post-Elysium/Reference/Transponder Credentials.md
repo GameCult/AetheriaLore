@@ -28,6 +28,8 @@ Running dark is not a better option. A drone or ship broadcasting no valid crede
 
 Every credential that fires on someone collects reports. Victims, witnesses, ports and insurers file them, and registrars act on them through the Compact. A credential used for piracy is surcharged, restricted and eventually revoked. The ship behind it can no longer dock or insure itself under that identity.
 
+That only happens where the news has arrived. Reports and revocations travel through the gates in sealed dispatches like everything else (see [[Worldbuilding/Post-Elysium/Technology/Aethernet|Aethernet]]), so a burned credential stays clean in the next system over until a courier catches up. Crews flying a burned key know roughly how far ahead of their reputation they are, and plan their routes to stay there.
+
 A laundered credential is therefore a consumable, and a valuable one. Crews spend them on operations and then discard them. A stolen key from a clean, well-insured hull is worth real money, and taking one is a reason to board a ship instead of destroying it. That makes crews that fly clean credentials into targets for theft. The ships they deal with rarely learn that until a report comes back naming a hull that was in dock at the time.
 
 ## Valid but Incoherent
