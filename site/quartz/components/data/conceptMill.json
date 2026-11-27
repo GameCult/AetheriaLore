@@ -1308,7 +1308,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-pearl-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft about thirty metres long, glossy pearl-white hull of long flowing curves, layered sweeping side panels like hypercar fenders, a long band of smoked lounge windows along each flank, dark graphite machinery glimpsed through a few deliberate vents, twin rear thruster nozzles, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 160911519233544 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 160911519233544 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:32:15.852Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1324,7 +1324,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-pearl-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft about thirty metres long, glossy pearl-white hull of long flowing curves, layered sweeping side panels like hypercar fenders, a long band of smoked lounge windows along each flank, dark graphite machinery glimpsed through a few deliberate vents, twin rear thruster nozzles, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 196616808863419 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 196616808863419 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:32:15.898Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1364,7 +1364,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-teardrop-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A compact luxury spacecraft shaped like a stretched teardrop, deep sculpted scoops flowing from bow to stern, glossy white bodywork over a dark carbon keel, a panoramic glass lounge at the bow, rows of cabin portholes, recessed thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 60364541346620 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 60364541346620 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:32:40.975Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1380,7 +1380,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-teardrop-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A compact luxury spacecraft shaped like a stretched teardrop, deep sculpted scoops flowing from bow to stern, glossy white bodywork over a dark carbon keel, a panoramic glass lounge at the bow, rows of cabin portholes, recessed thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 190716972501918 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 190716972501918 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:33:06.109Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1420,7 +1420,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-blade-wedge-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A sharp wedge-shaped luxury spacecraft, faceted bow sweeping back into muscular rear haunches, layered aero blades along the flanks, gloss white with exposed carbon inserts, slit windows of a full living deck, four thrusters set in a low rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 58984681123191 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 58984681123191 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:33:31.533Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -1436,7 +1436,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-blade-wedge-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A sharp wedge-shaped luxury spacecraft, faceted bow sweeping back into muscular rear haunches, layered aero blades along the flanks, gloss white with exposed carbon inserts, slit windows of a full living deck, four thrusters set in a low rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 97696836889757 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 97696836889757 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:33:31.627Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1476,7 +1476,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-haunches-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft with pronounced rear haunches over its engines, a narrow waist and a wide stern, flowing hull panels overlapping like scales, gloss ivory paint, a black glass bridge set far forward, a long skylight over the main cabin, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 218776251018012 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 218776251018012 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:33:56.531Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1492,7 +1492,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-haunches-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft with pronounced rear haunches over its engines, a narrow waist and a wide stern, flowing hull panels overlapping like scales, gloss ivory paint, a black glass bridge set far forward, a long skylight over the main cabin, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 253716333830623 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 253716333830623 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:33:56.464Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1532,7 +1532,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-two-decks-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A luxury spacecraft with two decks under one flowing glossy white shell, an upper observation lounge with wraparound glass and a lower sleeping deck with a strip of windows, sweeping supercar panels, thrusters tucked under the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 214998318415542 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 214998318415542 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:34:57.297Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1548,7 +1548,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-two-decks-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A luxury spacecraft with two decks under one flowing glossy white shell, an upper observation lounge with wraparound glass and a lower sleeping deck with a strip of windows, sweeping supercar panels, thrusters tucked under the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 253640384448862 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 253640384448862 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:34:57.062Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1588,7 +1588,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-split-hull-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft whose hull divides into two sweeping side pods joined by a sculpted glass bridge lounge, flowing curves, gloss white over gunmetal, air gaps between panels revealing pipes and actuators, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 27634046517185 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 27634046517185 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:35:21.783Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -1604,7 +1604,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-split-hull-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft whose hull divides into two sweeping side pods joined by a sculpted glass bridge lounge, flowing curves, gloss white over gunmetal, air gaps between panels revealing pipes and actuators, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 102182021712999 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 102182021712999 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:35:21.831Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -1644,7 +1644,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-long-bow-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A sleek luxury spacecraft with a seamless monocoque hull, a long low bow, cab-forward bridge glass, a sweeping shoulder line from bow to stern, carbon splitter fins, small precise thrusters, a discreet boarding ramp, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 9507401597064 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 9507401597064 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:35:45.727Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1660,7 +1660,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-long-bow-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A sleek luxury spacecraft with a seamless monocoque hull, a long low bow, cab-forward bridge glass, a sweeping shoulder line from bow to stern, carbon splitter fins, small precise thrusters, a discreet boarding ramp, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 75678981107135 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 75678981107135 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:36:10.938Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1700,7 +1700,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-reactor-under-glass-1.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft with a glass engine cover over its stern showing a polished reactor and coiled conduits like a mid-engine supercar, flowing white hull wrapping a full living cabin with long windows, low wide stance, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 104560847249241 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 104560847249241 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:36:36.560Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1716,7 +1716,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-reactor-under-glass-2.txt",
      "hypothesis": "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.",
      "promptText": "A small luxury spacecraft with a glass engine cover over its stern showing a polished reactor and coiled conduits like a mid-engine supercar, flowing white hull wrapping a full living cabin with long windows, low wide stance, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 203847923112001 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 203847923112001 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:36:36.611Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1756,7 +1756,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-triple-fender-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with three layers of overlapping sweeping fender panels down each side, each layer peeling away from the hull to show dark machinery beneath, glossy white, low wide stance, a long band of cabin glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 176871163510917 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 176871163510917 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:37:00.039Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -1772,7 +1772,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-triple-fender-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with three layers of overlapping sweeping fender panels down each side, each layer peeling away from the hull to show dark machinery beneath, glossy white, low wide stance, a long band of cabin glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 279675635658704 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 279675635658704 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:37:23.570Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1812,7 +1812,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-blade-forest-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft covered in dozens of thin aerodynamic blades fanning back along its flanks and stern, glossy white blades over a black carbon core, sharp bow, glowing thruster cluster in a deep rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 116837403022657 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 116837403022657 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:37:47.230Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1828,7 +1828,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-blade-forest-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft covered in dozens of thin aerodynamic blades fanning back along its flanks and stern, glossy white blades over a black carbon core, sharp bow, glowing thruster cluster in a deep rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 278763930799865 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 278763930799865 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:37:47.291Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1868,7 +1868,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-all-diffuser-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A small luxury spacecraft whose entire stern is a sculpted diffuser of vertical fins with six thruster nozzles between them, flowing white hull forward with a glass lounge, aggressive and wide, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 145274485123470 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 145274485123470 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:38:33.816Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -1884,7 +1884,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-all-diffuser-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A small luxury spacecraft whose entire stern is a sculpted diffuser of vertical fins with six thruster nozzles between them, flowing white hull forward with a glass lounge, aggressive and wide, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 266504866592016 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 266504866592016 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:38:33.742Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -1924,7 +1924,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-offset-bridge-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "An asymmetric luxury spacecraft with the bridge offset to one side like a racing car driver pod, the flowing hull sweeping around it, glossy white, a long cabin skylight on the other side, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 221745488661492 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 221745488661492 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:38:56.565Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1940,7 +1940,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-offset-bridge-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "An asymmetric luxury spacecraft with the bridge offset to one side like a racing car driver pod, the flowing hull sweeping around it, glossy white, a long cabin skylight on the other side, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 247978740821763 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 247978740821763 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:38:56.614Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1980,7 +1980,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-stretched-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A very long and low luxury spacecraft, needle bow, hull four times longer than wide, flowing panels pulled back as if in motion, gloss pearl paint, a continuous ribbon of cabin windows, thrusters stacked at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 5451567548757 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 5451567548757 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:39:19.371Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -1996,7 +1996,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-stretched-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A very long and low luxury spacecraft, needle bow, hull four times longer than wide, flowing panels pulled back as if in motion, gloss pearl paint, a continuous ribbon of cabin windows, thrusters stacked at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 95555121158082 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 95555121158082 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:39:41.709Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2036,7 +2036,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-shark-gills-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with rows of deep curved gill vents along each flank glowing faintly from within, flowing white hull, pronounced haunches, black bridge glass, a skylight over the main suite, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 27373594056938 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 27373594056938 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:40:04.408Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2052,7 +2052,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-shark-gills-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with rows of deep curved gill vents along each flank glowing faintly from within, flowing white hull, pronounced haunches, black bridge glass, a skylight over the main suite, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 106767566261792 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 106767566261792 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:40:28.135Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2092,7 +2092,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-carbon-jewel-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A small luxury spacecraft built like a jewel-cut hypercar, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 63809889967263 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 63809889967263 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:41:12.927Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -2108,7 +2108,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-carbon-jewel-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A small luxury spacecraft built like a jewel-cut hypercar, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 112617394951152 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 112617394951152 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:40:50.118Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2148,7 +2148,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-spoiler-crown-1.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with a huge swan-neck spoiler wing arching over its stern, flowing white hull, sculpted side intakes, the wing struts carrying thrusters, a sun deck under glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 73626063431613 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 73626063431613 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:41:56.497Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -2164,7 +2164,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-spoiler-crown-2.txt",
      "hypothesis": "Push the supercar language past anything that could drive on a road, at yacht scale.",
      "promptText": "A luxury spacecraft with a huge swan-neck spoiler wing arching over its stern, flowing white hull, sculpted side intakes, the wing struts carrying thrusters, a sun deck under glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 251636788375400 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 251636788375400 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:42:21.261Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -2204,7 +2204,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-glass-belly-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A small luxury spacecraft with its lounge and bedroom visible through a curved glass belly, warm light inside, flowing white luxury hull above, sweeping panels, discreet thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 71173242538535 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 71173242538535 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:43:05.852Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2220,7 +2220,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-glass-belly-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A small luxury spacecraft with its lounge and bedroom visible through a curved glass belly, warm light inside, flowing white luxury hull above, sweeping panels, discreet thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 270154011125091 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 270154011125091 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:43:27.515Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -2260,7 +2260,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-seam-glow-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A luxury spacecraft with soft warm light glowing through the seams between its curved hull panels and through privacy-tinted cabin windows, glossy white hull, elegant and inviting, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 12957553510182 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 12957553510182 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:44:31.446Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2276,7 +2276,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-seam-glow-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A luxury spacecraft with soft warm light glowing through the seams between its curved hull panels and through privacy-tinted cabin windows, glossy white hull, elegant and inviting, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 243891969251110 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 243891969251110 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:44:10.236Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2316,7 +2316,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-filigree-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A hyper-luxury spacecraft with fine engraved filigree inlays on its glossy white hull panels, champagne-gold trim along the creases, smoked cabin glass, a bedroom skylight, slim thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 139305147340745 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 139305147340745 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:45:15.854Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2332,7 +2332,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-filigree-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A hyper-luxury spacecraft with fine engraved filigree inlays on its glossy white hull panels, champagne-gold trim along the creases, smoked cabin glass, a bedroom skylight, slim thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 187259878457079 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 187259878457079 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:45:13.166Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2372,7 +2372,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-eyelids-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A small luxury spacecraft with a soft-glowing sensor band across its bow shaded by curved panels like eyelids, giving it a gentle attentive face, flowing white hull, long cabin windows behind, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 5911876206056 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 5911876206056 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:45:57.472Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2388,7 +2388,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-eyelids-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A small luxury spacecraft with a soft-glowing sensor band across its bow shaded by curved panels like eyelids, giving it a gentle attentive face, flowing white hull, long cabin windows behind, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 97088429192082 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 97088429192082 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:46:18.257Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2428,7 +2428,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-docking-collar-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "An elegant luxury spacecraft with a polished docking collar ring on its dorsal spine, framed by flowing white hull panels, built to ride docked to a larger ship like a guest suite, cabin windows along both sides, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 122672287054353 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 122672287054353 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:46:59.738Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2444,7 +2444,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-docking-collar-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "An elegant luxury spacecraft with a polished docking collar ring on its dorsal spine, framed by flowing white hull panels, built to ride docked to a larger ship like a guest suite, cabin windows along both sides, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 210518709306324 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 210518709306324 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:46:59.783Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2484,7 +2484,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-observation-suite-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A luxury spacecraft whose stern opens into a bubble observation suite with a large bed facing the stars, flowing white hull cradling it, short wings, twin thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 96907595403011 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 96907595403011 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:48:00.885Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2500,7 +2500,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-observation-suite-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A luxury spacecraft whose stern opens into a bubble observation suite with a large bed facing the stars, flowing white hull cradling it, short wings, twin thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 176529202540878 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 176529202540878 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:47:40.607Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -2540,7 +2540,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-private-and-secure-1.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A discreet hyper-luxury spacecraft, flowing glossy white hull with privacy-tinted windows, flush-fitting armoured shutters ready to close over the cabin glass, concealed sensor blisters, no visible markings, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 201291800896082 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 201291800896082 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:48:41.664Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2556,7 +2556,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-private-and-secure-2.txt",
      "hypothesis": "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.",
      "promptText": "A discreet hyper-luxury spacecraft, flowing glossy white hull with privacy-tinted windows, flush-fitting armoured shutters ready to close over the cabin glass, concealed sensor blisters, no visible markings, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 208357741583961 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 208357741583961 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:48:41.729Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2596,7 +2596,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-primer-panel-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A small luxury spacecraft with flowing glossy white curves, one hull panel replaced with a crude flat panel in raw grey primer, mismatched bolts, the original sweeping lines interrupted, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 26793468248278 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 26793468248278 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:49:22.274Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2612,7 +2612,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-primer-panel-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A small luxury spacecraft with flowing glossy white curves, one hull panel replaced with a crude flat panel in raw grey primer, mismatched bolts, the original sweeping lines interrupted, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 131431155618634 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 131431155618634 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:49:41.767Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2652,7 +2652,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-industrial-collar-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "An elegant luxury spacecraft with a heavy industrial docking collar bolted onto its graceful dorsal spine, thick cables strapped along the hull, glossy white paint scuffed around the new hardware, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 62316859617712 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 62316859617712 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:50:21.208Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2668,7 +2668,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-industrial-collar-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "An elegant luxury spacecraft with a heavy industrial docking collar bolted onto its graceful dorsal spine, thick cables strapped along the hull, glossy white paint scuffed around the new hardware, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 93132339650107 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 93132339650107 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:50:21.360Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2708,7 +2708,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-welded-armour-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft with flowing white curves partly covered by crude welded armour plates, rough weld seams across the sculpted panels, cabin windows plated over with steel, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 172568079750675 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 172568079750675 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:51:02.119Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2724,7 +2724,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-welded-armour-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft with flowing white curves partly covered by crude welded armour plates, rough weld seams across the sculpted panels, cabin windows plated over with steel, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 271088117579110 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 271088117579110 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:51:21.588Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2764,7 +2764,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-wrong-thruster-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A sleek luxury spacecraft with one of its elegant thrusters replaced by a blocky industrial thruster from another maker, mismatched colours, flowing hull otherwise intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 57081285274316 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 57081285274316 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:51:59.723Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -2780,7 +2780,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-wrong-thruster-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A sleek luxury spacecraft with one of its elegant thrusters replaced by a blocky industrial thruster from another maker, mismatched colours, flowing hull otherwise intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 183780327752483 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 183780327752483 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:52:18.890Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2820,7 +2820,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-claim-stencils-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A small luxury spacecraft with salvage-claim stencils and registry numbers painted over its glossy curves, paint scraped where older markings were removed, flowing panels, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 114694262204849 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 114694262204849 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:52:56.136Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2836,7 +2836,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-claim-stencils-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A small luxury spacecraft with salvage-claim stencils and registry numbers painted over its glossy curves, paint scraped where older markings were removed, flowing panels, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 168379782640407 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 168379782640407 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:52:56.196Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2876,7 +2876,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cable-runs-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft with bundles of external cables and pipes strapped along its flowing white hull by later crews, a crude sensor mast added on top, the original sculpted lines still visible, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 99946281084660 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 99946281084660 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:53:51.391Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -2892,7 +2892,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cable-runs-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft with bundles of external cables and pipes strapped along its flowing white hull by later crews, a crude sensor mast added on top, the original sculpted lines still visible, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 233826468618431 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 233826468618431 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:53:51.508Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2932,7 +2932,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-patchwork-1.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft repaired many times, panels in three shades of white and grey, some original glossy curved panels and some flat replacements, riveted patches, worn but elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 66119302596920 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 66119302596920 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:54:45.915Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2948,7 +2948,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-patchwork-2.txt",
      "hypothesis": "Centuries of owners: refits, repairs and claims layered over the original elegance.",
      "promptText": "A luxury spacecraft repaired many times, panels in three shades of white and grey, some original glossy curved panels and some flat replacements, riveted patches, worn but elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 66548889810477 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 66548889810477 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:54:27.999Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -2988,7 +2988,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-gleam-within-1.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A derelict luxury spacecraft with faded cracked white paint and pitted flowing panels, but pristine gleaming high-tech machinery visible through its openings and broken windows, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 49889732151878 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 49889732151878 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:55:21.729Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3004,7 +3004,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-gleam-within-2.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A derelict luxury spacecraft with faded cracked white paint and pitted flowing panels, but pristine gleaming high-tech machinery visible through its openings and broken windows, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 213707144589191 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 213707144589191 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:55:21.846Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3044,7 +3044,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-yellowed-pearl-1.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "An old luxury spacecraft whose pearl paint has yellowed and flaked, several hull panels missing to expose immaculate polished mechanisms underneath, flowing curves still graceful, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 54033209168622 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 54033209168622 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:56:14.287Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3060,7 +3060,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-yellowed-pearl-2.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "An old luxury spacecraft whose pearl paint has yellowed and flaked, several hull panels missing to expose immaculate polished mechanisms underneath, flowing curves still graceful, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 227254652365219 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 227254652365219 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:55:56.791Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3100,7 +3100,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cracked-glass-1.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "An abandoned luxury spacecraft with its lounge glass cracked and patched with metal plates, dented flowing white hull, a thruster bell scorched dark, sculpted lines intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 104899118673072 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 104899118673072 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:56:48.714Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -3116,7 +3116,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cracked-glass-2.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "An abandoned luxury spacecraft with its lounge glass cracked and patched with metal plates, dented flowing white hull, a thruster bell scorched dark, sculpted lines intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 166300986080837 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 166300986080837 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:57:05.896Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -3156,7 +3156,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-half-restored-1.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A small luxury spacecraft half restored: one side glossy white with flowing sculpted panels and clean cabin glass, the other side bare frame and exposed machinery, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 83192286724645 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 83192286724645 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:57:39.854Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3172,7 +3172,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-half-restored-2.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A small luxury spacecraft half restored: one side glossy white with flowing sculpted panels and clean cabin glass, the other side bare frame and exposed machinery, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 211117277208939 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 211117277208939 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:57:39.771Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -3212,7 +3212,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-stripped-1.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A luxury spacecraft stripped by salvagers, most outer panels removed leaving a few sweeping white curves on a dark mechanical skeleton, still recognisably elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 91917429757872 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 91917429757872 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:58:30.387Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3228,7 +3228,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-stripped-2.txt",
      "hypothesis": "Terminus Nibu: a degraded hull with high-grade systems inside.",
      "promptText": "A luxury spacecraft stripped by salvagers, most outer panels removed leaving a few sweeping white curves on a dark mechanical skeleton, still recognisably elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 237460886584763 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 237460886584763 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:58:30.264Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -3268,7 +3268,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-wing-body-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with a wide, flat, flowing wing-body that tapers to a whip-thin tail, gill slits along its underside showing dark machinery, glossy white top with a long cabin skylight, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 49384314462163 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 49384314462163 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:59:19.987Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3284,7 +3284,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-wing-body-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with a wide, flat, flowing wing-body that tapers to a whip-thin tail, gill slits along its underside showing dark machinery, glossy white top with a long cabin skylight, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 154355234470977 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 154355234470977 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T16:59:20.053Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3324,7 +3324,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cut-crystal-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with the faceted, jewel-like proportions of cut crystal, a sculpted glossy white hull rising to a faceted glass lounge on top, flowing curves meeting crisp facets, precise thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 11317626759723 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 11317626759723 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:00:08.733Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3340,7 +3340,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-cut-crystal-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with the faceted, jewel-like proportions of cut crystal, a sculpted glossy white hull rising to a faceted glass lounge on top, flowing curves meeting crisp facets, precise thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 159912476949437 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 159912476949437 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:00:08.687Z",
      "pick": false,
      "screen": {
       "grade": "fail",
@@ -3380,7 +3380,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-racing-livery-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with flowing hypercar curves and a bold motorsport livery stripe running bow to stern, glossy white base, carbon aero details, long cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 20806447427340 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 20806447427340 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:00:56.634Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3396,7 +3396,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-racing-livery-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with flowing hypercar curves and a bold motorsport livery stripe running bow to stern, glossy white base, carbon aero details, long cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 209161656923822 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 209161656923822 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:00:56.558Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3436,7 +3436,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-plan-view-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft whose top-down outline is a hypercar plan view stretched into a dart, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 2420279614826 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 2420279614826 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:01:59.689Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3452,7 +3452,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-plan-view-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft whose top-down outline is a hypercar plan view stretched into a dart, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 203536573611183 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 203536573611183 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:01:59.807Z",
      "pick": false,
      "screen": {
       "grade": "doubt",
@@ -3492,7 +3492,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-ribs-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with a flowing white outer shell held by a few exposed sculpted ribs, dark machinery visible between them, cabin glass between the ribs, elegant and light, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 191407441011426 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 191407441011426 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:02:46.043Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3508,7 +3508,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-ribs-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A luxury spacecraft with a flowing white outer shell held by a few exposed sculpted ribs, dark machinery visible between them, cabin glass between the ribs, elegant and light, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 260569714303888 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 260569714303888 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:02:46.105Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3548,7 +3548,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-swept-wings-1.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A small luxury spacecraft with short swept wings that flow out of its hull panels like sculpted fenders, glossy white, smoked cabin glass, thrusters at the wingtips, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 145852194068104 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 145852194068104 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:03:31.669Z",
      "pick": false,
      "screen": {
       "grade": "pass",
@@ -3564,7 +3564,7 @@
      "prompt": "/media/concept-mill/prompts/nibu-2026-11-27-r3-swept-wings-2.txt",
      "hypothesis": "Odd angles on the brief. Most will miss; one might be her.",
      "promptText": "A small luxury spacecraft with short swept wings that flow out of its hull panels like sculpted fenders, glossy white, smoked cabin glass, thrusters at the wingtips, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people",
-     "generation": "FLUX.3 Klein · seed 246643095593300 · 1024x1024 · upsampler on",
+     "generation": "FLUX.3 Klein · seed 246643095593300 · 1024x1024 · upsampler on · reproduces the render of 2026-11-27T17:03:46.835Z",
      "pick": false,
      "screen": {
       "grade": "pass",

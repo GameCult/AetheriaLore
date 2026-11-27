@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
 Item: plan-view · Plan view
 Group note: Odd angles on the brief. Most will miss; one might be her.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft whose top-down outline is a hypercar plan view stretched into a dart, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown from a three-quarter front view with the viewpoint slightly above its top surface. The entire craft fits within the square composition, its pointed nose near the upper left and its broad stern near the lower right, revealing a top-down plan view stretched into a long dart silhouette. The spacecraft measures about thirty metres long and is large enough to live in, with generous white space surrounding it. Its streamlined body combines the low, wide proportions of a hypercar with an elongated aerodynamic profile: a narrow spear-like nose, flowing white composite panels, sculpted side contours, and deep black side intakes running along both flanks. At the center, a transparent glass lounge forms a broad cabin section with curved wraparound walls, pale structural ribs, cream seating, and rows of windows extending through most of the interior. Repeated rows of dark-tinted cabin windows reveal the immense scale of the living quarters, with warm interior illumination showing sofas, tables, and compact rooms without occupants. The outer hull tapers toward the nose and widens around the central lounge before narrowing again toward the stern. Fine panel seams, flush access hatches, and polished metallic trim follow the hypercar-inspired surfaces. At the rear, several circular thrusters sit in a recessed engine array, their dark housings surrounded by bright white-blue exhaust nozzles. Soft, even studio lighting creates restrained reflections across the spotless white panels and clear glazing. The craft has no landing gear, water, markings, or people; only the isolated spacecraft and its clean shadowless presentation against the seamless white background.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T17:01:59.689Z; this copy was made 2026-11-27T18:58:08Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 2420279614826 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:58:08Z
 

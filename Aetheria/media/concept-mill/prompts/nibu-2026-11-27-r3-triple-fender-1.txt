@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
 Item: triple-fender · Triple fender
 Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft with three layers of overlapping sweeping fender panels down each side, each layer peeling away from the hull to show dark machinery beneath, glossy white, low wide stance, a long band of cabin glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained in the square composition. The spacecraft is about thirty metres long and has a low, wide stance, its broad nose pointing toward the lower left and its long body extending toward the upper right. Its streamlined hull is finished in glossy white with clean showroom surfaces and no markings. Three distinct layers of sweeping fender panels overlap along each side of the hull. Each fender peels away from the body in a broad aerodynamic arc, exposing dark machinery beneath: the first layer forms a smooth white outer shell, the second reveals a recessed metallic panel, and the third curls outward to reveal black structural ribs, silver conduits, compact engine housings, and shadowed mechanical cavities. The three layers remain clearly separated along both sides, creating a rhythmic sequence of white fins and deep mechanical recesses without obscuring the main silhouette. A long continuous band of dark-tinted cabin glass runs across the upper hull, divided into orderly rows of large panoramic windows that reveal the immense scale of the living quarters. Warm interior lights show pale seating, corridors, and illuminated rooms through the glass while preserving the dark blue-grey tint. The pointed nose has a smooth glazed cockpit canopy flowing into the cabin band. Soft, even studio lighting creates restrained reflections across the white shell and narrow grey shadows beneath the peeled panels. The craft floats unsupported against uninterrupted white space, with no water, landing gear, people, ground plane, or surrounding objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:37:00.039Z; this copy was made 2026-11-27T18:38:37Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 176871163510917 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:38:37Z
 

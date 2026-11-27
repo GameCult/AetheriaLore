@@ -284,7 +284,7 @@ function setup(root: HTMLElement) {
         : ""
     const note =
       variant.hypothesis || variant.verdict || variant.operator || variant.promptText || variant.screen
-        ? `<div class="cm-variant-note">${variant.hypothesis ? `<p><span class="cm-k">Hypothesis</span>${esc(variant.hypothesis)}</p>` : ""}${variant.promptText ? `<p><span class="cm-k">Prompt</span>${esc(variant.promptText)}</p>` : ""}${variant.generation ? `<p><span class="cm-k">Generation</span>${esc(variant.generation)}</p>` : ""}${variant.screen ? `<p><span class="cm-k">${variant.screen.corrected ? "Screen, corrected" : "Screen"}</span>${esc(variant.screen.grade)}${variant.screen.corrected && variant.screen.modelGrade ? ` (model: ${esc(variant.screen.modelGrade)})` : ""}${variant.screen.reason ? `: ${esc(variant.screen.reason)}` : ""}</p>` : ""}${variant.verdict ? `<p><span class="cm-k">Lab verdict</span>${esc(variant.verdict)}</p>` : ""}${variant.operator ? `<p class="cm-operator"><span class="cm-k">Operator</span>“${esc(variant.operator)}”</p>` : ""}</div>`
+        ? `<div class="cm-variant-note">${variant.hypothesis ? `<p><span class="cm-k">Hypothesis</span>${esc(variant.hypothesis)}</p>` : ""}${variant.promptText ? `<p><span class="cm-k">Prompt as typed</span>${esc(variant.promptText)}</p>` : ""}${variant.generation ? `<p><span class="cm-k">Generation</span>${esc(variant.generation)}</p>` : ""}${variant.screen ? `<p><span class="cm-k">${variant.screen.corrected ? "Screen, corrected" : "Screen"}</span>${esc(variant.screen.grade)}${variant.screen.corrected && variant.screen.modelGrade ? ` (model: ${esc(variant.screen.modelGrade)})` : ""}${variant.screen.reason ? `: ${esc(variant.screen.reason)}` : ""}</p>` : ""}${variant.verdict ? `<p><span class="cm-k">Lab verdict</span>${esc(variant.verdict)}</p>` : ""}${variant.operator ? `<p class="cm-operator"><span class="cm-k">Operator</span>“${esc(variant.operator)}”</p>` : ""}</div>`
         : ""
     const tally = votesOn && tallies?.[ship.id]
     const votes = votesOn
@@ -315,7 +315,7 @@ function setup(root: HTMLElement) {
       <div class="cm-row" style="--i:6"><p class="cm-label">Notes</p><p>${esc(ship.notes)}</p></div>
       ${ship.beaten ? `<div class="cm-row cm-beaten" style="--i:7"><p class="cm-label">Beaten by</p><p>${esc(ship.beaten)}</p></div>` : ""}
       ${votes}
-      <p class="cm-links cm-row" style="--i:8"><a href="${variant.prompt}" target="_blank" rel="noopener" data-router-ignore data-no-popover="true">Prompt record ↗</a><a href="${variant.image}" target="_blank" rel="noopener" data-router-ignore data-no-popover="true">Full render ↗</a></p>`
+      <p class="cm-links cm-row" style="--i:8"><a href="${variant.prompt}" target="_blank" rel="noopener" data-router-ignore data-no-popover="true">Prompt record and final caption ↗</a><a href="${variant.image}" target="_blank" rel="noopener" data-router-ignore data-no-popover="true">Full render ↗</a></p>`
     if (animate && !reduce) {
       readoutBody.classList.remove("is-revealing")
       void readoutBody.offsetWidth

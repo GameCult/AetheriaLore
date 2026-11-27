@@ -1,0 +1,1314 @@
+{
+ "nibu-2026-11-27-r3-pearl-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 13.6,
+  "utc": "2026-11-27T19:00:25.872Z"
+ },
+ "nibu-2026-11-27-r3-pearl-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:00:27.693Z"
+ },
+ "nibu-2026-11-27-r3-teardrop-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 2,
+  "utc": "2026-11-27T19:00:29.813Z"
+ },
+ "nibu-2026-11-27-r3-teardrop-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 102.2,
+  "utc": "2026-11-27T19:02:12.018Z"
+ },
+ "nibu-2026-11-27-r3-blade-wedge-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is not closed due to the large transparent window revealing the interior, and the design is not symmetric as the engine pods are only on one side.",
+  "seconds": 1.9,
+  "utc": "2026-11-27T19:02:14.032Z"
+ },
+ "nibu-2026-11-27-r3-blade-wedge-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:02:15.499Z"
+ },
+ "nibu-2026-11-27-r3-haunches-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:16.856Z"
+ },
+ "nibu-2026-11-27-r3-haunches-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:18.202Z"
+ },
+ "nibu-2026-11-27-r3-two-decks-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:19.637Z"
+ },
+ "nibu-2026-11-27-r3-two-decks-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:02:21.100Z"
+ },
+ "nibu-2026-11-27-r3-split-hull-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is cut open to reveal the interior, making it not closed, and the design is not mirror-symmetric due to the asymmetrical placement of the cockpit and engine.",
+  "seconds": 2.2,
+  "utc": "2026-11-27T19:02:23.421Z"
+ },
+ "nibu-2026-11-27-r3-split-hull-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, lacks mirror symmetry, features thin struts, and includes wire-thin/lattice elements.",
+  "seconds": 2.2,
+  "utc": "2026-11-27T19:02:25.702Z"
+ },
+ "nibu-2026-11-27-r3-long-bow-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:02:27.354Z"
+ },
+ "nibu-2026-11-27-r3-long-bow-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:02:29.013Z"
+ },
+ "nibu-2026-11-27-r3-reactor-under-glass-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:02:30.482Z"
+ },
+ "nibu-2026-11-27-r3-reactor-under-glass-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:02:32.192Z"
+ },
+ "nibu-2026-11-27-r3-triple-fender-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is not closed due to visible gaps and arches, and it lacks mirror symmetry along its long axis.",
+  "seconds": 2,
+  "utc": "2026-11-27T19:02:34.249Z"
+ },
+ "nibu-2026-11-27-r3-triple-fender-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:02:35.860Z"
+ },
+ "nibu-2026-11-27-r3-blade-forest-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:02:37.295Z"
+ },
+ "nibu-2026-11-27-r3-blade-forest-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:02:38.865Z"
+ },
+ "nibu-2026-11-27-r3-all-diffuser-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is not closed because there are visible through-gaps and arches revealing the interior",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:02:40.740Z"
+ },
+ "nibu-2026-11-27-r3-all-diffuser-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is not closed because there is a large through-gap revealing the interior, and it is not symmetric because the rear has multiple engines while the front is pointed.",
+  "seconds": 2.3,
+  "utc": "2026-11-27T19:02:43.148Z"
+ },
+ "nibu-2026-11-27-r3-offset-bridge-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:02:44.797Z"
+ },
+ "nibu-2026-11-27-r3-offset-bridge-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:02:46.325Z"
+ },
+ "nibu-2026-11-27-r3-stretched-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:47.656Z"
+ },
+ "nibu-2026-11-27-r3-stretched-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:49.037Z"
+ },
+ "nibu-2026-11-27-r3-shark-gills-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:50.495Z"
+ },
+ "nibu-2026-11-27-r3-shark-gills-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:51.899Z"
+ },
+ "nibu-2026-11-27-r3-carbon-jewel-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is clearly a car, not a spacecraft, and lacks mirror symmetry.",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:02:53.515Z"
+ },
+ "nibu-2026-11-27-r3-carbon-jewel-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:02:54.886Z"
+ },
+ "nibu-2026-11-27-r3-spoiler-crown-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The hull has visible through-gaps and arches, lacks mirror symmetry, features thin struts, includes wire-thin elements, is viewed from an extreme angle with distortion, and reads as a boat rather than a spacecraft.",
+  "seconds": 2.2,
+  "utc": "2026-11-27T19:02:57.185Z"
+ },
+ "nibu-2026-11-27-r3-spoiler-crown-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has through-gaps, arches and rings; it is not mirror-symmetric; fins and blades are thin struts; and fins, blades and vanes are wire-thin or lattice.",
+  "seconds": 2.1,
+  "utc": "2026-11-27T19:02:59.350Z"
+ },
+ "nibu-2026-11-27-r3-glass-belly-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:00.831Z"
+ },
+ "nibu-2026-11-27-r3-glass-belly-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, lacks mirror symmetry, and the view is not a single consistent three-quarter perspective.",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:03:02.756Z"
+ },
+ "nibu-2026-11-27-r3-seam-glow-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:03:04.141Z"
+ },
+ "nibu-2026-11-27-r3-seam-glow-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:05.567Z"
+ },
+ "nibu-2026-11-27-r3-filigree-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:03:07.025Z"
+ },
+ "nibu-2026-11-27-r3-filigree-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:08.524Z"
+ },
+ "nibu-2026-11-27-r3-eyelids-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:03:09.913Z"
+ },
+ "nibu-2026-11-27-r3-eyelids-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:03:11.340Z"
+ },
+ "nibu-2026-11-27-r3-docking-collar-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:12.863Z"
+ },
+ "nibu-2026-11-27-r3-docking-collar-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:14.379Z"
+ },
+ "nibu-2026-11-27-r3-observation-suite-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:16.011Z"
+ },
+ "nibu-2026-11-27-r3-observation-suite-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is open with a large gap and the object is asymmetric",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:03:17.857Z"
+ },
+ "nibu-2026-11-27-r3-private-and-secure-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:19.444Z"
+ },
+ "nibu-2026-11-27-r3-private-and-secure-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:21.065Z"
+ },
+ "nibu-2026-11-27-r3-primer-panel-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:22.632Z"
+ },
+ "nibu-2026-11-27-r3-primer-panel-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:24.137Z"
+ },
+ "nibu-2026-11-27-r3-industrial-collar-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:25.713Z"
+ },
+ "nibu-2026-11-27-r3-industrial-collar-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:27.342Z"
+ },
+ "nibu-2026-11-27-r3-welded-armour-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:03:28.873Z"
+ },
+ "nibu-2026-11-27-r3-welded-armour-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:30.503Z"
+ },
+ "nibu-2026-11-27-r3-wrong-thruster-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is not closed due to visible through-gaps and arches, and it is not symmetric due to the large engine module on one side.",
+  "seconds": 2,
+  "utc": "2026-11-27T19:03:32.590Z"
+ },
+ "nibu-2026-11-27-r3-wrong-thruster-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:34.234Z"
+ },
+ "nibu-2026-11-27-r3-claim-stencils-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.5,
+  "utc": "2026-11-27T19:03:35.933Z"
+ },
+ "nibu-2026-11-27-r3-claim-stencils-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:37.676Z"
+ },
+ "nibu-2026-11-27-r3-cable-runs-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "symmetric",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:39.325Z"
+ },
+ "nibu-2026-11-27-r3-cable-runs-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:41.035Z"
+ },
+ "nibu-2026-11-27-r3-patchwork-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:42.875Z"
+ },
+ "nibu-2026-11-27-r3-patchwork-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:44.580Z"
+ },
+ "nibu-2026-11-27-r3-gleam-within-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is open with visible internal structures and lacks mirror symmetry.",
+  "seconds": 1.7,
+  "utc": "2026-11-27T19:03:46.645Z"
+ },
+ "nibu-2026-11-27-r3-gleam-within-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has visible through-gaps and arches, and the design is not mirror-symmetric",
+  "seconds": 1.9,
+  "utc": "2026-11-27T19:03:48.705Z"
+ },
+ "nibu-2026-11-27-r3-yellowed-pearl-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is open with visible internal machinery and lacks mirror symmetry.",
+  "seconds": 1.7,
+  "utc": "2026-11-27T19:03:50.512Z"
+ },
+ "nibu-2026-11-27-r3-yellowed-pearl-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is open with visible internal engines and lacks mirror symmetry",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:03:52.468Z"
+ },
+ "nibu-2026-11-27-r3-cracked-glass-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is clearly a damaged airplane fuselage, not a spacecraft, and it is not closed, symmetric, attached, or solid.",
+  "seconds": 1.9,
+  "utc": "2026-11-27T19:03:54.481Z"
+ },
+ "nibu-2026-11-27-r3-cracked-glass-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "hull has visible gaps and missing panels, lacks mirror symmetry, features thin struts, and includes wire-thin lattice elements",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:03:56.373Z"
+ },
+ "nibu-2026-11-27-r3-half-restored-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is open with visible internal structures and lacks mirror symmetry",
+  "seconds": 1.6,
+  "utc": "2026-11-27T19:03:58.165Z"
+ },
+ "nibu-2026-11-27-r3-half-restored-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is open with visible internal structures, lacks mirror symmetry, has thin struts, and features wire-thin lattice elements.",
+  "seconds": 1.8,
+  "utc": "2026-11-27T19:04:00.127Z"
+ },
+ "nibu-2026-11-27-r3-stripped-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is not closed due to visible gaps and arches, and it lacks mirror symmetry along its long axis.",
+  "seconds": 1.7,
+  "utc": "2026-11-27T19:04:01.953Z"
+ },
+ "nibu-2026-11-27-r3-stripped-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is cut open to reveal internal structure, lacks mirror symmetry, has thin struts connecting appendages, and features wire-thin lattice elements.",
+  "seconds": 1.9,
+  "utc": "2026-11-27T19:04:03.837Z"
+ },
+ "nibu-2026-11-27-r3-wing-body-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:04:05.282Z"
+ },
+ "nibu-2026-11-27-r3-wing-body-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:06.992Z"
+ },
+ "nibu-2026-11-27-r3-cut-crystal-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, and the design is not mirror-symmetric.",
+  "seconds": 2,
+  "utc": "2026-11-27T19:04:09.111Z"
+ },
+ "nibu-2026-11-27-r3-cut-crystal-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, lacks mirror symmetry, uses thin struts for attachments, and features wire-thin lattice structures.",
+  "seconds": 2.3,
+  "utc": "2026-11-27T19:04:11.567Z"
+ },
+ "nibu-2026-11-27-r3-racing-livery-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.9,
+  "utc": "2026-11-27T19:04:13.570Z"
+ },
+ "nibu-2026-11-27-r3-racing-livery-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:15.043Z"
+ },
+ "nibu-2026-11-27-r3-plan-view-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:16.500Z"
+ },
+ "nibu-2026-11-27-r3-plan-view-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, and the design is not mirror-symmetric.",
+  "seconds": 1.7,
+  "utc": "2026-11-27T19:04:18.239Z"
+ },
+ "nibu-2026-11-27-r3-ribs-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:19.663Z"
+ },
+ "nibu-2026-11-27-r3-ribs-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-27T19:04:21.067Z"
+ },
+ "nibu-2026-11-27-r3-swept-wings-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:22.501Z"
+ },
+ "nibu-2026-11-27-r3-swept-wings-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-27T19:04:24.012Z"
+ }
+}

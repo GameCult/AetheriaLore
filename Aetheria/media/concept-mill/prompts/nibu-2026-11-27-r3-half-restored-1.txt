@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Junkyard
 Item: half-restored · Half restored
 Group note: Terminus Nibu: a degraded hull with high-grade systems inside.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft half restored: one side glossy white with flowing sculpted panels and clean cabin glass, the other side bare frame and exposed machinery, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its pointed bow facing toward the lower left while the rear extends toward the upper right. The left half is fully restored: a glossy white exterior formed from broad, flowing sculpted panels that sweep around the fuselage, with smooth seams, recessed access lines, and clean dark-tinted cabin glass. Long rows of evenly spaced cabin windows reveal warm interior illumination, pale seating, and the immense scale of the living quarters. The right half remains under restoration, exposing a bare silver framework with open structural ribs, hydraulic lines, bundled cables, ducts, turbine housings, mechanical assemblies, and unfinished internal decks. Several panel sections are absent, revealing the spacecraft’s internal construction without obscuring the overall silhouette. The transition between the finished and unfinished halves runs vertically through the center of the hull, with a few loose structural edges marking the boundary. Compact swept wings and streamlined engine housings remain integrated into the craft, while the underside is clean and unobstructed, with no landing gear. Soft, even studio lighting creates restrained highlights across the white shell and muted shadows beneath the exposed machinery. The surrounding field remains pure white and empty, with generous clear space around the complete spacecraft.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:57:39.854Z; this copy was made 2026-11-27T18:55:12Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 83192286724645 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:55:12Z
 

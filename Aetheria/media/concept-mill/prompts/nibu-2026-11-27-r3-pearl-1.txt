@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: pearl · Pearl
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft about thirty metres long, glossy pearl-white hull of long flowing curves, layered sweeping side panels like hypercar fenders, a long band of smoked lounge windows along each flank, dark graphite machinery glimpsed through a few deliberate vents, twin rear thruster nozzles, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the lower left while the rear extends toward the upper right. Its glossy pearl-white hull follows long flowing curves, with layered sweeping side panels shaped like the broad fenders of a hypercar. A continuous band of smoked lounge windows runs along each flank, revealing rows of spacious cabin compartments and establishing the vessel’s immense scale. Through the dark tinted glazing, pale seating rows, curved interior partitions, and restrained amber cabin lights can be seen. A few deliberate graphite vents interrupt the smooth sides, exposing compact sections of dark graphite machinery, structural ribs, and recessed mechanical components. The pearl-white finish remains spotless and showroom-clean, with crisp panel seams and controlled reflections tracing the hull’s contours. At the rear, two large circular thruster nozzles sit side by side, each surrounded by a dark graphite housing and a narrow metallic rim. The craft has an uninterrupted aerodynamic underside with no landing gear. Soft, even studio lighting creates broad highlights across the upper surfaces and a pale grounding shadow beneath the hull without any surrounding environment. The background remains pure white and empty, with generous clear space around the complete spacecraft.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:32:15.852Z; this copy was made 2026-11-27T18:31:15Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 160911519233544 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:31:15Z
 

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: teardrop · Teardrop
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A compact luxury spacecraft shaped like a stretched teardrop, deep sculpted scoops flowing from bow to stern, glossy white bodywork over a dark carbon keel, a panoramic glass lounge at the bow, rows of cabin portholes, recessed thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and shaped like a stretched teardrop, its broad bow pointing toward the upper left and its tapered stern extending toward the lower right. Glossy white bodywork covers a dark carbon-fiber keel running along the underside, with deep sculpted scoops flowing continuously from the bow to the stern. At the bow, a panoramic glass lounge wraps around the rounded nose, revealing pale cream seating, curved sofas, low tables, and warm interior illumination behind the transparent canopy. Rows of circular cabin portholes follow the hull’s length, their dark frames and blue-grey glass showing the immense scale of the inhabited interior. Recessed engine housings sit near the stern, each containing compact circular thrusters set into smooth shadowed apertures. Narrow panel seams, flush access hatches, and clean aerodynamic surfaces give the vessel showroom condition without markings or logos. Soft, even studio lighting creates restrained reflections across the white shell and a pale grounding shadow beneath the craft while leaving the surrounding field pure white. The hull has no landing gear, water, exhaust plume, or surrounding scenery; only the isolated spacecraft and its precise silhouette remain fully visible.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:33:06.109Z; this copy was made 2026-11-27T18:32:18Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 190716972501918 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:32:18Z
 

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
 Item: private-and-secure · Private and secure
 Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A discreet hyper-luxury spacecraft, flowing glossy white hull with privacy-tinted windows, flush-fitting armoured shutters ready to close over the cabin glass, concealed sensor blisters, no visible markings, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single discreet luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body extending diagonally from the lower left toward the upper right while remaining fully visible. A flowing glossy white hull wraps around the elongated form in broad, seamless curves, with clean panel transitions and an unmarked exterior free of logos, lettering, insignia, or surface markings. Soft, even studio lighting creates restrained pale grey reflections along the polished shell without harsh highlights. Rows of privacy-tinted cabin windows run through the central side of the hull, their dark blue-grey glass revealing only dim interior silhouettes of spacious living areas, confirming the immense scale of the vessel. Flush-fitting armored shutters sit directly over the cabin glazing, aligned to close across each window row; several shutters are partly open near the rear section, exposing the layered metallic edges and showing that they are ready to close over the windows. The forward section has a smooth tapered nose with flush-fitting armor and concealed sensor blisters integrated into the contours, leaving no exposed cameras, antennas, or external equipment. Narrow recessed seams and flush access panels follow the hull’s curvature. The craft has no landing gear, exhausts, fins, or undercarriage hardware, hovering cleanly against the featureless background. The surrounding field remains pure white with a pale grounding shadow beneath the hull and ample empty space around every edge.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:48:41.664Z; this copy was made 2026-11-27T18:48:31Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 201291800896082 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:48:31Z
 

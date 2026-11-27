@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: split-hull · Split hull
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft whose hull divides into two sweeping side pods joined by a sculpted glass bridge lounge, flowing curves, gloss white over gunmetal, air gaps between panels revealing pipes and actuators, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body divided into two sweeping side pods joined by a sculpted glass bridge lounge at the center. The left pod curves forward toward the upper left and the right pod sweeps back toward the lower right, forming a broad, balanced silhouette. Gloss white outer shells flow over dark gunmetal structural sections, with narrow highlights tracing the polished surfaces. Long rows of rounded cabin windows run along both sides, revealing illuminated interior decks, pale seating, and the immense scale of the inhabited vessel. Between the white exterior panels, precise air gaps expose silver pipes, compact actuators, cable conduits, and mechanical joints. The central glass bridge forms a wide transparent lounge with curved wraparound walls, a low white ceiling, pale cream seating, and a continuous panoramic canopy. At the front, the two pods taper into a smooth nose with recessed dark gunmetal engine intakes integrated flush into the hull. The craft has no landing gear, leaving its underside clean and uninterrupted. Soft, even studio lighting creates restrained reflections across the white shell and glass without hard shadows. The surrounding field remains pure white, with only a pale grounding shadow beneath the craft indicating its suspended position.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:35:21.831Z; this copy was made 2026-11-27T18:36:12Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 102182021712999 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:36:12Z
 

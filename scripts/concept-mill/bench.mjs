@@ -1,6 +1,6 @@
 // The Concept Mill's bench driver: the only path from a prompt bench to Raven.
 //
-//   node scripts/concept-mill/bench.mjs plan <bench> <slug> [--items a,b] [--seeds N] [--size WxH] [--label L] [--seeds-file f.json]
+//   node scripts/concept-mill/bench.mjs plan <bench> <slug> [--items a,b] [--seeds N] [--size WxH] [--label L] [--seeds-file f.json] [--reproduces "<what>"]
 //   node scripts/concept-mill/bench.mjs captions <recipe> --renders <dir>
 //   node scripts/concept-mill/bench.mjs render <recipe> --renders <dir>
 //   node scripts/concept-mill/bench.mjs screen <recipe> --renders <dir>
@@ -10,8 +10,10 @@
 // guideline it points at. `plan` freezes one round into rounds/<bench>/<round>.yaml
 // (the exact text each image sends, and its seed). `render` calls raven-image
 // per image; the PNG and the <image>.json record of the exact caption land in
-// <renders>/<bench>/<round>/. `screen` grades each render on Raven's Ollama and
-// writes <image>.screen.json; a grade ranks and annotates, it never hides.
+// <renders>/<bench>/<round>/. `screen` reads each render on Raven's Ollama and
+// commits the model's checks to screens/<bench>/<round>.json; a grade is derived
+// from those checks by the guideline's thresholds, ranks and annotates, and never
+// hides.
 //
 // Environment: RAVEN_IMAGE (a path, or a JSON array command such as
 // ["py","-3","<path>"]; default raven-image on PATH), RAVEN_URL (read by
@@ -61,15 +63,29 @@ export function standardFrame() {
   return line.slice("**Standard frame clause:**".length).trim()
 }
 
+// The Structural screen subsection holds two fenced blocks: the rubric the model
+// reads, and the JSON thresholds that turn its checks into a grade.
 export function rubric() {
   const lines = guideline().split("\n")
   const at = lines.findIndex((l) => /^#{2,4} Structural screen\s*$/.test(l))
   if (at < 0) fail("the guideline has no 'Structural screen' heading")
-  const open = lines.findIndex((l, i) => i > at && l.startsWith("```"))
-  const close = lines.findIndex((l, i) => i > open && open >= 0 && l.startsWith("```"))
-  if (open < 0 || close < 0) fail("the Structural screen heading has no fenced rubric block")
-  const text = lines.slice(open + 1, close).join("\n")
-  return { text, sha: sha256(text) }
+  const blocks = []
+  for (let i = at + 1; i < lines.length && !/^#{1,4} /.test(lines[i]); i++) {
+    if (!lines[i].startsWith("```")) continue
+    const close = lines.findIndex((l, j) => j > i && l.startsWith("```"))
+    if (close < 0) fail("an unclosed fence under the Structural screen heading")
+    blocks.push(lines.slice(i + 1, close).join("\n"))
+    i = close
+  }
+  if (blocks.length < 2) fail("the Structural screen heading needs a rubric block and a thresholds block")
+  let thresholds
+  try {
+    thresholds = JSON.parse(blocks[1])
+  } catch {
+    fail("the thresholds block is not JSON")
+  }
+  if (!Array.isArray(thresholds.fail_if_false) || !Number.isInteger(thresholds.fail_at_false_count)) fail("the thresholds block needs fail_if_false and fail_at_false_count")
+  return { text: blocks[0], sha: sha256(blocks[0]), thresholds }
 }
 
 // ---------- benches and recipes ----------
@@ -83,8 +99,7 @@ export function loadBench(name) {
   for (const f of ["title", "ship", "brief", "rules", "compose", "frame", "groups"]) {
     if (bench[f] === undefined) fail(`${name}: missing ${f}`)
   }
-  const frameOk = bench.frame === "standard" || (bench.frame?.text && bench.frame?.reason)
-  if (!frameOk) fail(`${name}: frame is 'standard' or {text, reason}`)
+  if (bench.frame !== "standard") fail(`${name}: frame is 'standard'; the guideline owns the frame clause`)
   const items = new Map()
   const groupKeys = new Set()
   for (const group of bench.groups) {
@@ -102,8 +117,7 @@ export function loadBench(name) {
 }
 
 export function composeText(bench, group, item) {
-  const frame = bench.frame === "standard" ? standardFrame() : bench.frame.text.trim()
-  const blocks = { item: item.text, group: group.clause, frame }
+  const blocks = { item: item.text, group: group.clause, frame: standardFrame() }
   return bench.compose
     .map((b) => {
       if (!(b in blocks)) fail(`${bench.bench}: unknown compose block ${b}`)
@@ -155,12 +169,18 @@ function plan(args) {
   for (const id of wanted) {
     const entry = bench.items.get(id)
     if (!entry) fail(`no item '${id}' in bench ${benchName}`)
+    // A seeds file entry is a seed, or {seed, utc} when it reproduces an earlier render made at utc.
     const seeds = explicit ? explicit[id] : Array.from({ length: perItem }, (_, i) => derivedSeed(round, id, i + 1))
     if (!seeds?.length) fail(`no seeds for item ${id}`)
     const text = composeText(bench, entry.group, entry.item)
-    seeds.forEach((seed, i) => images.push({ id: `${benchName}-${round}-${id}-${i + 1}`, item: id, k: i + 1, seed, text }))
+    seeds.forEach((s, i) => {
+      const image = { id: `${benchName}-${round}-${id}-${i + 1}`, item: id, k: i + 1, seed: s.seed ?? s, text }
+      if (s.utc) image.original_utc = s.utc
+      images.push(image)
+    })
   }
   const recipe = { bench: benchName, round, label: args.label ?? slug, size, enhance: true, images }
+  if (args.reproduces) recipe.reproduces = args.reproduces
   fs.mkdirSync(path.dirname(file), { recursive: true })
   fs.writeFileSync(file, yaml.dump(recipe, { lineWidth: -1, noRefs: true }))
   console.log(`bench: wrote ${path.relative(repoRoot, file)} (${images.length} images)`)
@@ -183,6 +203,13 @@ function raven(argv) {
 
 const sizeOf = (recipe) => recipe.size
 
+// Every image but the last runs with --keep-loaded; a run that stops early must
+// not leave Raven's VRAM held. A caption-only call without --keep-loaded frees it
+// when the queue is idle, through the same client.
+function releaseGpu(recipe) {
+  raven(["--caption-only", "a", "--size", sizeOf(recipe)])
+}
+
 // ---------- captions ----------
 
 function captions(args, recipe) {
@@ -194,7 +221,10 @@ function captions(args, recipe) {
   entries.forEach(([text, ids], i) => {
     const run = raven(["--caption-only", text, "--size", sizeOf(recipe), ...(i < entries.length - 1 ? ["--keep-loaded"] : [])])
     if (run.status === 75) fail(`Raven is busy or off; ${entries.length - i} captions remain`)
-    if (run.status !== 0) fail(`raven-image --caption-only exited ${run.status}`)
+    if (run.status !== 0) {
+      if (i < entries.length - 1) releaseGpu(recipe)
+      fail(`raven-image --caption-only exited ${run.status}`)
+    }
     out.push(`## ${ids.join(", ")}`, "", `Sent: ${text}`, "", `Caption: ${run.stdout.trim()}`, "")
     console.log(`bench: caption ${i + 1}/${entries.length}`)
   })
@@ -220,10 +250,14 @@ function render(args, recipe) {
     if (n < todo.length - 1) argv.push("--keep-loaded")
     const run = raven(argv)
     if (run.status === 75) {
+      if (n > 0) releaseGpu(recipe)
       console.error(`bench: Raven is busy or off; stopped with ${todo.length - n} images remaining (run render again later)`)
       process.exit(75)
     }
-    if (run.status !== 0 || !done(image)) fail(`raven-image exited ${run.status} on ${image.id}; ${todo.length - n} images remaining`)
+    if (run.status !== 0 || !done(image)) {
+      if (n < todo.length - 1) releaseGpu(recipe)
+      fail(`raven-image exited ${run.status} on ${image.id}; ${todo.length - n} images remaining`)
+    }
     console.log(`bench: rendered ${recipe.images.length - todo.length + n + 1}/${recipe.images.length} ${image.id}`)
   }
 }
@@ -242,10 +276,17 @@ function firstJson(text) {
 
 const CHECKS = ["closed", "symmetric", "attached", "solid", "perspective", "spacecraft"]
 
-export function gradeOf(checks) {
+export function gradeOf(checks, thresholds) {
   const failed = CHECKS.filter((c) => checks[c] === false).length
-  if (checks.spacecraft === false || failed >= 3) return "fail"
+  if (thresholds.fail_if_false.some((c) => checks[c] === false) || failed >= thresholds.fail_at_false_count) return "fail"
   return failed ? "doubt" : "pass"
+}
+
+// The committed screen record for a round: screens/<bench>/<round>.json, image id -> the model's checks.
+export const screenFile = (recipe) => path.join(here, "screens", recipe.bench, `${recipe.round}.json`)
+export function loadScreens(recipe) {
+  const file = screenFile(recipe)
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {}
 }
 
 async function ollama(base, route, body) {
@@ -263,23 +304,21 @@ async function screen(args, recipe) {
   const renders = path.resolve(args.renders ?? fail("--renders <dir> is required"))
   const base = process.env.OLLAMA_URL ?? "http://10.77.0.4:11434"
   const model = process.env.SCREEN_MODEL ?? "qwen3.5:4b"
-  const { text: prompt, sha } = rubric()
+  const { text: prompt, sha, thresholds } = rubric()
   const tags = await ollama(base, "/api/tags")
   const digest = tags.models.find((m) => m.name === model)?.digest
   if (!digest) fail(`model ${model} is not on the screen host`)
+  const screens = loadScreens(recipe)
   let graded = 0
   let skipped = 0
   const problems = []
   for (const image of recipe.images) {
     const stem = imageBase(recipe, renders, image)
-    const record = `${stem}.screen.json`
     if (!fs.existsSync(`${stem}.png`)) continue
-    if (fs.existsSync(record)) {
-      const old = JSON.parse(fs.readFileSync(record, "utf8"))
-      if (old.rubric_sha256 === sha && old.model === model) {
-        skipped++
-        continue
-      }
+    const old = screens[image.id]
+    if (old && old.rubric_sha256 === sha && old.model === model && old.digest === digest) {
+      skipped++
+      continue
     }
     const jpeg = await sharp(`${stem}.png`).resize(512, 512, { fit: "inside" }).jpeg({ quality: 85 }).toBuffer()
     const started = Date.now()
@@ -309,10 +348,11 @@ async function screen(args, recipe) {
       problems.push(image.id)
       continue
     }
-    const out = { image: image.id, model, digest, rubric_sha256: sha, checks, grade: gradeOf(checks), reason, seconds: Math.round((Date.now() - started) / 100) / 10, utc: new Date().toISOString() }
-    fs.writeFileSync(record, JSON.stringify(out, null, 1) + "\n")
+    screens[image.id] = { model, digest, rubric_sha256: sha, checks, reason, seconds: Math.round((Date.now() - started) / 100) / 10, utc: new Date().toISOString() }
+    fs.mkdirSync(path.dirname(screenFile(recipe)), { recursive: true })
+    fs.writeFileSync(screenFile(recipe), JSON.stringify(screens, null, 1) + "\n")
     graded++
-    console.log(`bench: ${image.id} ${out.grade} (${out.seconds}s)`)
+    console.log(`bench: ${image.id} ${gradeOf(checks, thresholds)} (${screens[image.id].seconds}s)`)
   }
   console.log(`bench: screen graded ${graded}, kept ${skipped}, unreadable ${problems.length}`)
   if (problems.length) fail(`no usable reply for ${problems.join(", ")}`)

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: reactor-under-glass · Reactor under glass
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft with a glass engine cover over its stern showing a polished reactor and coiled conduits like a mid-engine supercar, flowing white hull wrapping a full living cabin with long windows, low wide stance, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and has a low, wide stance, its streamlined bow pointing toward the lower left while the stern extends toward the upper right. Its smooth pearl-white hull wraps around a full living cabin in one continuous aerodynamic shell, with broad side surfaces tapering into a compact rear section. Long bands of dark-tinted glass form rows of panoramic cabin windows along the side, revealing the immense interior scale through repeated window bays, pale seating silhouettes, and warm neutral cabin lighting. At the front, a narrow glazed nose flows into a clean canopy-like windshield without exposed landing gear. Along the visible side, flush panel seams, recessed vents, and small metallic trim details follow the body without logos or lettering. At the stern, a large transparent glass engine cover encloses a polished silver reactor resembling the exposed machinery of a mid-engine supercar. Concentric turbine rings, reflective metal housings, and neatly coiled conduits sit inside the cover, surrounded by a dark graphite engine frame. The glass catches restrained white highlights while remaining transparent enough to reveal the machinery. Soft, even studio illumination defines the white hull against the featureless background with a pale grounding shadow beneath the craft. The finished surface is spotless, with no water, supports, exhaust plume, people, or surrounding objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:36:36.611Z; this copy was made 2026-11-27T18:38:09Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 203847923112001 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:38:09Z
 

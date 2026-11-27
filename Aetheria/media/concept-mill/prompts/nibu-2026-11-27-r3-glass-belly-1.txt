@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
 Item: glass-belly · Glass belly
 Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft with its lounge and bedroom visible through a curved glass belly, warm light inside, flowing white luxury hull above, sweeping panels, discreet thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained in the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined bow pointing toward the lower left while the curved body extends toward the upper right. Soft, even studio lighting defines the clean silhouette without a horizon or surrounding environment. The flowing white luxury hull has broad sweeping panels, smooth aerodynamic contours, narrow seams, and a polished showroom finish. A continuous row of small oval cabin windows runs along the upper side, establishing the vessel’s scale; several windows glow amber while the others remain dark blue-grey glass. Dominating the underside is a wide curved glass belly revealing the interior lounge and bedroom. Inside, warm amber light illuminates cream-colored seating, a low circular table, pale sofas, and a compact lounge area on the left. On the right, the bedroom contains a neatly made bed with white linens, a curved headboard, a bedside cabinet, and a recessed reading lamp. The transparent shell continues around both spaces, framed by thin metallic ribs and warm interior ceiling lights. Above the glass belly, the white outer hull rises into layered sculptural fins and sweeping composite panels. Small discreet thrusters are integrated near the rear as flush dark apertures, with no exhaust plume. The craft floats unsupported, with no landing gear, water, people, labels, or surrounding objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:43:05.852Z; this copy was made 2026-11-27T18:45:05Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 71173242538535 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:45:05Z
 

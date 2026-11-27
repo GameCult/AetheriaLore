@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: blade-wedge · Blade wedge
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A sharp wedge-shaped luxury spacecraft, faceted bow sweeping back into muscular rear haunches, layered aero blades along the flanks, gloss white with exposed carbon inserts, slit windows of a full living deck, four thrusters set in a low rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and fills most of the frame, its pointed bow on the left and muscular rear haunches extending toward the right. Its sharp wedge-shaped silhouette has a faceted bow sweeping back into broad, sculpted rear sections. The exterior is finished in seamless gloss white panels interrupted by exposed black carbon-fiber inserts around the bow edges, window surrounds, and recessed mechanical seams. Layered aerodynamic blades run along both flanks as overlapping white fins with dark carbon undersides, forming a blade-like profile without landing gear. Long rows of narrow slit windows reveal a full living deck inside: pale wood flooring, cream seating, compact lounge areas, dining tables, and illuminated interior levels receding through the cabin. The windows are arranged in evenly spaced rows that make the vessel’s immense residential scale clear. At the rear, four circular thrusters sit symmetrically in a low integrated diffuser, each surrounded by a dark carbon housing and a restrained blue-white exhaust glow. Soft, even studio lighting creates clean highlights across the white surfaces and controlled reflections along the carbon inserts. The background remains pure white and untextured, with only a pale grounding shadow beneath the craft to indicate its suspended position.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:33:31.533Z; this copy was made 2026-11-27T18:32:49Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 58984681123191 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:32:49Z
 

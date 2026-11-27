@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Junkyard
 Item: gleam-within · Gleam within
 Group note: Terminus Nibu: a degraded hull with high-grade systems inside.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A derelict luxury spacecraft with faded cracked white paint and pitted flowing panels, but pristine gleaming high-tech machinery visible through its openings and broken windows, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Digital concept art render of a single derelict luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire vessel contained within the square composition. The spacecraft is about thirty metres long and large enough to serve as a living ship, its broad bow pointing toward the lower left while the long fuselage extends diagonally toward the upper right. Soft, even studio lighting creates restrained grey shadows beneath the hull without a ground plane or surrounding environment. Its exterior is clad in faded white paint, cracked across the nose and sides, with broad pitted areas where smooth flowing panels have eroded into shallow pits, exposed seams, and irregular patches of dull metal. Several sections of the outer shell are broken away along the windows and side openings, revealing pristine gleaming high-tech machinery: polished silver structural ribs, illuminated conduits, articulated equipment bays, glassy control modules, and clean metallic interiors. Rows of cabin windows run along the upper fuselage, establishing the immense scale; many panes remain intact but are fractured, while others are missing, exposing dark openings around bright interior rooms. Through the largest openings, curved corridors, tiered seating, compact living spaces, suspended walkways, and luminous instrument consoles can be seen. The bow has a tapered aerodynamic profile with a damaged nose cone, chipped edges, and branching cracks, while the rear section carries intact swept fins and recessed engine housings with no landing gear. The craft floats unsupported against uninterrupted white space, with only pale ambient shading defining its silhouette.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:55:21.846Z; this copy was made 2026-11-27T18:53:37Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 213707144589191 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:53:37Z
 

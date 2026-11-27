@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Junkyard
 Item: yellowed-pearl · Yellowed pearl
 Group note: Terminus Nibu: a degraded hull with high-grade systems inside.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 An old luxury spacecraft whose pearl paint has yellowed and flaked, several hull panels missing to expose immaculate polished mechanisms underneath, flowing curves still graceful, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire vessel contained within the square composition. The spacecraft is about thirty metres long and large enough to serve as a home, its bow pointing toward the lower left and its long body extending diagonally toward the upper right. Soft, even studio lighting creates restrained shadows beneath the hull while preserving the clean white background. Its graceful silhouette combines broad flowing curves, a tapered nose, swept fins, and an elongated residential fuselage. The original pearl-white paint has yellowed to warm ivory and aged cream, with broad flakes exposing dull grey primer and brown discoloration along the edges. Several large hull panels are missing across the side and underside, revealing immaculate polished mechanisms underneath: silver turbine housings, articulated structural ribs, copper-toned conduits, glassy control chambers, and mirror-finished mechanical assemblies arranged with precise symmetry. Rows of dark blue cabin windows run along the upper hull, their scale indicating multiple decks and rooms inside; some panes reflect pale highlights while others reveal warm amber interior light. The exposed openings remain clean and sharply defined against the weathered exterior. At the rear, layered engine structures follow the same curved profile, with polished metallic exhaust nozzles integrated directly into the hull. The craft has no landing gear, leaving its underside unobstructed. No water, ground, stars, clouds, or surrounding objects interrupt the white field.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:56:14.287Z; this copy was made 2026-11-27T18:54:04Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 54033209168622 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:54:04Z
 

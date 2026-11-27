@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Junkyard
 Item: cracked-glass · Cracked glass
 Group note: Terminus Nibu: a degraded hull with high-grade systems inside.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 An abandoned luxury spacecraft with its lounge glass cracked and patched with metal plates, dented flowing white hull, a thruster bell scorched dark, sculpted lines intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Digital concept art render of a single abandoned luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the lower left while the long fuselage extends diagonally toward the upper right. Soft, even studio lighting defines the form without a horizon or surrounding environment. The flowing white hull has deep sculpted lines that remain intact around the nose, windows, and rear body, but broad dents, scraped paint, and grey impact marks interrupt the smooth surface. Rows of tall cabin windows run along both sides, revealing the immense scale of the interior through dark glass and dim amber-lit rooms; several panes are cracked, and one lounge window near the forward section is shattered, with jagged glass remaining around a patch of dull metal plating. Irregular steel plates cover the damaged lounge glass and nearby hull, secured by rows of rivets and mismatched brackets. The abandoned luxury lounge can be seen through the surviving windows as a worn cream sofa, a low table, and a few empty seats. At the rear, the large thruster bell is scorched charcoal black, with soot spreading across its rim and chipped white cladding. The craft has no landing gear, leaving its underside clean and unobstructed. Small access panels sit crooked, seams have oxidized, and one side panel hangs open. The isolated white background remains featureless around the complete vessel.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:56:48.714Z; this copy was made 2026-11-27T18:54:36Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 104899118673072 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:54:36Z
 

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
 Item: long-bow · Long bow
 Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A sleek luxury spacecraft with a seamless monocoque hull, a long low bow, cab-forward bridge glass, a sweeping shoulder line from bow to stern, carbon splitter fins, small precise thrusters, a discreet boarding ramp, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its long, low bow extending toward the lower left while the stern recedes toward the upper right. Its sleek monocoque hull forms one uninterrupted aerodynamic shell with a seamless pale silver-white surface, narrow graphite panel seams, and restrained dark grey accents. A long carbon-fiber splitter rises along the bow in several precise swept fins, with smaller carbon fins continuing beneath the shoulder line toward the stern. The cab-forward bridge sits close behind the nose as a broad glass canopy, its dark blue-grey tinted windows wrapping around the forward section. Rows of evenly spaced cabin windows run along the side of the hull, revealing warm interior illumination and the immense scale of multiple residential decks. From the bridge, a clean sweeping shoulder line flows back into a tapered rear body. Small, precisely arranged thrusters sit flush with the underside near the stern, each compact and unlit. A discreet boarding ramp is integrated into the lower side near the middle of the hull, folded against the body with a narrow illuminated threshold. Soft, even studio lighting creates broad highlights across the curved monocoque without hard shadows. The spacecraft has no landing gear, water, markings, logos, or surrounding scenery; only a restrained contact shadow beneath it defines its position in the white void.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:35:45.727Z; this copy was made 2026-11-27T18:36:44Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 9507401597064 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:36:44Z
 

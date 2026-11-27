@@ -38,19 +38,14 @@ rules: "Aetheria/Brainstorming/Faction Ship Concept Prompts.md#Prompting for Ima
 # clause (if it has one), the frame.
 compose: [item, group, frame]
 
-# `frame: standard` reads the guideline's "Standard frame clause" line. An
-# override carries its reason.
-frame:
-  reason: >-
-    Glossy hyper-luxury craft at living scale; the standard clause says matte
-    finishes throughout. Frozen as rendered on 2026-11-27 so the recorded seeds
-    reproduce.
-  text: >-
-    Concept art render of a single luxury spacecraft about thirty metres long,
-    large enough to live in, rows of cabin windows showing its scale, floating
-    in empty white space, three-quarter front view from slightly above, the
-    whole craft in frame, soft even studio lighting, no water, no landing gear,
-    no people
+# `frame: standard` reads the guideline's "Standard frame clause" line, which is
+# positive. The negated frame the 2026-11-27 r3 round was rendered with lives
+# only in that frozen recipe (rounds/nibu/2026-11-27-r3.yaml).
+frame: standard
+
+# Why rule 10 exists (evidence, 2026-11-27): the "perfume bottle" prompt rendered
+# a perfume bottle, the yacht round read as boats, and the prompt upsampler set
+# "space yacht" on open water.
 
 groups:
   - key: showroom
@@ -107,7 +102,7 @@ groups:
         text: "A luxury spacecraft with rows of deep curved gill vents along each flank glowing faintly from within, flowing white hull, pronounced haunches, black bridge glass, a skylight over the main suite"
       - id: carbon-jewel
         name: "Carbon jewel"
-        text: "A small luxury spacecraft built like a jewel-cut hypercar, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows"
+        text: "A small luxury spacecraft with sharp faceted cut-gem surfaces, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows"
       - id: spoiler-crown
         name: "Spoiler crown"
         text: "A luxury spacecraft with a huge swan-neck spoiler wing arching over its stern, flowing white hull, sculpted side intakes, the wing struts carrying thrusters, a sun deck under glass"
@@ -197,7 +192,7 @@ groups:
         text: "A luxury spacecraft with flowing hypercar curves and a bold motorsport livery stripe running bow to stern, glossy white base, carbon aero details, long cabin windows"
       - id: plan-view
         name: "Plan view"
-        text: "A luxury spacecraft whose top-down outline is a hypercar plan view stretched into a dart, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern"
+        text: "A luxury spacecraft whose top-down outline is a long low dart with wide muscular shoulders, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern"
       - id: ribs
         name: "Ribs"
         text: "A luxury spacecraft with a flowing white outer shell held by a few exposed sculpted ribs, dark machinery visible between them, cabin glass between the ribs, elegant and light"

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
 Item: industrial-collar · Industrial collar
 Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 An elegant luxury spacecraft with a heavy industrial docking collar bolted onto its graceful dorsal spine, thick cables strapped along the hull, glossy white paint scuffed around the new hardware, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its graceful elongated body tapering toward a streamlined nose near the lower left while the rear extends toward the upper right. Its glossy white hull has a smooth aerodynamic profile, broad curved surfaces, recessed panel seams, and restrained metallic trim. A heavy industrial docking collar is bolted onto the dorsal spine, forming a thick circular structure around the upper middle section with layered steel rings, radial locking clamps, reinforced brackets, and evenly spaced hexagonal bolts. Scratches and grey scuff marks surround the new hardware where the white paint has worn away. Thick black and dark graphite cables run lengthwise along the hull, secured at intervals by broad metal straps and compact mounting bands. Rows of evenly spaced cabin windows follow the side of the vessel, their blue-grey glass revealing warm interior lights and suggesting multiple inhabited decks, with the scale of the craft apparent through the long sequence of windows. Small swept fins and integrated engine housings sit near the rear without external landing gear. Soft, even studio lighting creates pale reflections across the white shell and restrained shadows beneath the hull. The surrounding field remains pure white and uncluttered, with no ground, water, stars, or people.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:50:21.360Z; this copy was made 2026-11-27T18:49:51Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 93132339650107 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:49:51Z
 

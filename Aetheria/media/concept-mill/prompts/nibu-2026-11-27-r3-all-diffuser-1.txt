@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
 Item: all-diffuser · All diffuser
 Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A small luxury spacecraft whose entire stern is a sculpted diffuser of vertical fins with six thruster nozzles between them, flowing white hull forward with a glass lounge, aggressive and wide, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and fills most of the frame, its broad bow pointing toward the upper left while the stern extends toward the lower right. Soft, even studio lighting creates restrained highlights across the polished surfaces without a visible floor or horizon. The wide, aggressive hull flows forward in a smooth white finish, with a low swept nose, broad shoulders, and a glass lounge occupying the central body. Long rows of dark-tinted cabin windows run along both sides, revealing pale interior seating, curved decks, and warm ceiling lights that establish the vessel as large enough to live in. At the rear, the entire stern is transformed into a sculpted diffuser formed by dense vertical fins. Exactly six circular thruster nozzles sit between the fins in one evenly spaced horizontal row, each emitting a compact white-blue exhaust core contained close to the opening. The surrounding fins are thick, tapered, and precisely machined, with brushed silver edges and narrow shadow lines separating them. The clean white hull has flush panel seams, tinted glazing, and no external supports. The craft floats freely with no landing gear, water, people, labels, or surrounding objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:38:33.816Z; this copy was made 2026-11-27T18:40:32Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 145274485123470 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:40:32Z
 

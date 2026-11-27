@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
 Item: spoiler-crown · Spoiler crown
 Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft with a huge swan-neck spoiler wing arching over its stern, flowing white hull, sculpted side intakes, the wing struts carrying thrusters, a sun deck under glass, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the lower left while the stern rises toward the upper right. Its streamlined body has a flowing white hull with smooth pearl-white panels, narrow silver seams, and clean showroom surfaces free of scuffs or grime. Rows of evenly spaced cabin windows run along both sides, revealing warm amber-lit interiors and establishing the vessel’s immense residential scale. Sculpted side intakes form deep recessed channels along the midsection, their dark metallic interiors contrasting with the white shell. Above the rear half, a huge swan-neck spoiler wing arches over the stern in a long elegant curve, supported by slender articulated struts. Integrated thrusters sit beneath the wing struts as compact circular engine housings with dark titanium rims and pale blue-white exhaust ports. A broad sun deck rests under a continuous transparent glass canopy near the stern, containing pale seating, low tables, and landscaped greenery beneath the clear surface. The bow tapers into a polished nose with layered aerodynamic contours and small illuminated window bands. Soft, even studio lighting creates restrained highlights across the hull without hard shadows. The surrounding field remains pure white and uncluttered, with no water, landing gear, people, ground plane, stars, or additional objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:42:21.261Z; this copy was made 2026-11-27T18:44:43Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 251636788375400 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:44:43Z
 

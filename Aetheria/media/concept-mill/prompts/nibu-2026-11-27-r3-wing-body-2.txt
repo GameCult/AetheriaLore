@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
 Item: wing-body · Wing-body
 Group note: Odd angles on the brief. Most will miss; one might be her.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft with a wide, flat, flowing wing-body that tapers to a whip-thin tail, gill slits along its underside showing dark machinery, glossy white top with a long cabin skylight, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its broad body extending horizontally across most of the frame while remaining fully visible from nose to tail. Its wide, flat, flowing wing-body forms one continuous aerodynamic silhouette, sweeping outward into long lateral wings before tapering into a whip-thin rear tail. The glossy white upper surface has smooth uninterrupted panels, precise seams, and a long panoramic cabin skylight running along the central fuselage. Rows of dark-tinted cabin windows follow the length of the body, revealing warm interior illumination and establishing the immense scale of the living quarters. Along the near side, the underside curves downward beneath the white shell, where evenly spaced gill slits expose dark metallic machinery, recessed vents, ducts, and shadowed mechanical cavities. The pointed nose sits in the left foreground, while the narrow tail recedes toward the right. Soft, even studio lighting creates restrained reflections across the polished white hull without harsh shadows. The spacecraft has no landing gear, water, exhaust plume, markings, or surrounding scenery; only the isolated craft and a pale grounding shadow directly beneath it.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:59:20.053Z; this copy was made 2026-11-27T18:56:34Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 154355234470977 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:56:34Z
 

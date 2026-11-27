@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
 Item: cut-crystal · Cut crystal
 Group note: Odd angles on the brief. Most will miss; one might be her.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft with the faceted, jewel-like proportions of cut crystal, a sculpted glossy white hull rising to a faceted glass lounge on top, flowing curves meeting crisp facets, precise thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the lower left while the full length extends diagonally toward the upper right. Its sculpted glossy white hull has the faceted, jewel-like proportions of cut crystal, with broad flowing curves meeting crisp geometric facets and transparent planes that catch pale silver, icy blue, lavender, and clear highlights. A faceted glass lounge rises from the top of the hull like an elaborate crown, formed from angular transparent walls and a smooth white structural base. Inside the lounge, curved cream seating, low tables, and slender interior partitions can be seen through the glass. Long rows of evenly spaced cabin windows run along both sides of the vessel, their scale and repeated pattern revealing the immense residential interior. The streamlined body narrows into precise tapered sections around four compact, symmetrical thruster assemblies at the rear, each fitted with clean metallic nozzles and small blue-white illuminated cores. Additional recessed engine ports sit near the tail without exhaust plumes. The hull remains spotless and showroom-clean, with polished seams, flush panel lines, and reflective surfaces free of markings or logos. Soft, even studio lighting creates controlled highlights across the white shell and glass facets, with a restrained pale shadow directly beneath the craft. The surrounding field remains pure white and empty, containing only the spacecraft.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T17:00:08.687Z; this copy was made 2026-11-27T18:57:07Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 159912476949437 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:57:07Z
 

@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
 Item: wrong-thruster · Wrong thruster
 Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A sleek luxury spacecraft with one of its elegant thrusters replaced by a blocky industrial thruster from another maker, mismatched colours, flowing hull otherwise intact, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained in the square composition. The spacecraft is about thirty metres long and large enough to serve as a home, its streamlined body extending diagonally from the lower left toward the upper right. Soft, even studio lighting defines the smooth pale silver hull without hard shadows beyond a restrained grey contact shadow beneath it. The elongated vessel has a flowing aerodynamic silhouette, tapered nose, curved side panels, dark graphite seams, and polished metallic surfaces. Rows of evenly spaced cabin windows run along the visible side, revealing warm amber-lit interiors at human scale; several windows contain simple silhouettes of beds, tables, and seating that establish the ship’s residential size. Near the rear, one elegant original thruster has been replaced by a blocky industrial thruster from another maker. The replacement is a massive rectangular engine module with squared corners, ribbed gunmetal casing, bolted access plates, and mismatched orange-red coloration, contrasting sharply with the spacecraft’s silver, charcoal, and deep blue finish. Its short cylindrical exhaust nozzle projects from the center of the blocky unit, while the surrounding original thrusters remain slender, curved, and blue-grey. The mismatched industrial assembly sits visibly out of alignment with the hull’s flowing lines but remains securely integrated. The intact bow fills the left-center, with swept fins and a dark tinted windshield canopy. The background remains pure white and uncluttered, with no water, landing gear, people, stars, or additional objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T16:51:59.723Z; this copy was made 2026-11-27T18:50:56Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 57081285274316 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:50:56Z
 

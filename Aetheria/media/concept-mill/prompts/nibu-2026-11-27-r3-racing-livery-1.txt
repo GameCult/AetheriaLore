@@ -4,17 +4,19 @@ Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
 Item: racing-livery · Racing livery
 Group note: Odd angles on the brief. Most will miss; one might be her.
 
-## Text sent to the upsampler
+## Prompt as typed (the upsampler's input, before it rewrote it)
 
 A luxury spacecraft with flowing hypercar curves and a bold motorsport livery stripe running bow to stern, glossy white base, carbon aero details, long cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
 
 ## Final caption
 
-The exact text the image model's encoder received.
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
 
 Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body sweeping diagonally from the lower left toward the upper right while remaining fully visible. Its form follows flowing hypercar curves: a low pointed nose, broad sculpted shoulders, deep side channels, tapered rear fins, and continuous aerodynamic surfaces without wheels or landing gear. A glossy white base covers the main hull, reflecting broad studio highlights across the smooth panels. Carbon-fiber aerodynamic details wrap around the nose, cockpit edges, underbody intakes, and rear fins, their dark woven texture contrasting with the polished white shell. A bold motorsport livery stripe runs continuously from bow to stern, formed by a wide red band edged with narrow black accents that follow the full length of the craft. Long rows of dark-tinted cabin windows trace the upper side, revealing illuminated interior decks, pale seating, structural ribs, and multiple levels of habitation at a scale that makes the vessel feel like a residential ship. The forward section has a compact glazed canopy flowing into the long window band, while the rear tapers into a clean carbon-fiber tail assembly. Soft, even studio lighting creates restrained reflections and a pale grounding shadow beneath the floating hull without any support. The surrounding field remains pure white and uncluttered, with no water, people, ground, or additional objects.
 
 ## Generation
+
+Reproduction: re-rendered through raven-image from the recorded seed, pixel-identical to the original made on 2026-11-27 by the scratchpad playground driver on Raven's ComfyUI (original time is the file's save time on Starfire). The original render was made 2026-11-27T17:00:56.634Z; this copy was made 2026-11-27T18:57:31Z.
 
 Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 20806447427340 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:57:31Z
 
