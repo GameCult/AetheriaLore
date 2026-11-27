@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-welded-armour-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
+Item: welded-armour · Welded armour
+Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with flowing white curves partly covered by crude welded armour plates, rough weld seams across the sculpted panels, cabin windows plated over with steel, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its elongated body sweeping diagonally from the lower left toward the upper right. Flowing white curves define the streamlined hull, with broad sculpted panels tapering into a raised nose and a long rear section. Crude welded armour plates partly cover the polished white shell: irregular gunmetal-grey steel plates sit across the central fuselage, foredeck, and side surfaces, their edges mismatched and secured by rough weld seams, darkened rivets, and thick beads of metal. Several plates overlap at uneven angles, with chipped edges, heat discoloration, and exposed fastening points. Rows of cabin windows run along the visible side of the hull, establishing the immense scale; each window is plated over with individual steel panes, while narrow gaps between them reveal dim amber interior light and the suggestion of a spacious inhabited cabin. The front section retains smooth white aerodynamic contours around the armored plating, ending in a rounded nose with recessed dark sensor apertures. Soft, even studio lighting creates restrained grey shadows beneath the hull without a ground plane or horizon. The craft has no landing gear, leaving its underside clean and uninterrupted against the white field.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 172568079750675 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:50:18Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

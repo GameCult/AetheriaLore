@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-two-decks-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
+Item: two-decks · Two decks
+Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with two decks under one flowing glossy white shell, an upper observation lounge with wraparound glass and a lower sleeping deck with a strip of windows, sweeping supercar panels, thrusters tucked under the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, with a streamlined body formed by one continuous flowing glossy white shell that wraps around two distinct decks. Its broad nose points toward the lower left while the stern recedes toward the upper right, revealing the full length and depth. The upper observation lounge rises beneath the front half of the shell as a wide wraparound glass volume, with curved panoramic windows sweeping around the bow and sides. Pale interior lighting reveals an open lounge with cream seating, low tables, and a panoramic horizonless view through the glass. Below it, the larger sleeping deck forms the lower section, enclosed by a long strip of evenly spaced cabin windows that follows the hull’s taper. Repeated rows of illuminated cabin windows indicate multiple private rooms and establish the vessel’s scale. Sweeping supercar-inspired panels flow across both decks, with long sculpted side surfaces, deep air intakes, narrow black seams, and polished metallic accents integrated into the white finish. At the rear, compact thrusters are tucked beneath the stern in recessed dark housings, their nozzles partly visible between the layered body panels. The craft has no landing gear, leaving its underside clean and uninterrupted. Soft, even studio lighting creates restrained reflections along the glossy shell without harsh shadows. The surrounding field remains pure white and empty, with no water, ground, people, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 214998318415542 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:34:43Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

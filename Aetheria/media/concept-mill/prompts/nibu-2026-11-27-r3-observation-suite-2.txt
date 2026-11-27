@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-observation-suite-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
+Item: observation-suite · Observation suite
+Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
+
+## Text sent to the upsampler
+
+A luxury spacecraft whose stern opens into a bubble observation suite with a large bed facing the stars, flowing white hull cradling it, short wings, twin thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the upper left while the stern opens toward the lower right. A flowing white hull cradles the vessel in a smooth, sculptural silhouette, with clean panel seams, satin-white surfaces, pale silver trim, and rows of dark blue cabin windows revealing the immense scale of the interior. At the rear, the open stern forms a vast bubble observation suite with a transparent curved shell. Inside, a large bed faces outward through the broad window toward a field of crisp stars, its white bedding aligned lengthwise along the suite. Slim wall panels, a compact bedside console, and a small reading lamp sit beside the bed without crowding it. The surrounding white hull wraps around the bubble like a protective shell, tapering into short swept wings on both sides. Two circular thrusters glow cool blue beneath the rear section, one on each side, with restrained exhaust halos contained close to their rims. The forward section narrows into a streamlined nose with evenly spaced cabin windows and flush access panels. Soft, even studio lighting creates pale grey shading beneath the hull and delicate reflections across the glass, while the background remains pure white. The spacecraft has no landing gear, water, people, logos, or lettering.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 176529202540878 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:48:05Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. the hull is open with a large gap and the object is asymmetric

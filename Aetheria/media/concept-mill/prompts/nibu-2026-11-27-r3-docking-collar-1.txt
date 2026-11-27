@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-docking-collar-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
+Item: docking-collar · Docking collar
+Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
+
+## Text sent to the upsampler
+
+An elegant luxury spacecraft with a polished docking collar ring on its dorsal spine, framed by flowing white hull panels, built to ride docked to a larger ship like a guest suite, cabin windows along both sides, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Polished digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to serve as a living ship, its streamlined body extending diagonally from the lower left toward the upper right. Flowing white hull panels wrap around the elongated fuselage in broad overlapping sections, with smooth ivory-white surfaces, narrow silver seams, and restrained metallic trim. Along the dorsal spine sits a polished docking collar ring, a wide circular structure built into the upper hull like an elegant guest-suite entrance, with concentric brushed-silver bands, a dark inner aperture, and clean radial joints. The spacecraft is docked to a larger ship through this collar, represented by the surrounding ship’s immense white structural shell cropped closely behind the ring as a seamless docking cradle rather than a separate background object. Rows of evenly spaced cabin windows run along both sides of the main hull, their dark blue glass revealing warm interior lights and suggesting spacious suites, private cabins, and continuous inhabited rooms. The windows decrease in size toward the rear, making the vessel’s scale clear. At the front, a tapered nose with a glossy black visor surrounds a recessed observation window and slim swept fins. Small maneuvering ports are integrated flush into the rear section, leaving the exterior free of landing gear. Soft, even studio lighting creates controlled reflections across the polished metal and white panels without hard shadows. The surrounding field remains pure white and uncluttered, with no water, ground, people, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 122672287054353 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:47:19Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. all checks passed

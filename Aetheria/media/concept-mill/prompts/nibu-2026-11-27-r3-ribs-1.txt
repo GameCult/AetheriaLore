@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-ribs-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
+Item: ribs · Ribs
+Group note: Odd angles on the brief. Most will miss; one might be her.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with a flowing white outer shell held by a few exposed sculpted ribs, dark machinery visible between them, cabin glass between the ribs, elegant and light, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its pointed nose near the upper left and its long body extending diagonally toward the lower right. A flowing white outer shell wraps around the hull in broad, seamless curves, held by a few exposed sculpted ribs that arc along the length of the vessel. Between the ribs, dark graphite machinery, recessed structural panels, and shadowed internal systems remain visible, while continuous bands of clear cabin glass run between the ribs. Rows of evenly spaced cabin windows reveal the immense scale of the interior, with warm neutral light illuminating pale seating, compact private compartments, and slender silhouettes of furnishings without any occupants. The white shell has a smooth showroom finish with clean panel transitions, narrow silver seams, and restrained highlights tracing its aerodynamic contours. At the rear, the tapered engine section is integrated into the body as a streamlined dark mechanical array beneath the white casing, with no separate landing gear or external supports. Soft, even studio lighting creates broad reflections across the glass and a pale grounding shadow directly beneath the hull. The surrounding field remains pure white and uncluttered, with generous empty space around the complete spacecraft.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 191407441011426 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:58:54Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

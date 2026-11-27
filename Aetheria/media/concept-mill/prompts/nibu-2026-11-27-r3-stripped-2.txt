@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-stripped-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Junkyard
+Item: stripped · Stripped
+Group note: Terminus Nibu: a degraded hull with high-grade systems inside.
+
+## Text sent to the upsampler
+
+A luxury spacecraft stripped by salvagers, most outer panels removed leaving a few sweeping white curves on a dark mechanical skeleton, still recognisably elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The ship is about thirty metres long and large enough to live in, its bow pointing toward the lower left while the long fuselage extends diagonally toward the upper right. Soft, even studio lighting defines the structure without a horizon or surrounding environment. The spacecraft has been stripped by salvagers: most outer panels are absent, exposing a dark mechanical skeleton of blackened titanium ribs, structural braces, ducts, cables, engine housings, and recessed internal framework. Only a few broad, sweeping white curves remain along the elegant upper fuselage and around the nose, tracing the original streamlined silhouette. Rows of small cabin windows run along the surviving side, their warm amber interiors revealing the immense scale of the vessel. Several window bays contain dimly lit seating silhouettes and curved partitions, while others read as dark glass set into the exposed frame. At the front, a tapered nose retains a polished white arc around a dense arrangement of sensor apertures and dark engine intakes. Along the underside, multiple circular propulsion units sit among open machinery bays, with several housings missing and their mounting rings exposed. Torn edges, bolt holes, scraped metal, and uneven panel remnants mark the salvage work. The rear section narrows into a skeletal tail assembly with two incomplete swept fins and empty engine mounts. The craft floats unsupported, with clean white space surrounding it and no ground plane, water, landing gear, people, debris, labels, or text.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 237460886584763 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:55:58Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The hull is cut open to reveal internal structure, lacks mirror symmetry, has thin struts connecting appendages, and features wire-thin lattice elements.

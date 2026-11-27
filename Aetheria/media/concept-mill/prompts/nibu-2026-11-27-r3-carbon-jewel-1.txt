@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-carbon-jewel-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
+Item: carbon-jewel · Carbon jewel
+Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft built like a jewel-cut hypercar, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its elongated body shaped like a jewel-cut hypercar with a low, wide nose, faceted side surfaces, and a tapering rear. Glossy white panels are set into an exposed woven carbon-fiber frame that follows the outer silhouette and wraps around the body in dark graphite sections. Sharp creases meet broad soft curves along the streamlined hull, with narrow panel gaps and polished edges defining the aerodynamic geometry. At the front, a pointed nose projects over a recessed cockpit section, while the cabin windows form long rows of angular, faceted panes extending through most of the craft’s length. Pale blue-grey reflections reveal multiple illuminated interior levels, including repeated seats, compact living spaces, and structural ribs, making the inhabited scale clear. Polished metal thruster bells sit in evenly spaced clusters along the lower sides and rear, each formed from concentric silver rings with dark central apertures. The craft has no landing gear, leaving the underside clean and uninterrupted. Soft, even studio lighting creates controlled highlights across the white shells and restrained shadows beneath the carbon weave. The complete spacecraft remains isolated against seamless pure white space, with generous blank margins around its nose, tail, and lowest thrusters.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 63809889967263 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:43:58Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The object is clearly a car, not a spacecraft, and lacks mirror symmetry.

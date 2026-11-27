@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-claim-stencils-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
+Item: claim-stencils · Claim stencils
+Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft with salvage-claim stencils and registry numbers painted over its glossy curves, paint scraped where older markings were removed, flowing panels, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The vessel is about thirty metres long and large enough to live in, its streamlined bow pointing toward the lower left while the long fuselage extends diagonally toward the upper right. Soft, even studio lighting creates broad highlights across its glossy pearl-white and silver curves without a horizon or surrounding environment. The spacecraft has a slender aerodynamic nose, swept-back fins integrated into the hull, flowing layered panels, recessed engine housings, and a continuous row of dark blue cabin windows running along most of its side. Through the windows, illuminated interior decks, pale walls, and compact silhouettes of furniture establish the immense inhabited scale. Salvage-claim stencils and registry numbers are painted directly over the glossy bodywork: "SALVAGE CLAIM 07", "SALVAGE CLAIM 12", and "REGISTRY NO. LX-30-784" appear in condensed black technical lettering across the forward and mid sections. Scratches, chipped edges, and exposed grey primer mark places where older markings were scraped away, leaving irregular patches around the stencils. Small identification plates near the rear read "CLAIMED VESSEL" and "LX-30-784". The bow carries a narrow black band and a small geometric insignia without a brand name. The hull remains unobstructed, with no landing gear, supports, water, or people; only the complete spacecraft and restrained shadows beneath its curved surfaces against the clean white field.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 168379782640407 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:51:48Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

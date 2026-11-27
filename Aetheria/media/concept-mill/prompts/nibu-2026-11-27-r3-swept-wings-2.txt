@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-swept-wings-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Wildcards
+Item: swept-wings · Swept wings
+Group note: Odd angles on the brief. Most will miss; one might be her.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft with short swept wings that flow out of its hull panels like sculpted fenders, glossy white, smoked cabin glass, thrusters at the wingtips, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body extending diagonally from the lower left toward the upper right while remaining fully visible. Its glossy white hull has smooth showroom-finished panels, narrow panel seams, rounded contours, and a broad tapered nose. Short swept wings flow directly from the side hull panels like sculpted fenders, integrated into the body rather than mounted on separate supports. Each wing ends in a compact thruster assembly at its tip, with dark metallic nozzles and restrained blue-white exhaust glows. A wide smoked-glass cabin wraps around the central section, revealing rows of evenly spaced cabin windows that establish the vessel’s scale; warm interior lights illuminate pale seating decks, curved corridors, and several levels of living space behind the tinted glass. The forward windows are larger and brighter, while the rear windows recede along the hull. Soft, even studio lighting creates clean highlights across the polished white surfaces without harsh shadows. The craft has no landing gear, leaving the underside unobstructed. The surrounding field remains pure white and empty, with only a pale grounding shadow beneath the ship’s silhouette and generous white space around every wingtip and thruster.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 246643095593300 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T19:00:01Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

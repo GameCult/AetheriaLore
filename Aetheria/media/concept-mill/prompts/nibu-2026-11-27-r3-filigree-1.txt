@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-filigree-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
+Item: filigree · Filigree
+Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
+
+## Text sent to the upsampler
+
+A hyper-luxury spacecraft with fine engraved filigree inlays on its glossy white hull panels, champagne-gold trim along the creases, smoked cabin glass, a bedroom skylight, slim thrusters, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its pointed bow facing toward the lower left while the long body extends diagonally toward the upper right. Soft, even studio lighting creates broad highlights across the glossy white hull without a visible floor or horizon. Fine engraved filigree inlays cover selected white hull panels in symmetrical curling botanical patterns, bordered by narrow champagne-gold trim that follows every major panel crease, access seam, and tapered contour. Rows of dark smoked cabin windows run along the side, revealing the immense scale of the interior through repeated rectangular window bays; warm amber cabin lights illuminate restrained glimpses of beds, seating, and corridors inside. Near the upper center, a large oval bedroom skylight glows pale blue-white within the cabin glass. The streamlined nose has layered white plating, gold-edged intakes, and delicate filigree around the forward section. Along the underside, several slim recessed thrusters form evenly spaced champagne-gold nozzles, each surrounded by a compact metallic housing. The hull remains clean and unmarked, with flush panel joints and polished surfaces free of scuffs. The craft has no landing gear, leaving its underside open against the white field. A sparse background contains only seamless white space and a restrained pale shadow beneath the hull, preserving the isolated presentation.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 139305147340745 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:46:08Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

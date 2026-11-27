@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-stretched-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
+Item: stretched · Stretched
+Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
+
+## Text sent to the upsampler
+
+A very long and low luxury spacecraft, needle bow, hull four times longer than wide, flowing panels pulled back as if in motion, gloss pearl paint, a continuous ribbon of cabin windows, thrusters stacked at the stern, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and stretches horizontally across most of the frame, its hull measuring four times longer than it is wide. At the left, the needle-like bow tapers to a fine point; at the right, the broad stern carries the engine assembly. Gloss pearl-white paint covers the elongated body, reflecting pale silver highlights and muted blue-grey tones across flowing, streamlined panels that sweep backward as if pulled by motion. A continuous ribbon of large cabin windows runs along the upper side of the hull from bow to stern, revealing rows of illuminated interiors and making the vessel’s residential scale clear. The windows form evenly spaced bands of warm amber light, with individual compartments containing pale walls, dark seats, and small tables reduced to simple interior shapes. Narrow metallic seams trace the sculpted side panels without interrupting the smooth aerodynamic silhouette. At the rear, multiple compact thrusters are stacked in orderly vertical banks around the stern, each surrounded by a dark graphite housing and a restrained blue-white exhaust glow. Soft, even studio lighting defines the pearl finish without hard shadows. The spacecraft has no landing gear, water, markings, logos, or surrounding scenery; only a clean white field and a pale grounding shadow beneath the hull.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 95555121158082 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:42:39Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

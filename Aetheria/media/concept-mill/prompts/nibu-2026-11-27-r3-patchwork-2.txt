@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-patchwork-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
+Item: patchwork · Patchwork
+Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
+
+## Text sent to the upsampler
+
+A luxury spacecraft repaired many times, panels in three shades of white and grey, some original glossy curved panels and some flat replacements, riveted patches, worn but elegant, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire vessel contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its broad central body extending diagonally from the lower left toward the upper right while remaining fully visible. Soft, even studio lighting creates restrained highlights and pale grey shadows across the hull without a horizon or surrounding environment. The streamlined bow has a tapered nose, swept-back fins, recessed engine housings, and a dark graphite-grey engine aperture integrated into the rear section. Its exterior is assembled from panels in three shades of white and grey: bright pearl white, cool silver grey, and charcoal grey. Original glossy curved panels sweep around the nose and upper fuselage, reflecting narrow bands of light, while many flat replacement panels form angular seams across the midsection. Rows of riveted patches overlap older sections, including rectangular access plates, mismatched metal inserts, worn edges, shallow dents, and several repaired seams that follow the contours of earlier repairs. Long rows of evenly spaced cabin windows run along the side, their dark blue-grey glass revealing illuminated interior decks and making the ship’s residential scale clear. The hull includes broad habitation modules, recessed balconies, antenna arrays, communication masts, and compact maneuvering thrusters built directly into the body. The craft floats unsupported, with no landing gear beneath it. The background remains pure white, with only a diffuse grounding shadow directly below the hull and generous blank space around the complete silhouette.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 66548889810477 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:53:00Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. all checks passed

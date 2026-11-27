@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-primer-panel-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
+Item: primer-panel · Primer panel
+Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft with flowing glossy white curves, one hull panel replaced with a crude flat panel in raw grey primer, mismatched bolts, the original sweeping lines interrupted, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined bow pointing toward the lower left while the long body extends diagonally toward the upper right. Flowing glossy white curves wrap around the hull in broad overlapping arcs, with smooth fins, recessed engine housings, and tapered contours suggesting an elegant high-end interior. Rows of evenly spaced cabin windows run along the visible side, their dark blue-grey glass revealing warm interior lights and establishing the immense scale of the vessel. One hull panel near the center has been replaced by a crude rectangular patch of raw grey primer, interrupting the original sweeping lines. The replacement panel has hard straight edges, an uneven surface, mismatched bolt sizes, exposed fasteners, and several oversized temporary screws. Soft, even studio lighting creates restrained highlights across the white shell without a surrounding environment. The craft has no landing gear; its underside remains clean and uninterrupted, ending in compact engine forms integrated into the rear. The background contains only seamless white space with a pale grounding shadow beneath the hull and ample blank margins around the complete spacecraft.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 131431155618634 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:49:16Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

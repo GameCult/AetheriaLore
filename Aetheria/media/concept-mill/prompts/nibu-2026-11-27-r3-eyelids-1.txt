@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-eyelids-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
+Item: eyelids · Eyelids
+Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft with a soft-glowing sensor band across its bow shaded by curved panels like eyelids, giving it a gentle attentive face, flowing white hull, long cabin windows behind, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined bow pointing toward the lower left while the long body extends diagonally toward the upper right. Its flowing white hull has a smooth, showroom-clean finish, with broad curved panels sweeping over the bow like closed eyelids. Across the front sits a soft-glowing sensor band integrated into the panel line, forming a gentle attentive face through two luminous pale blue-white eyes and a restrained arc-shaped brow. The sensor band emits an even cool glow without harsh highlights. Behind it, the bow tapers into a slender nose surrounded by layered white shell plates and narrow silver seams. Long rows of dark-tinted cabin windows run along the side of the vessel, revealing warm ivory interiors and establishing the scale of a spacious residential cabin. The windows form a continuous ribbon behind the bow, with several larger panoramic sections near the middle and smaller repeated panes toward the rear. The tail narrows into a clean swept-back profile with flush access panels and no external supports. Soft, even studio lighting creates pale grey shading beneath the curved hull and restrained reflections across the glossy surfaces. The craft floats unsupported, with no landing gear, water, ground plane, people, or surrounding objects; only a minimal diffuse shadow follows the underside against the seamless white background.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 5911876206056 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:46:45Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

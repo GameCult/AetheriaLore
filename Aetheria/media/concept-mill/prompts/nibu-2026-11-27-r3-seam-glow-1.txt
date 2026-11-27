@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-seam-glow-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group The suite
+Item: seam-glow · Seam glow
+Group note: A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with soft warm light glowing through the seams between its curved hull panels and through privacy-tinted cabin windows, glossy white hull, elegant and inviting, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body extending diagonally from the lower left toward the upper right while remaining fully visible. Its broad nose points toward the left foreground, with a smooth curved bow, tapered rear section, and long cylindrical hull. The glossy white exterior consists of large interlocking curved hull panels separated by narrow recessed seams. Warm amber light glows through every seam, tracing the contours of the fuselage without harsh highlights. Rows of privacy-tinted cabin windows run along the side, their dark blue-grey glass revealing only warm interior illumination; the evenly spaced windows diminish toward the rear and make the immense scale of the inhabited vessel clear. The cabin windows have rounded corners and slim metallic frames, with several larger panoramic sections near the front. Soft, even studio lighting creates restrained reflections across the polished white shell, while pale gold trim follows the nose, window line, and swept rear fins. The craft has a clean, unbroken silhouette with no landing gear, engines, supports, or external platform structures. Its rear ends in a smooth tapered form with two compact integrated engine housings flush into the body. The surrounding field remains pure white, with only a diffuse grounding shadow beneath the hull and generous blank space around the complete spacecraft.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 12957553510182 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:45:37Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. all checks passed

@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-offset-bridge-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
+Item: offset-bridge · Offset bridge
+Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
+
+## Text sent to the upsampler
+
+An asymmetric luxury spacecraft with the bridge offset to one side like a racing car driver pod, the flowing hull sweeping around it, glossy white, a long cabin skylight on the other side, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic 3D concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body sweeping diagonally from the lower left toward the upper right. Soft, even studio lighting creates broad highlights across the glossy white hull without hard shadows. The asymmetric design resembles a racing car cockpit: on the left side, the bridge forms a compact, forward-projecting driver pod with a dark smoked canopy, angular glass windscreen, and enclosed control cabin set deep into the hull. The flowing white body wraps around this offset bridge in a low, sculpted curve, narrowing into layered fins and recessed engine channels before expanding into a long tapered rear section. Across the opposite side, a long continuous cabin skylight follows the upper surface of the hull, paired with rows of evenly spaced panoramic cabin windows that reveal the immense scale of the interior. Through the windows, pale illuminated rooms, curved seating bays, and structural ribs can be seen without occupants. The central hull flows backward in broad aerodynamic arcs, with polished panel seams, flush access hatches, and clean unbroken surfaces. At the far end, the elongated tail tapers into a smooth white point with restrained metallic detailing. The craft has no landing gear, exhaust plume, water, or surrounding scenery; only a pale grounding shadow beneath it separates the isolated form from the seamless white background.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 221745488661492 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:41:15Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

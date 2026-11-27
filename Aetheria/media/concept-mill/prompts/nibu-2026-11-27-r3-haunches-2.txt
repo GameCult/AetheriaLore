@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-haunches-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Showroom
+Item: haunches · Haunches
+Group note: Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury.
+
+## Text sent to the upsampler
+
+A small luxury spacecraft with pronounced rear haunches over its engines, a narrow waist and a wide stern, flowing hull panels overlapping like scales, gloss ivory paint, a black glass bridge set far forward, a long skylight over the main cabin, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its bow pointing toward the upper left while the broad stern extends toward the lower right. Soft, even studio lighting creates restrained highlights across the hull without a visible floor or horizon. The compact, elegant vessel has pronounced rear haunches rising over its engines, a narrow waist through the middle section, and a wide stern. Its streamlined body is finished in immaculate gloss ivory paint, with overlapping hull panels flowing along the length like fitted scales. At the far forward sits a black glass bridge with a dark reflective canopy and a low angular profile. A long panoramic skylight runs over the main cabin behind the bridge. Rows of evenly spaced cabin windows continue along both sides of the central body, their dark blue-grey glazing revealing the immense scale of the living quarters. The broad rear section carries recessed engine housings integrated beneath the haunches, with smooth black intakes and no exposed landing gear. The wide stern tapers into layered ivory fins and sculpted engine surrounds. The craft remains isolated against uninterrupted white space, with only a pale grounding shadow directly beneath it and no water, people, support structures, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 253716333830623 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:34:14Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

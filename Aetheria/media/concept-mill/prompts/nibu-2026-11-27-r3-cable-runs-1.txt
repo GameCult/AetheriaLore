@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-cable-runs-1
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Custody scars
+Item: cable-runs · Cable runs
+Group note: Centuries of owners: refits, repairs and claims layered over the original elegance.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with bundles of external cables and pipes strapped along its flowing white hull by later crews, a crude sensor mast added on top, the original sculpted lines still visible, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Digital concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained in the square composition. The spacecraft is about thirty metres long and large enough to serve as a living vessel, its pointed bow near the lower left and its long flowing white hull extending toward the upper right. Soft, even studio lighting creates pale grey shading beneath the hull while leaving the surrounding field clean and unmarked. The original sculpted lines remain clearly visible across the smooth white body: broad aerodynamic curves, recessed channels, tapered fins, and sweeping contours shaped into the hull. Rows of dark blue cabin windows run along the side, revealing warm interior lights and establishing the immense scale of the inhabited ship. Bundles of external cables and pipes have been strapped along the hull by later crews. Thick black and silver cable bundles cross the midsection in heavy loops, secured by mismatched metal clamps and broad straps, while rigid pipes, valves, junction boxes, and narrow conduits follow the same curved profile. A crude sensor mast rises from the top of the rear half, assembled from a thin steel pole, improvised brackets, a small antenna dish, and several boxy sensor units. The craft has no landing gear, with its underside ending cleanly against open space. Its streamlined nose carries a dark glass cockpit canopy and compact maneuvering housings integrated into the body. The white finish remains polished around the sculpted lines, while scuffs and dull patches surround the later additions.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 99946281084660 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:52:15Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. symmetric

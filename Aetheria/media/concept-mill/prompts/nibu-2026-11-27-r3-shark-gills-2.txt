@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-shark-gills-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
+Item: shark-gills · Shark gills
+Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
+
+## Text sent to the upsampler
+
+A luxury spacecraft with rows of deep curved gill vents along each flank glowing faintly from within, flowing white hull, pronounced haunches, black bridge glass, a skylight over the main suite, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Polished concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its streamlined body extending diagonally from the lower left toward the upper right while remaining fully visible. Its flowing white hull has a smooth, showroom-clean finish, broad haunches rising behind the central cabin, and tapered rear contours. Along both flanks, multiple orderly rows of deep curved gill vents follow the length of the hull, each recessed opening glowing faintly from within with a dim pearl-white light. A continuous band of dark cabin windows runs along the side, revealing rows of illuminated interior compartments and establishing the immense scale of the vessel. Above the forward section, a glossy black bridge wraps around the upper hull, its wide curved glass forming a dark reflective canopy with no visible framework. Behind it, the main suite rises beneath a large oval skylight set into the white roof. The central living area contains pale cream walls, restrained furnishings, and warm interior illumination seen through the cabin windows. The bow is clean and sculptural, with narrow swept fins integrated into the body and no external supports. Soft, even studio lighting creates restrained grey shading beneath the hull without a ground plane or horizon. The surrounding field remains pure white and empty, with no water, landing gear, people, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 106767566261792 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:43:35Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-27-r3-blade-forest-2
+
+Bench: Nibu (nibu) · round r3 (2026-11-27-r3) · group Turned up to 11
+Item: blade-forest · Blade forest
+Group note: Push the supercar language past anything that could drive on a road, at yacht scale.
+
+## Text sent to the upsampler
+
+A luxury spacecraft covered in dozens of thin aerodynamic blades fanning back along its flanks and stern, glossy white blades over a black carbon core, sharp bow, glowing thruster cluster in a deep rear diffuser, in showroom condition, Concept art render of a single luxury spacecraft about thirty metres long, large enough to live in, rows of cabin windows showing its scale, floating in empty white space, three-quarter front view from slightly above, the whole craft in frame, soft even studio lighting, no water, no landing gear, no people
+
+## Final caption
+
+The exact text the image model's encoder received.
+
+Photorealistic concept art render of a single luxury spacecraft floating in empty white space, shown in a three-quarter front view from slightly above with the entire craft contained within the square composition. The spacecraft is about thirty metres long and large enough to live in, its sharp pointed bow facing toward the upper left while the broad stern extends toward the lower right. Its streamlined black carbon-fiber core has a glossy finish, with dozens of thin aerodynamic blades fanning backward along both flanks and across the stern in dense, orderly rows. Each blade is glossy white, narrow at the base, and swept into a long tapered point, forming layered fins that follow the craft’s contours without obscuring its silhouette. Rows of evenly spaced cabin windows run along the central body, their pale blue glass revealing illuminated interior decks, compact seating areas, and the immense scale of the vessel. Soft, even studio lighting creates clean highlights across the white blades and restrained reflections on the dark carbon shell. At the rear, a deep sculpted diffuser surrounds a concentrated cluster of glowing thrusters, with bright white-blue exhaust cores and a controlled cyan halo contained around the engine openings. The hull remains pristine and showroom-clean, with smooth panel seams, polished edges, and no surface grime. The craft has no landing gear, leaving it suspended against the featureless white background with only a pale grounding shadow beneath the lower hull.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 278763930799865 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-27T18:40:03Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 
