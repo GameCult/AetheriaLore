@@ -621,6 +621,21 @@ $narrow: "(max-width: 800px)";
     &:focus-visible img {
       outline: 1px solid var(--cm-action);
     }
+
+    // A bench render's structural grade: it ranks, it never hides.
+    .cm-grade {
+      display: block;
+      font-weight: 400;
+      color: var(--cm-new);
+
+      &.is-pass {
+        color: var(--cm-data);
+      }
+
+      &.is-fail {
+        color: var(--cm-scrap);
+      }
+    }
   }
 }
 

@@ -18,6 +18,11 @@
 # .md record) relative to the renders root, for variants the build ingests.
 # `pick: true` marks the lab's choice (shown as LAB PICK and opened first).
 # `operator` holds a verdict the operator gave on that render, verbatim.
+#
+# Flux bench renders (the prompt benches) are not listed here. benches/<bench>.yaml
+# holds a bench's prompts and the operator's words on its renders (keyed by image
+# id), rounds/<bench>/ holds each frozen round, and bench.mjs renders them through
+# raven-image. build.mjs adds one row per bench item to the manifest.
 
 # The vote slot in the readout stays hidden until this is enabled and an
 # endpoint exists (planned: Bifrost vote API, concept-mill-votes-plan.md).

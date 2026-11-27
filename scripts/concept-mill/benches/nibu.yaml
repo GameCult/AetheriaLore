@@ -1,0 +1,206 @@
+# A Concept Mill prompt bench: versioned prompt data for one ship, read by
+# bench.mjs (plan, captions, render, screen) and build.mjs (the Mill's rows).
+#
+# This file owns the prompt text, the item identity and the operator's word on
+# the bench's renders. It owns no prompt rule: `rules` points at the guideline
+# section that does, and the standard frame clause is read from there.
+#
+# Item ids are explicit, stable and never reused; they are never positions.
+# A round recipe (rounds/nibu/) freezes what was sent to Raven. Per-image
+# fields (operator, pick, screen_override) are set only with the operator's
+# word, keyed by image id (<bench>-<round>-<item>-<k>).
+
+bench: nibu
+title: Nibu
+
+# Ship-level readout, shared by every row of this bench.
+ship:
+  faction: Alakrita
+  code: ALK
+  role: Space yacht
+  desig: Nibu stand-in
+  crew: TBD
+  mass: TBD
+
+brief: >-
+  Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a
+  self-contained home that can ride docked to a larger ship, with a full living
+  space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an
+  extended, private and secure romp. Alakrita language: 2010s supercars turned
+  up to 11, carried by flowing curves and layered sweeping panels, a glossy
+  shell, dark mechanism glimpsed through deliberate openings, not a car
+  silhouette. Centuries of crews and refits; in Terminus she comes out of a
+  junkyard, a degraded hull with high-grade systems inside.
+
+rules: "Aetheria/Brainstorming/Faction Ship Concept Prompts.md#Prompting for Image-to-3D"
+
+# A prompt is these blocks in order, joined by ", ": the item text, the group's
+# clause (if it has one), the frame.
+compose: [item, group, frame]
+
+# `frame: standard` reads the guideline's "Standard frame clause" line. An
+# override carries its reason.
+frame:
+  reason: >-
+    Glossy hyper-luxury craft at living scale; the standard clause says matte
+    finishes throughout. Frozen as rendered on 2026-11-27 so the recorded seeds
+    reproduce.
+  text: >-
+    Concept art render of a single luxury spacecraft about thirty metres long,
+    large enough to live in, rows of cabin windows showing its scale, floating
+    in empty white space, three-quarter front view from slightly above, the
+    whole craft in frame, soft even studio lighting, no water, no landing gear,
+    no people
+
+groups:
+  - key: showroom
+    title: "Showroom"
+    note: "Nibu as Alakrita built her: a small luxury spacecraft with a full living space, 28th-century hyper-luxury."
+    clause: "in showroom condition"
+    items:
+      - id: pearl
+        name: "Pearl"
+        text: "A small luxury spacecraft about thirty metres long, glossy pearl-white hull of long flowing curves, layered sweeping side panels like hypercar fenders, a long band of smoked lounge windows along each flank, dark graphite machinery glimpsed through a few deliberate vents, twin rear thruster nozzles"
+      - id: teardrop
+        name: "Teardrop"
+        text: "A compact luxury spacecraft shaped like a stretched teardrop, deep sculpted scoops flowing from bow to stern, glossy white bodywork over a dark carbon keel, a panoramic glass lounge at the bow, rows of cabin portholes, recessed thrusters"
+      - id: blade-wedge
+        name: "Blade wedge"
+        text: "A sharp wedge-shaped luxury spacecraft, faceted bow sweeping back into muscular rear haunches, layered aero blades along the flanks, gloss white with exposed carbon inserts, slit windows of a full living deck, four thrusters set in a low rear diffuser"
+      - id: haunches
+        name: "Haunches"
+        text: "A small luxury spacecraft with pronounced rear haunches over its engines, a narrow waist and a wide stern, flowing hull panels overlapping like scales, gloss ivory paint, a black glass bridge set far forward, a long skylight over the main cabin"
+      - id: two-decks
+        name: "Two decks"
+        text: "A luxury spacecraft with two decks under one flowing glossy white shell, an upper observation lounge with wraparound glass and a lower sleeping deck with a strip of windows, sweeping supercar panels, thrusters tucked under the stern"
+      - id: split-hull
+        name: "Split hull"
+        text: "A small luxury spacecraft whose hull divides into two sweeping side pods joined by a sculpted glass bridge lounge, flowing curves, gloss white over gunmetal, air gaps between panels revealing pipes and actuators"
+      - id: long-bow
+        name: "Long bow"
+        text: "A sleek luxury spacecraft with a seamless monocoque hull, a long low bow, cab-forward bridge glass, a sweeping shoulder line from bow to stern, carbon splitter fins, small precise thrusters, a discreet boarding ramp"
+      - id: reactor-under-glass
+        name: "Reactor under glass"
+        text: "A small luxury spacecraft with a glass engine cover over its stern showing a polished reactor and coiled conduits like a mid-engine supercar, flowing white hull wrapping a full living cabin with long windows, low wide stance"
+  - key: eleven
+    title: "Turned up to 11"
+    note: "Push the supercar language past anything that could drive on a road, at yacht scale."
+    clause: "in showroom condition"
+    items:
+      - id: triple-fender
+        name: "Triple fender"
+        text: "A luxury spacecraft with three layers of overlapping sweeping fender panels down each side, each layer peeling away from the hull to show dark machinery beneath, glossy white, low wide stance, a long band of cabin glass"
+      - id: blade-forest
+        name: "Blade forest"
+        text: "A luxury spacecraft covered in dozens of thin aerodynamic blades fanning back along its flanks and stern, glossy white blades over a black carbon core, sharp bow, glowing thruster cluster in a deep rear diffuser"
+      - id: all-diffuser
+        name: "All diffuser"
+        text: "A small luxury spacecraft whose entire stern is a sculpted diffuser of vertical fins with six thruster nozzles between them, flowing white hull forward with a glass lounge, aggressive and wide"
+      - id: offset-bridge
+        name: "Offset bridge"
+        text: "An asymmetric luxury spacecraft with the bridge offset to one side like a racing car driver pod, the flowing hull sweeping around it, glossy white, a long cabin skylight on the other side"
+      - id: stretched
+        name: "Stretched"
+        text: "A very long and low luxury spacecraft, needle bow, hull four times longer than wide, flowing panels pulled back as if in motion, gloss pearl paint, a continuous ribbon of cabin windows, thrusters stacked at the stern"
+      - id: shark-gills
+        name: "Shark gills"
+        text: "A luxury spacecraft with rows of deep curved gill vents along each flank glowing faintly from within, flowing white hull, pronounced haunches, black bridge glass, a skylight over the main suite"
+      - id: carbon-jewel
+        name: "Carbon jewel"
+        text: "A small luxury spacecraft built like a jewel-cut hypercar, glossy white panels set into an exposed woven carbon frame, sharp creases meeting soft curves, polished metal thruster bells, faceted cabin windows"
+      - id: spoiler-crown
+        name: "Spoiler crown"
+        text: "A luxury spacecraft with a huge swan-neck spoiler wing arching over its stern, flowing white hull, sculpted side intakes, the wing struts carrying thrusters, a sun deck under glass"
+  - key: suite
+    title: "The suite"
+    note: "A full living space for a billionaire bachelor's extended, private and secure romp: lounge, bedroom, bath, galley."
+    clause: "in showroom condition"
+    items:
+      - id: glass-belly
+        name: "Glass belly"
+        text: "A small luxury spacecraft with its lounge and bedroom visible through a curved glass belly, warm light inside, flowing white luxury hull above, sweeping panels, discreet thrusters"
+      - id: seam-glow
+        name: "Seam glow"
+        text: "A luxury spacecraft with soft warm light glowing through the seams between its curved hull panels and through privacy-tinted cabin windows, glossy white hull, elegant and inviting"
+      - id: filigree
+        name: "Filigree"
+        text: "A hyper-luxury spacecraft with fine engraved filigree inlays on its glossy white hull panels, champagne-gold trim along the creases, smoked cabin glass, a bedroom skylight, slim thrusters"
+      - id: eyelids
+        name: "Eyelids"
+        text: "A small luxury spacecraft with a soft-glowing sensor band across its bow shaded by curved panels like eyelids, giving it a gentle attentive face, flowing white hull, long cabin windows behind"
+      - id: docking-collar
+        name: "Docking collar"
+        text: "An elegant luxury spacecraft with a polished docking collar ring on its dorsal spine, framed by flowing white hull panels, built to ride docked to a larger ship like a guest suite, cabin windows along both sides"
+      - id: observation-suite
+        name: "Observation suite"
+        text: "A luxury spacecraft whose stern opens into a bubble observation suite with a large bed facing the stars, flowing white hull cradling it, short wings, twin thrusters"
+      - id: private-and-secure
+        name: "Private and secure"
+        text: "A discreet hyper-luxury spacecraft, flowing glossy white hull with privacy-tinted windows, flush-fitting armoured shutters ready to close over the cabin glass, concealed sensor blisters, no visible markings"
+  - key: custody
+    title: "Custody scars"
+    note: "Centuries of owners: refits, repairs and claims layered over the original elegance."
+    items:
+      - id: primer-panel
+        name: "Primer panel"
+        text: "A small luxury spacecraft with flowing glossy white curves, one hull panel replaced with a crude flat panel in raw grey primer, mismatched bolts, the original sweeping lines interrupted"
+      - id: industrial-collar
+        name: "Industrial collar"
+        text: "An elegant luxury spacecraft with a heavy industrial docking collar bolted onto its graceful dorsal spine, thick cables strapped along the hull, glossy white paint scuffed around the new hardware"
+      - id: welded-armour
+        name: "Welded armour"
+        text: "A luxury spacecraft with flowing white curves partly covered by crude welded armour plates, rough weld seams across the sculpted panels, cabin windows plated over with steel"
+      - id: wrong-thruster
+        name: "Wrong thruster"
+        text: "A sleek luxury spacecraft with one of its elegant thrusters replaced by a blocky industrial thruster from another maker, mismatched colours, flowing hull otherwise intact"
+      - id: claim-stencils
+        name: "Claim stencils"
+        text: "A small luxury spacecraft with salvage-claim stencils and registry numbers painted over its glossy curves, paint scraped where older markings were removed, flowing panels"
+      - id: cable-runs
+        name: "Cable runs"
+        text: "A luxury spacecraft with bundles of external cables and pipes strapped along its flowing white hull by later crews, a crude sensor mast added on top, the original sculpted lines still visible"
+      - id: patchwork
+        name: "Patchwork"
+        text: "A luxury spacecraft repaired many times, panels in three shades of white and grey, some original glossy curved panels and some flat replacements, riveted patches, worn but elegant"
+  - key: junkyard
+    title: "Junkyard"
+    note: "Terminus Nibu: a degraded hull with high-grade systems inside."
+    items:
+      - id: gleam-within
+        name: "Gleam within"
+        text: "A derelict luxury spacecraft with faded cracked white paint and pitted flowing panels, but pristine gleaming high-tech machinery visible through its openings and broken windows"
+      - id: yellowed-pearl
+        name: "Yellowed pearl"
+        text: "An old luxury spacecraft whose pearl paint has yellowed and flaked, several hull panels missing to expose immaculate polished mechanisms underneath, flowing curves still graceful"
+      - id: cracked-glass
+        name: "Cracked glass"
+        text: "An abandoned luxury spacecraft with its lounge glass cracked and patched with metal plates, dented flowing white hull, a thruster bell scorched dark, sculpted lines intact"
+      - id: half-restored
+        name: "Half restored"
+        text: "A small luxury spacecraft half restored: one side glossy white with flowing sculpted panels and clean cabin glass, the other side bare frame and exposed machinery"
+      - id: stripped
+        name: "Stripped"
+        text: "A luxury spacecraft stripped by salvagers, most outer panels removed leaving a few sweeping white curves on a dark mechanical skeleton, still recognisably elegant"
+  - key: wild
+    title: "Wildcards"
+    note: "Odd angles on the brief. Most will miss; one might be her."
+    clause: "in showroom condition"
+    items:
+      - id: wing-body
+        name: "Wing-body"
+        text: "A luxury spacecraft with a wide, flat, flowing wing-body that tapers to a whip-thin tail, gill slits along its underside showing dark machinery, glossy white top with a long cabin skylight"
+      - id: cut-crystal
+        name: "Cut crystal"
+        text: "A luxury spacecraft with the faceted, jewel-like proportions of cut crystal, a sculpted glossy white hull rising to a faceted glass lounge on top, flowing curves meeting crisp facets, precise thrusters"
+      - id: racing-livery
+        name: "Racing livery"
+        text: "A luxury spacecraft with flowing hypercar curves and a bold motorsport livery stripe running bow to stern, glossy white base, carbon aero details, long cabin windows"
+      - id: plan-view
+        name: "Plan view"
+        text: "A luxury spacecraft whose top-down outline is a hypercar plan view stretched into a dart, flowing white panels, deep side intakes, a glass lounge at the centre, thrusters at the stern"
+      - id: ribs
+        name: "Ribs"
+        text: "A luxury spacecraft with a flowing white outer shell held by a few exposed sculpted ribs, dark machinery visible between them, cabin glass between the ribs, elegant and light"
+      - id: swept-wings
+        name: "Swept wings"
+        text: "A small luxury spacecraft with short swept wings that flow out of its hull panels like sculpted fenders, glossy white, smoked cabin glass, thrusters at the wingtips"
