@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-single-ring-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Machinery glimpsed
+Item: single-ring · Single ring · safe
+Group note: The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, shown in a centered three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, oriented diagonally with its rounded nose toward the upper left and its stern toward the lower right. At the centre of the stern, one large polished steel thruster ring fills the central rear section, formed as a broad circular annulus with reflective metallic surfaces and dark inner recesses. Copper louvred vents ring the thruster ring, their narrow slats catching warm highlights. A long, low, glossy body flows forward from the stern in midnight-blue pearl shell, tapering into a smooth streamlined silhouette. Along each flank, a continuous band of dark lounge windows follows the hull, each window divided by slim black mullions and reflecting muted interior lights. At the nose, a rounded bridge of curved black glass wraps around the upper hull, with a smooth transparent canopy and a compact bridge profile. Soft key light from the upper left creates controlled highlights across the pearl-shell hull and gentle form shadows beneath the vessel. The polished steel ring, copper louvres, black glass, and midnight-blue body remain distinct, while the uncluttered background contains no ground line, stars, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 15501557381790 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:56:51Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

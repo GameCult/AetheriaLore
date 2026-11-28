@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-rosebud-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: rosebud · Rosebud · moonshot
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the silhouette of a rosebud: four thick, glossy, overlapping petal panels form a tight spiral around the vessel. Each petal is clad in deep crimson lacquer with champagne-gold trim lines tracing its curved edges. The innermost petal parts at the front to reveal the bridge glass, a broad faceted window wrapping around the forward cabin. Between the second and third petals, a continuous band of dark-tinted lounge windows runs along the side, divided into evenly spaced rectangular panes by narrow champagne frames. The remaining three petals curve backward in a compact spiral, their polished surfaces carrying restrained reflections from the key light. At the rear, the petals merge into a smooth sepal-green base shaped like a tapered calyx. Two graphite thruster nozzles sit symmetrically near the rear, each formed as a short cylindrical housing with a dark recessed opening. The spacecraft remains fully contained within the composition, with no separate components or surrounding objects. A large soft key light falls from the upper left, producing controlled highlights across the crimson lacquer and gentle form shadows beneath the hull, while the light gray background remains uniform and untextured.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 77712175186450 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:40:21Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

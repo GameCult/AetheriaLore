@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-skylight-spine-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Rooms you can see
+Item: skylight-spine · Skylight spine · safe
+Group note: The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous clear margin around the entire vessel. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its wide stern points toward the lower left while the bow extends toward the upper right, keeping the full silhouette unobstructed. The silver-white glossy shell forms thick, smooth flanks that fall away on both sides of the long central body. A single continuous bronze-framed glass skylight runs along the whole spine from bow to stern. Through this skylight, the interior is clearly visible as three adjoining spaces arranged in row: a lounge at the forward end with cream sofas and low tables, a galley in the middle with pale counters and compact cabinetry, and a bedroom at the rear with a neatly made bed and warm bedside lamps. Warm amber light fills all three sections, illuminating cream walls, pale wood trim, and restrained furnishings. A narrow band of evenly spaced dark-framed windows follows the visible side flank beneath the skylight. At the broad stern, two large graphite-gray thruster nozzles sit side by side, each formed from concentric metallic rings with dark recessed openings. Soft key light from the upper left creates gentle form shadows beneath the hull and along the bronze framework, while controlled highlights trace the curved silver-white shell.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 46096408583115 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:53:36Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. the hull is cut open to reveal the interior, violating the closed condition

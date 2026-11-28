@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-river-stone-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: river-stone · River stone · safe
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, presented in a centered three-quarter view from slightly above with a moderate lens and generous clear margin on every side. The complete ship is about thirty metres long and follows the smooth silhouette of a river pebble: one low, rounded, seamless glossy oval body with no visible panel seams, fins, antennae, or external hull breaks. Its warm gray stone-pearl lacquer surface has a polished mineral sheen, with broad highlights curving across the upper dorsal plane and gentle form shadows beneath the lower side. A single thin dark line runs around the middle of the oval as a continuous band of closely spaced white-gold cabin windows, forming an uninterrupted luminous glass window band that wraps around the ship’s circumference. Near the top center, a small raised glass lounge dome projects from the dorsal surface, its transparent curved shell revealing pale cream seating and a restrained interior glow. At the narrower rear end, two flush circular thruster rings sit side by side within the rounded contour, each formed from graphite-colored metal with concentric dark inner apertures. The ship is oriented diagonally so the front points toward the lower left and the narrower end recedes toward the upper right, while both thruster rings remain clearly identifiable at the rear. Soft studio key light falls from the upper left, producing controlled reflections along the pearl-lacquer hull and a diffuse shadow directly below the vessel.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 192566558150550 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:38:20Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-lozenge-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Plan views
+Item: lozenge · Lozenge · safe
+Group note: Seen from above, each outline is different: the silhouette is the design.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, shown in a centered three-quarter view from slightly above with a moderate lens. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its outline from above forms a rounded lozenge, widest through the middle and tapering symmetrically into a blunt nose at the upper left and a blunt tail at the lower right. The thick, flat body has soft rounded edges and a pearl-white shell, with a rose-gold metallic band tracing its perimeter. The dorsal surface fills most of the visible hull, while one side remains exposed beneath it to clarify the vessel’s depth. At the center, a raised oval smoked-glass lounge projects from the shell, its dark tinted glazing revealing muted silhouettes of pale seating and curved interior partitions. Along the near edge, a row of evenly spaced windows marks the bedroom suite, each window set into a smooth white section with a narrow rose-gold border. Three compact graphite thruster nozzles sit in a straight line across the blunt tail, each formed as a deep circular opening with a short faceted housing. Soft key light falls from the upper left, creating restrained highlights across the pearl-white shell and gentle form shadows beneath the hull and raised lounge. The background remains empty and untextured, with no ground plane, stars, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 50554410640811 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:47:56Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

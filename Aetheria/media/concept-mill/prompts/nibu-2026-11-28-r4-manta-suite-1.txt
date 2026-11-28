@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-manta-suite-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: manta-suite · Manta suite · safe
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the silhouette of a manta ray: a broad, rounded, glossy pearl-white wing-body with two thick swept wing lobes extending laterally like fins. Each wing lobe contains a row of sleeping suites behind small oval windows edged in polished champagne-gold rims, with dark interior panels and warm amber cabin lights. A raised central ridge runs along the ship’s length and supports a lounge beneath one continuous long smoked-glass canopy, its dark translucent surface reflecting restrained highlights while revealing pale cream seating and low tables inside. The pearl-white shell has smooth curved transitions, narrow panel seams, and a satin sheen across the upper surfaces. At the rear, a short, thick tail root tapers into a compact graphite-colored base fitted with two polished thruster nozzles, each formed as a dark graphite cylinder with a reflective metallic rim. Soft studio key light falls from the upper left, creating broad highlights across the pearl-white shell and gentle form shadows beneath the wing-body and canopy. The ship remains isolated, fully contained within the square composition, with no ground plane, horizon, stars, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 261504017795108 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:25:39Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-fastback-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: fastback · Fastback · safe
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, using a moderate lens that keeps the entire vessel sharply resolved while revealing its low stance, dorsal surface, and one side. Its streamlined body is finished in deep racing-green lacquer with a smooth reflective sheen. One unbroken glossy roofline runs continuously from the forward bridge glass to the cut-off flat tail without interruption. Bronze trim outlines a long wraparound band of tinted windows along each flank; the forward section reads as the bridge, the middle section as the lounge, the rear-middle section as the galley, and the aft section as the bedroom, all integrated into the same continuous glazed band. The windows are dark blue-gray with bronze frames and restrained interior reflections. Wide muscular rear shoulders rise over the propulsion assembly, tapering into a low, flat tail at the back. Beneath them sit several large graphite thruster nozzles, recessed into dark circular housings with angular metallic rims. The bow has a compact swept nose and a narrow glazed bridge canopy, while the side surfaces remain clean and uninterrupted except for panel seams and the window band. A broad soft key light falls from the upper left, producing controlled highlights across the green hull and gentle form shadows beneath the ship. The background remains empty and evenly lit, with no floor line, text, stars, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 185905424954035 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:44:07Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

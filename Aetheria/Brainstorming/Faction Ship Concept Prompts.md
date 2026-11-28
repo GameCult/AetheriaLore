@@ -21,7 +21,7 @@ The pipeline is image model, then Tripo3D, then cleanup, then game. A prompt suc
 9. **Extra views, only if they match.** Tripo accepts up to four views (front, left, right, back). Use them for asymmetric hulls, but only when the image model produces views that actually agree with each other.
 10. **The subject noun is the spacecraft.** An object noun that names the subject's own class ("yacht", "private jet") replaces the ship instead of lending it a layout; rule 1 borrows an object's anatomy for a spacecraft that stays a spacecraft. Reference objects lend properties, never identity. Nautical part words (bow, stern, deck) are fine. Scale comes from contents (windows, decks, rooms), not from a comparison object. The check is the caption preview (`raven-image --caption-only`), which shows the upsampler's text before a render is spent.
 
-**Standard frame clause:** One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows; matte finishes throughout.
+**Standard frame clause:** One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
 
 ### Structural screen
 

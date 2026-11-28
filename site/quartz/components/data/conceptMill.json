@@ -3577,6 +3577,2246 @@
    "defaultVariant": "r3-2"
   },
   {
+   "id": "nibu-manta-suite",
+   "name": "Manta suite",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-manta-suite-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-manta-suite-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-manta-suite-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 261504017795108 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-manta-suite-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-manta-suite-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-manta-suite-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 35109616946709 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "all checks passed",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-cowrie",
+   "name": "Cowrie",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-cowrie-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-cowrie-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-cowrie-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 8613982256548 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-cowrie-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-cowrie-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-cowrie-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 126341783390648 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull has visible through-gaps and arches",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-1"
+  },
+  {
+   "id": "nibu-scarab",
+   "name": "Scarab",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-scarab-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-scarab-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-scarab-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 130642002082335 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "the hull has visible through-gaps and arches, lacks mirror symmetry, features thin struts, and includes wire-thin lattice elements",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-scarab-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-scarab-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-scarab-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 158602253897416 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "The hull has visible through-gaps and arches, and the object is asymmetric.",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-dolphin",
+   "name": "Dolphin",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-dolphin-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-dolphin-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-dolphin-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 118392790080597 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "all checks passed",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-dolphin-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-dolphin-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-dolphin-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 153934852312375 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "all checks passed",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-panther",
+   "name": "Panther",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-panther-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-panther-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-panther-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 215321255444284 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-panther-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-panther-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-panther-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 50585201459968 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-firefly",
+   "name": "Firefly",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-firefly-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-firefly-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-firefly-1.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 17112687531934 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-firefly-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-firefly-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-firefly-2.txt",
+     "hypothesis": "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 260419781011777 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Creature anatomy",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-violin-waist",
+   "name": "Violin waist",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-violin-waist-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-violin-waist-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-violin-waist-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 31428616412962 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull has visible through-gaps and arches, and the design is not mirror-symmetric",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-violin-waist-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-violin-waist-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-violin-waist-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 126338109151455 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull has visible through-gaps and arches, and the design is asymmetric",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-grand-lid",
+   "name": "Grand lid",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-grand-lid-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-grand-lid-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-grand-lid-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 172636029147826 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is clearly a toaster, not a spacecraft.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-grand-lid-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-grand-lid-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-grand-lid-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 176684770279383 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is a toaster, not a spacecraft.",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-river-stone",
+   "name": "River stone",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-river-stone-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-river-stone-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-river-stone-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 192566558150550 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-river-stone-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-river-stone-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-river-stone-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 121006262017445 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-fountain-nib",
+   "name": "Fountain nib",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fountain-nib-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fountain-nib-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fountain-nib-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 163560090834626 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is a fountain pen, not a spacecraft, and lacks the structural characteristics of a spacecraft hull.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fountain-nib-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fountain-nib-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fountain-nib-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 149800848539167 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is a fountain pen, not a spacecraft, and lacks the structural characteristics of a spacecraft hull.",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-rosebud",
+   "name": "Rosebud",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-rosebud-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-rosebud-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-rosebud-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 95036620630323 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-rosebud-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-rosebud-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-rosebud-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 77712175186450 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-conker",
+   "name": "Conker",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-conker-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-conker-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-conker-1.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 264089483498504 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is a speaker, not a spacecraft, and lacks mirror symmetry.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-conker-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-conker-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-conker-2.txt",
+     "hypothesis": "A made object lends its curves and parts, never its identity: the spacecraft stays the subject.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 89589440794794 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object resembles a speaker or decorative item rather than a spacecraft due to its lack of propulsion systems, wings, or typical spacecraft features.",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Crafted objects",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-gullwing",
+   "name": "Gullwing",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-gullwing-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-gullwing-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-gullwing-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 14376518777140 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull is not closed as the cockpit is open, and the object is not symmetric as the cockpit is on the left side.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-gullwing-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-gullwing-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-gullwing-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 148193182156186 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "The hull has visible through-gaps and arches, and the design is not mirror-symmetric.",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-narrow-waist",
+   "name": "Narrow waist",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-narrow-waist-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-narrow-waist-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-narrow-waist-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 27539591844525 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-narrow-waist-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-narrow-waist-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-narrow-waist-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 139195898232710 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-fastback",
+   "name": "Fastback",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fastback-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fastback-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fastback-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 169206001108033 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fastback-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fastback-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fastback-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 185905424954035 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-long-hood",
+   "name": "Long hood",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-long-hood-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-long-hood-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-long-hood-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 20847492353600 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-long-hood-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-long-hood-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-long-hood-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 275228051888285 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "all checks passed",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-fender-arches",
+   "name": "Fender arches",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fender-arches-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fender-arches-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fender-arches-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 110022829892998 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-fender-arches-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-fender-arches-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-fender-arches-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 37204025278858 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-crease-wedge",
+   "name": "Crease wedge",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-crease-wedge-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-crease-wedge-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-crease-wedge-1.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 177400473210635 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-crease-wedge-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-crease-wedge-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-crease-wedge-2.txt",
+     "hypothesis": "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.",
+     "promptText": "A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 242551558253149 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Supercar parts",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-lozenge",
+   "name": "Lozenge",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Seen from above, each outline is different: the silhouette is the design.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-lozenge-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-lozenge-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-lozenge-1.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 74134820489963 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-lozenge-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-lozenge-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-lozenge-2.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 50554410640811 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Plan views",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-round-delta",
+   "name": "Round delta",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Seen from above, each outline is different: the silhouette is the design.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-round-delta-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-round-delta-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-round-delta-1.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 244791125346782 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-round-delta-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-round-delta-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-round-delta-2.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 271136815732902 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Plan views",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-oblate-lens",
+   "name": "Oblate lens",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Seen from above, each outline is different: the silhouette is the design.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-oblate-lens-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-oblate-lens-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-oblate-lens-1.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 210138273475637 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-oblate-lens-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-oblate-lens-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-oblate-lens-2.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 228831008360777 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Plan views",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-twin-lobes",
+   "name": "Twin lobes",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. Seen from above, each outline is different: the silhouette is the design.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-twin-lobes-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-twin-lobes-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-twin-lobes-1.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 2919435786169 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "symmetric",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-twin-lobes-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-twin-lobes-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-twin-lobes-2.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 6141981756036 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Plan views",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-arrowhead",
+   "name": "Arrowhead",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Seen from above, each outline is different: the silhouette is the design.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-arrowhead-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-arrowhead-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-arrowhead-1.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 144063882741940 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-arrowhead-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-arrowhead-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-arrowhead-2.txt",
+     "hypothesis": "Seen from above, each outline is different: the silhouette is the design.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 125557641393805 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Plan views",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-terraces",
+   "name": "Terraces",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-terraces-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-terraces-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-terraces-1.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 164809747400494 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is clearly a boat, not a spacecraft.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-terraces-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-terraces-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-terraces-2.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 52831850908896 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Rooms you can see",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-skylight-spine",
+   "name": "Skylight spine",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-skylight-spine-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-skylight-spine-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-skylight-spine-1.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 257312845682869 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "The hull has a large through-gap revealing the interior, lacks mirror symmetry, and the view is not a single self-consistent three-quarter perspective.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-skylight-spine-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-skylight-spine-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-skylight-spine-2.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 46096408583115 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull is cut open to reveal the interior, violating the closed condition",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Rooms you can see",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-bay-window",
+   "name": "Bay window",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-bay-window-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-bay-window-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-bay-window-1.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 89057582625294 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-bay-window-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-bay-window-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-bay-window-2.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 201911816479354 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Rooms you can see",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-boarding-door",
+   "name": "Boarding door",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-boarding-door-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-boarding-door-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-boarding-door-1.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 12357448014110 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "The hull is not closed due to the open door, and it is not symmetric due to the visible engine pods and door placement.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-boarding-door-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-boarding-door-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-boarding-door-2.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 274399898538754 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Rooms you can see",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-sunken-deck",
+   "name": "Sunken deck",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-sunken-deck-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-sunken-deck-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-sunken-deck-1.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 27731788189030 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-sunken-deck-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-sunken-deck-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-sunken-deck-2.txt",
+     "hypothesis": "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 196006699904248 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Rooms you can see",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-single-ring",
+   "name": "Single ring",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-single-ring-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-single-ring-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-single-ring-1.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 15501557381790 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-single-ring-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-single-ring-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-single-ring-2.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 52917038835169 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Machinery glimpsed",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-quad-exhaust",
+   "name": "Quad exhaust",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-quad-exhaust-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-quad-exhaust-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-quad-exhaust-1.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 88234907277074 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-quad-exhaust-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-quad-exhaust-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-quad-exhaust-2.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 29849120032057 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Machinery glimpsed",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-radiator-louvres",
+   "name": "Radiator louvres",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-radiator-louvres-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-radiator-louvres-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-radiator-louvres-1.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 123033628478438 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-radiator-louvres-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-radiator-louvres-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-radiator-louvres-2.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 126298402650339 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Machinery glimpsed",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-flank-cutouts",
+   "name": "Flank cut-outs",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-flank-cutouts-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-flank-cutouts-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-flank-cutouts-1.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 196175187264021 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-flank-cutouts-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-flank-cutouts-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-flank-cutouts-2.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 7065823803024 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Machinery glimpsed",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-light-blade",
+   "name": "Light blade",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-light-blade-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-light-blade-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-light-blade-1.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 261567992911521 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-light-blade-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-light-blade-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-light-blade-2.txt",
+     "hypothesis": "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.",
+     "promptText": "A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 206397814445053 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Machinery glimpsed",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-oxblood",
+   "name": "Oxblood",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-oxblood-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-oxblood-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-oxblood-1.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 157695616206039 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-oxblood-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-oxblood-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-oxblood-2.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 118883727825588 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Colourways",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-midnight-flake",
+   "name": "Midnight flake",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-midnight-flake-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-midnight-flake-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-midnight-flake-1.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 187948588989771 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-midnight-flake-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-midnight-flake-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-midnight-flake-2.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 263010462162571 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Colourways",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-champagne",
+   "name": "Champagne",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-champagne-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-champagne-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-champagne-1.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 6552378296085 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-champagne-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-champagne-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-champagne-2.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 70721508973264 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Colourways",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-satin-black",
+   "name": "Satin black",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-satin-black-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-satin-black-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-satin-black-1.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 275058861401435 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "fail",
+      "reason": "The object is clearly a boat, not a spacecraft.",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-satin-black-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-satin-black-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-satin-black-2.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 165754691673457 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Colourways",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-two-tone",
+   "name": "Two-tone",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-two-tone-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-two-tone-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-two-tone-1.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 6003634471941 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-two-tone-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-two-tone-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-two-tone-2.txt",
+     "hypothesis": "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.",
+     "promptText": "A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 49419701738681 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Colourways",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-streamliner",
+   "name": "Streamliner",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Safe bet. Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-streamliner-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-streamliner-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-streamliner-1.txt",
+     "hypothesis": "Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+     "promptText": "A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 256927426777195 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-streamliner-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-streamliner-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-streamliner-2.txt",
+     "hypothesis": "Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+     "promptText": "A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 142038426432017 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Streamline",
+   "defaultVariant": "r4-2"
+  },
+  {
+   "id": "nibu-shell-spiral",
+   "name": "Shell spiral",
+   "code": "ALK",
+   "faction": "Alakrita",
+   "role": "Space yacht",
+   "desig": "Nibu stand-in",
+   "crew": "TBD",
+   "mass": "TBD",
+   "hardpoints": [],
+   "loadout": [],
+   "concept": "Nibu is a small space yacht, a shuttle in the sense of Inara's in Firefly: a self-contained home that can ride docked to a larger ship, with a full living space (lounge, bedroom, bath, galley) in 28th-century hyper-luxury, for an extended, private and secure romp. Alakrita language: 2010s supercars turned up to 11, carried by flowing curves and layered sweeping panels, a glossy shell, dark mechanism glimpsed through deliberate openings, not a car silhouette. Centuries of crews and refits; in Terminus she comes out of a junkyard, a degraded hull with high-grade systems inside.",
+   "notes": "Moonshot. Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+   "beaten": "",
+   "status": {
+    "kind": "new",
+    "stamp": "UNREVIEWED",
+    "verdict": "Bench prompt; awaiting the operator"
+   },
+   "variants": [
+    {
+     "id": "r4-1",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-shell-spiral-1.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-shell-spiral-1-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-shell-spiral-1.txt",
+     "hypothesis": "Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 44617672867918 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "doubt",
+      "reason": "the hull is not mirror-symmetric about its long axis",
+      "corrected": false
+     }
+    },
+    {
+     "id": "r4-2",
+     "round": "r4",
+     "image": "/media/concept-mill/nibu-2026-11-28-r4-shell-spiral-2.webp",
+     "thumb": "/media/concept-mill/nibu-2026-11-28-r4-shell-spiral-2-thumb.webp",
+     "prompt": "/media/concept-mill/prompts/nibu-2026-11-28-r4-shell-spiral-2.txt",
+     "hypothesis": "Older, rounder luxury: streamlined forms seen again at 28th-century scale.",
+     "promptText": "A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.",
+     "generation": "FLUX.3 Klein · seed 170428948143407 · 1024x1024 · upsampler on",
+     "pick": false,
+     "screen": {
+      "grade": "pass",
+      "reason": "",
+      "corrected": false
+     }
+    }
+   ],
+   "menuGroup": "Nibu · R4 Streamline",
+   "defaultVariant": "r4-2"
+  },
+  {
    "id": "one-pass",
    "name": "One Pass",
    "code": "ALK",

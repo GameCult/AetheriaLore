@@ -1,0 +1,1282 @@
+{
+ "nibu-2026-11-28-r4-manta-suite-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 11.4,
+  "utc": "2026-11-28T15:06:57.314Z"
+ },
+ "nibu-2026-11-28-r4-manta-suite-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:06:58.793Z"
+ },
+ "nibu-2026-11-28-r4-cowrie-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:00.189Z"
+ },
+ "nibu-2026-11-28-r4-cowrie-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has visible through-gaps and arches",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:07:01.718Z"
+ },
+ "nibu-2026-11-28-r4-scarab-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has visible through-gaps and arches, lacks mirror symmetry, features thin struts, and includes wire-thin lattice elements",
+  "seconds": 1.8,
+  "utc": "2026-11-28T15:07:03.592Z"
+ },
+ "nibu-2026-11-28-r4-scarab-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, and the object is asymmetric.",
+  "seconds": 1.6,
+  "utc": "2026-11-28T15:07:05.215Z"
+ },
+ "nibu-2026-11-28-r4-dolphin-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:06.585Z"
+ },
+ "nibu-2026-11-28-r4-dolphin-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:07.962Z"
+ },
+ "nibu-2026-11-28-r4-panther-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:09.320Z"
+ },
+ "nibu-2026-11-28-r4-panther-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:10.692Z"
+ },
+ "nibu-2026-11-28-r4-firefly-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:12.030Z"
+ },
+ "nibu-2026-11-28-r4-firefly-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:13.365Z"
+ },
+ "nibu-2026-11-28-r4-violin-waist-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has visible through-gaps and arches, and the design is not mirror-symmetric",
+  "seconds": 2.4,
+  "utc": "2026-11-28T15:07:15.762Z"
+ },
+ "nibu-2026-11-28-r4-violin-waist-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull has visible through-gaps and arches, and the design is asymmetric",
+  "seconds": 2.2,
+  "utc": "2026-11-28T15:07:18.009Z"
+ },
+ "nibu-2026-11-28-r4-grand-lid-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is clearly a toaster, not a spacecraft.",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:07:19.560Z"
+ },
+ "nibu-2026-11-28-r4-grand-lid-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is a toaster, not a spacecraft.",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:07:21.102Z"
+ },
+ "nibu-2026-11-28-r4-river-stone-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:22.520Z"
+ },
+ "nibu-2026-11-28-r4-river-stone-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:23.895Z"
+ },
+ "nibu-2026-11-28-r4-fountain-nib-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is a fountain pen, not a spacecraft, and lacks the structural characteristics of a spacecraft hull.",
+  "seconds": 2.3,
+  "utc": "2026-11-28T15:07:26.271Z"
+ },
+ "nibu-2026-11-28-r4-fountain-nib-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": false,
+   "solid": false,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is a fountain pen, not a spacecraft, and lacks the structural characteristics of a spacecraft hull.",
+  "seconds": 1.7,
+  "utc": "2026-11-28T15:07:27.975Z"
+ },
+ "nibu-2026-11-28-r4-rosebud-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:29.448Z"
+ },
+ "nibu-2026-11-28-r4-rosebud-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:30.888Z"
+ },
+ "nibu-2026-11-28-r4-conker-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is a speaker, not a spacecraft, and lacks mirror symmetry.",
+  "seconds": 1.6,
+  "utc": "2026-11-28T15:07:32.483Z"
+ },
+ "nibu-2026-11-28-r4-conker-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object resembles a speaker or decorative item rather than a spacecraft due to its lack of propulsion systems, wings, or typical spacecraft features.",
+  "seconds": 1.8,
+  "utc": "2026-11-28T15:07:34.282Z"
+ },
+ "nibu-2026-11-28-r4-gullwing-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is not closed as the cockpit is open, and the object is not symmetric as the cockpit is on the left side.",
+  "seconds": 1.9,
+  "utc": "2026-11-28T15:07:36.191Z"
+ },
+ "nibu-2026-11-28-r4-gullwing-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has visible through-gaps and arches, and the design is not mirror-symmetric.",
+  "seconds": 1.6,
+  "utc": "2026-11-28T15:07:37.858Z"
+ },
+ "nibu-2026-11-28-r4-narrow-waist-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:39.217Z"
+ },
+ "nibu-2026-11-28-r4-narrow-waist-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:40.545Z"
+ },
+ "nibu-2026-11-28-r4-fastback-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:41.908Z"
+ },
+ "nibu-2026-11-28-r4-fastback-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:43.284Z"
+ },
+ "nibu-2026-11-28-r4-long-hood-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:44.673Z"
+ },
+ "nibu-2026-11-28-r4-long-hood-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "all checks passed",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:46.097Z"
+ },
+ "nibu-2026-11-28-r4-fender-arches-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:47.451Z"
+ },
+ "nibu-2026-11-28-r4-fender-arches-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:48.828Z"
+ },
+ "nibu-2026-11-28-r4-crease-wedge-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:50.198Z"
+ },
+ "nibu-2026-11-28-r4-crease-wedge-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:51.575Z"
+ },
+ "nibu-2026-11-28-r4-lozenge-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:52.978Z"
+ },
+ "nibu-2026-11-28-r4-lozenge-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:54.420Z"
+ },
+ "nibu-2026-11-28-r4-round-delta-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:07:55.795Z"
+ },
+ "nibu-2026-11-28-r4-round-delta-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:57.258Z"
+ },
+ "nibu-2026-11-28-r4-oblate-lens-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:07:58.643Z"
+ },
+ "nibu-2026-11-28-r4-oblate-lens-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:00.040Z"
+ },
+ "nibu-2026-11-28-r4-twin-lobes-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "symmetric",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:01.444Z"
+ },
+ "nibu-2026-11-28-r4-twin-lobes-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:02.910Z"
+ },
+ "nibu-2026-11-28-r4-arrowhead-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:04.340Z"
+ },
+ "nibu-2026-11-28-r4-arrowhead-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:05.708Z"
+ },
+ "nibu-2026-11-28-r4-terraces-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is clearly a boat, not a spacecraft.",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:08:07.238Z"
+ },
+ "nibu-2026-11-28-r4-terraces-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:08.711Z"
+ },
+ "nibu-2026-11-28-r4-skylight-spine-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull has a large through-gap revealing the interior, lacks mirror symmetry, and the view is not a single self-consistent three-quarter perspective.",
+  "seconds": 1.8,
+  "utc": "2026-11-28T15:08:10.587Z"
+ },
+ "nibu-2026-11-28-r4-skylight-spine-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is cut open to reveal the interior, violating the closed condition",
+  "seconds": 1.6,
+  "utc": "2026-11-28T15:08:12.252Z"
+ },
+ "nibu-2026-11-28-r4-bay-window-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:13.633Z"
+ },
+ "nibu-2026-11-28-r4-bay-window-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:15.011Z"
+ },
+ "nibu-2026-11-28-r4-boarding-door-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": false,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "The hull is not closed due to the open door, and it is not symmetric due to the visible engine pods and door placement.",
+  "seconds": 1.8,
+  "utc": "2026-11-28T15:08:16.831Z"
+ },
+ "nibu-2026-11-28-r4-boarding-door-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:18.182Z"
+ },
+ "nibu-2026-11-28-r4-sunken-deck-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:19.560Z"
+ },
+ "nibu-2026-11-28-r4-sunken-deck-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:21.025Z"
+ },
+ "nibu-2026-11-28-r4-single-ring-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 2.8,
+  "utc": "2026-11-28T15:08:23.822Z"
+ },
+ "nibu-2026-11-28-r4-single-ring-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:25.219Z"
+ },
+ "nibu-2026-11-28-r4-quad-exhaust-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:26.635Z"
+ },
+ "nibu-2026-11-28-r4-quad-exhaust-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:28.045Z"
+ },
+ "nibu-2026-11-28-r4-radiator-louvres-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:29.506Z"
+ },
+ "nibu-2026-11-28-r4-radiator-louvres-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:30.872Z"
+ },
+ "nibu-2026-11-28-r4-flank-cutouts-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:32.230Z"
+ },
+ "nibu-2026-11-28-r4-flank-cutouts-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:33.588Z"
+ },
+ "nibu-2026-11-28-r4-light-blade-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:34.921Z"
+ },
+ "nibu-2026-11-28-r4-light-blade-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:36.251Z"
+ },
+ "nibu-2026-11-28-r4-oxblood-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 2.1,
+  "utc": "2026-11-28T15:08:38.347Z"
+ },
+ "nibu-2026-11-28-r4-oxblood-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:39.709Z"
+ },
+ "nibu-2026-11-28-r4-midnight-flake-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:08:41.216Z"
+ },
+ "nibu-2026-11-28-r4-midnight-flake-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:42.592Z"
+ },
+ "nibu-2026-11-28-r4-champagne-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:44.005Z"
+ },
+ "nibu-2026-11-28-r4-champagne-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:45.344Z"
+ },
+ "nibu-2026-11-28-r4-satin-black-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": false
+  },
+  "reason": "The object is clearly a boat, not a spacecraft.",
+  "seconds": 1.5,
+  "utc": "2026-11-28T15:08:46.852Z"
+ },
+ "nibu-2026-11-28-r4-satin-black-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 2.6,
+  "utc": "2026-11-28T15:08:49.460Z"
+ },
+ "nibu-2026-11-28-r4-two-tone-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:50.839Z"
+ },
+ "nibu-2026-11-28-r4-two-tone-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:52.211Z"
+ },
+ "nibu-2026-11-28-r4-streamliner-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:53.629Z"
+ },
+ "nibu-2026-11-28-r4-streamliner-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.3,
+  "utc": "2026-11-28T15:08:55.039Z"
+ },
+ "nibu-2026-11-28-r4-shell-spiral-1": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": false,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "the hull is not mirror-symmetric about its long axis",
+  "seconds": 1.6,
+  "utc": "2026-11-28T15:08:56.651Z"
+ },
+ "nibu-2026-11-28-r4-shell-spiral-2": {
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "rubric_sha256": "7a8f78395b85a4afc41420d37bd620d7e5e3dc03d831b48e68ea59e796af7329",
+  "checks": {
+   "closed": true,
+   "symmetric": true,
+   "attached": true,
+   "solid": true,
+   "perspective": true,
+   "spacecraft": true
+  },
+  "reason": "",
+  "seconds": 1.4,
+  "utc": "2026-11-28T15:08:58.046Z"
+ }
+}

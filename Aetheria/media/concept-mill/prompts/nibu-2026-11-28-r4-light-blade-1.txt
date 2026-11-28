@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-light-blade-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Machinery glimpsed
+Item: light-blade · Light blade · safe
+Group note: The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, shown in a centered three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, its smooth rounded nose pointing toward the upper left while the stern extends toward the lower right. The viewpoint reveals the dorsal surface and one side without cropping any part of the craft. Its elongated hull has a deep teal lacquer finish with flowing highlights following the curved body. A continuous blade of white light runs across the full width of the stern as one narrow luminous band, joining two large graphite thruster nozzles at its ends; the white light remains straight and uninterrupted from one nozzle to the other, with a concentrated glow confined close to the blade. A long wraparound band of glossy cabin windows follows the side of the hull, each window set within a slim silver rim. Near the rear, the windows rise into a raised lounge canopy with a transparent domed roof and a dark teal interior containing restrained silhouettes of seating. The broad central hull tapers into a long, elegant profile before ending in the smooth rounded bow. Soft key light from the upper left creates broad reflections across the teal lacquer and gentle form shadows beneath the hull. The ship floats alone with no ground plane, supports, stars, or surrounding objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 261567992911521 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:00:33Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

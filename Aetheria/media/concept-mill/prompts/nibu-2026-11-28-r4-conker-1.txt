@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-conker-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: conker · Conker · moonshot
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its entire body follows the rounded silhouette of a polished horse chestnut: a smooth, deep mahogany shell with mirror-glossy lacquer, flowing from the broad rounded bow into a tapered but still curved stern and ending in a slightly flattened base. The upper surface forms a clean dorsal plane that catches a broad white highlight from a soft key light, while gentle form shadows define the underside. A single large pale cream oval patch occupies the near flank as one continuous curved lounge window, following the hull’s curvature. A narrow brass rim traces its perimeter, with dark interior glazing and no visible occupants. At the rear, two circular graphite thruster rings are set into the rounded mahogany body, one above the other in perspective, each formed from concentric dark metallic blades around a recessed black center. The spacecraft has no separate fins, panel seams, antennae, or exposed mechanical appendages; the chestnut-like shell defines the entire design. Soft reflections run along the mahogany lacquer without obscuring the ship’s contours. A diffuse shadow rests directly beneath the hull, fading into the light gray field.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 264089483498504 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:40:48Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The object is a speaker, not a spacecraft, and lacks mirror symmetry.

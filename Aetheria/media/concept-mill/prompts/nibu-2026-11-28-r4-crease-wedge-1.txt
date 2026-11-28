@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-crease-wedge-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: crease-wedge · Crease wedge · safe
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of one complete luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The ship is about thirty metres long and surrounded by generous clear margin on every side. Its bow points toward the lower left while the dorsal surface and right flank remain visible. The spacecraft has a low, sharp-nosed wedge silhouette built from crisp creased planes meeting broad soft curves. Its pearl-white body is divided by narrow orange-gold creases that trace the angular seams across the hull. Along both flanks, evenly spaced hexagonal vents are recessed into dark graphite panels. Across the bow, a bold Y-shaped light signature glows pale gold, formed by three clean illuminated arms integrated into the nose. A long angular black glass canopy extends over the lounge section, following the upper hull in faceted planes with a continuous tinted surface and restrained reflections. Behind the bow, thick angular shoulders rise over the rear half of the vessel, supporting the elongated lounge canopy. At the stern, six small thrusters form a compact hexagonal cluster within a graphite-colored recess, each nozzle rendered as a dark metallic aperture with a narrow orange-gold rim. The surrounding hull remains pearl white, with no exhaust plume. Soft key light falls from the upper left, creating gentle shadows beneath the creases, canopy, and shoulder structures while preserving the clean studio presentation.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 177400473210635 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:46:30Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

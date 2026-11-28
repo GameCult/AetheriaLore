@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-sunken-deck-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Rooms you can see
+Item: sunken-deck · Sunken deck · moonshot
+Group note: The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is shown in a three-quarter front view from slightly above, its nose pointing toward the upper left and its stern extending toward the lower right, revealing the dorsal surface and one side through a moderate lens perspective. The spacecraft measures about thirty metres long and has a streamlined pearl-white shell with a smooth, glossy finish. A long oval sunken lounge is cut into the center of the dorsal surface, lined with a teak-brown floor and surrounded by a broad cushioned bench following the entire inner curve. The bench has continuous cream upholstery with low backrests and follows the oval opening. A polished rose-gold rim wraps around the raised edge of the lounge, catching narrow highlights along its metallic surface. At the front, a smoked-glass bridge dome rises above the bow, its dark translucent surface reflecting muted gray shapes while revealing a compact interior framework. Along each flank, a horizontal band of evenly spaced bedroom windows glows with warm amber light behind dark glass. Two graphite thruster nozzles sit at the stern, one on each side of the rear centerline, with deep faceted housings and dark circular openings. Soft key light falls from the upper left, producing gentle form shadows beneath the hull and restrained reflections across the pearl-white shell. The ship remains isolated and fully contained within the square composition, with no ground plane, stars, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 196006699904248 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:56:24Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

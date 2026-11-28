@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-panther-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: panther · Panther · safe
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the crouching silhouette of a panther: a long, low, muscular hull with a broad rear haunches, a narrow waist, and a lowered head at the front. Black-cherry lacquer covers the smooth outer plating, reflecting muted highlights across the curved surfaces. At the front, the panther-like nose forms a compact lowered prow beneath one wide, dark wraparound band of bridge glass, tinted nearly black and edged in brushed gold. A long sweeping shoulder line runs back along the upper hull, carrying a row of large lounge windows shaped like the panther’s arched back; the windows reveal restrained amber interior light and dark upholstered seating without legible detail. Brushed gold trim follows this shoulder line from the bridge to the rear. The narrow middle section contains several evenly spaced bedroom windows set into the constricted waist. Heavy rounded rear haunches rise over a cluster of graphite-colored thruster nozzles, which merge into the tail as thick mechanical housings with dark recessed openings. Soft key light falls from the upper left, producing controlled highlights on the lacquer and gentle form shadows beneath the hull. The ship remains isolated, fully contained within the square composition, with no ground plane, text, stars, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 215321255444284 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:32:19Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

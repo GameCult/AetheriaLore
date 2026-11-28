@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-scarab-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: scarab · Scarab · safe
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the silhouette of a scarab beetle: a compact, low rounded head shield forms the front, while two thick wing-case panels sweep backward into a high domed shell. The glossy deep emerald lacquer hull has a bronze center seam running along the full length where the two wing-case panels meet. At the front, the rounded head shield contains broad smoked-glass bridge windows, their dark tint reflecting the pale studio surroundings. The central dorsal shell rises into a smooth beetle-like dome with restrained highlights tracing its curved surface. Toward the rear, both wing-case edges lift upward in a narrow, symmetrical opening, exposing a dark glass bedroom suite beneath. Inside, smoked-glass walls enclose a low bed, a small bedside table, and dim amber interior lights. Two graphite thruster nozzles sit directly below the lifted rear edge, each formed as a short cylindrical exhaust assembly with dark recessed openings. The ship casts a gentle form shadow beneath and behind it. Soft key light falls from the upper left, producing controlled reflections across the emerald lacquer and bronze seam while leaving the background evenly lit and uncluttered.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 158602253897416 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:29:45Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. The hull has visible through-gaps and arches, and the object is asymmetric.

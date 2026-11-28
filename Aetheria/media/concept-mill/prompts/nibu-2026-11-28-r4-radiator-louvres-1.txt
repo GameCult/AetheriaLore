@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-radiator-louvres-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Machinery glimpsed
+Item: radiator-louvres · Radiator louvres · safe
+Group note: The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, shown in a centered three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, its bow pointing toward the upper left and its wide stern extending toward the lower right. Its streamlined ivory shell has a glossy forward half, with broad curved lounge windows glowing dim amber along the cabin and a dark smoked bridge canopy wrapping around the upper forward section. The dorsal surface remains clearly visible across the top side of the hull. Set into the rear half are four thick, rounded radiator louvres arranged in one evenly spaced row, each formed from black recessed panels with orange illuminated edges. Dark machinery glows faintly through the gaps between the louvres. At the rear, the broad stern ends in two large graphite thruster nozzles, their circular openings surrounded by angular metallic housings. Soft key light from the upper left creates gentle form shadows beneath the hull and restrained highlights across the ivory plating. The ship’s name and markings are absent, leaving the smooth exterior uninterrupted. The composition contains only the single spacecraft, with no ground plane, stars, clouds, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 123033628478438 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:58:44Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

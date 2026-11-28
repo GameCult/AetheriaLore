@@ -199,3 +199,210 @@ groups:
       - id: swept-wings
         name: "Swept wings"
         text: "A small luxury spacecraft with short swept wings that flow out of its hull panels like sculpted fenders, glossy white, smoked cabin glass, thrusters at the wingtips"
+
+  # ---- Round 4 (2026-11-28): silhouettes and part analogies chosen on purpose. ----
+  # Operator brief: Nibu is a hyper-luxury 28th-century yacht-class shuttle (a full, compact
+  # living space, like Inara's shuttle) for a billionaire bachelor's secure romp, in the
+  # Alakrita language: 2010s supercars turned up to 11, curves, not boxes. What matters is
+  # interesting, structurally plausible shapes: the model is hand-built with Tripo's output
+  # as a guide. Gloss is allowed. Each prompt is one spacecraft whose own anatomy comes from
+  # one borrowed object or animal (rule 1); the class nouns of rule 10 never name the
+  # subject; scale comes from windows, decks and rooms; every count is four or fewer and tied
+  # to a place; every pair of lobes, fins and pods is a thick slab fused to the hull.
+  # Screen of 2026-11-28 (qwen3.5:4b, 80 renders: 60 pass, 11 doubt, 9 fail). The screen ties most items, so it ranks little.
+  # Misses to remember: grand-lid, fountain-nib and conker read as the object (piano, pen, nut), not a spacecraft: an
+  # object whose own body is a closed solid with no obvious thrusters or windows takes over the prompt. scarab and violin-waist
+  # lost closure and symmetry. gullwing opened gaps. The animal and plan-view rows (manta, dolphin, panther, firefly, lozenge,
+  # round-delta, oblate-lens) passed both seeds.
+  - key: creature
+    title: "R4 Creature anatomy"
+    note: "One animal lends the layout: where the lounge, the sleeping suite and the thrusters go."
+    items:
+      - id: manta-suite
+        name: "Manta suite"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles"
+      - id: cowrie
+        name: "Cowrie"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles"
+      - id: scarab
+        name: "Scarab"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles"
+      - id: dolphin
+        name: "Dolphin"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles"
+      - id: panther
+        name: "Panther"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles"
+      - id: firefly
+        name: "Firefly"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims"
+  - key: crafted
+    title: "R4 Crafted objects"
+    note: "A made object lends its curves and parts, never its identity: the spacecraft stays the subject."
+    items:
+      - id: violin-waist
+        name: "Violin waist"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout"
+      - id: grand-lid
+        name: "Grand lid"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight"
+      - id: river-stone
+        name: "River stone"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings"
+      - id: fountain-nib
+        name: "Fountain nib"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles"
+      - id: rosebud
+        name: "Rosebud"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles"
+      - id: conker
+        name: "Conker"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings"
+  - key: parts
+    title: "R4 Supercar parts"
+    note: "Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space."
+    items:
+      - id: gullwing
+        name: "Gullwing"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims"
+      - id: narrow-waist
+        name: "Narrow waist"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles"
+      - id: fastback
+        name: "Fastback"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles"
+      - id: long-hood
+        name: "Long hood"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles"
+      - id: fender-arches
+        name: "Fender arches"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims"
+      - id: crease-wedge
+        name: "Crease wedge"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster"
+  - key: plan
+    title: "R4 Plan views"
+    note: "Seen from above, each outline is different: the silhouette is the design."
+    items:
+      - id: lozenge
+        name: "Lozenge"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles"
+      - id: round-delta
+        name: "Round delta"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles"
+      - id: oblate-lens
+        name: "Oblate lens"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles"
+      - id: twin-lobes
+        name: "Twin lobes"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles"
+      - id: arrowhead
+        name: "Arrowhead"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles"
+  - key: rooms
+    title: "R4 Rooms you can see"
+    note: "The living space shows in the shape: where the lounge, the bed, the galley and the way in sit."
+    items:
+      - id: terraces
+        name: "Terraces"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles"
+      - id: skylight-spine
+        name: "Skylight spine"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles"
+      - id: bay-window
+        name: "Bay window"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles"
+      - id: boarding-door
+        name: "Boarding door"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles"
+      - id: sunken-deck
+        name: "Sunken deck"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles"
+  - key: machinery
+    title: "R4 Machinery glimpsed"
+    note: "The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings."
+    items:
+      - id: single-ring
+        name: "Single ring"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres"
+      - id: quad-exhaust
+        name: "Quad exhaust"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass"
+      - id: radiator-louvres
+        name: "Radiator louvres"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles"
+      - id: flank-cutouts
+        name: "Flank cut-outs"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass"
+      - id: light-blade
+        name: "Light blade"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles"
+  - key: finish
+    title: "R4 Colourways"
+    note: "Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin."
+    items:
+      - id: oxblood
+        name: "Oxblood"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims"
+      - id: midnight-flake
+        name: "Midnight flake"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern"
+      - id: champagne
+        name: "Champagne"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern"
+      - id: satin-black
+        name: "Satin black"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern"
+      - id: two-tone
+        name: "Two-tone"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern"
+  - key: deco
+    title: "R4 Streamline"
+    note: "Older, rounder luxury: streamlined forms seen again at 28th-century scale."
+    items:
+      - id: streamliner
+        name: "Streamliner"
+        bet: safe
+        text: "A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles"
+      - id: shell-spiral
+        name: "Shell spiral"
+        bet: moonshot
+        text: "A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles"

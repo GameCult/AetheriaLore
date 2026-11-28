@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-long-hood-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: long-hood · Long hood · safe
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its very long, smooth domed forward hood points toward the lower left foreground, revealing the dorsal surface and one side. The hood is finished in cobalt-blue lacquer with restrained reflections and silver trim following the rounded fender flanks along its full length. Beneath the dome, a large circular reactor fills the forward section, integrated into the hull as a broad metallic aperture with concentric graphite rings and a dark central core. Farther back, the living cabin sits near the rear half beneath one continuous lounge canopy of dark black glass, its curved roof forming a single transparent canopy over the cabin. The rear half of the ship carries this same black glass canopy, with dim interior seating silhouettes and warm amber cabin lights showing through the tinted glazing. The long streamlined body narrows between the hood and the rear, with flush panel seams and no markings or lettering. At the far end, a wide tail spreads laterally and supports two large graphite thruster nozzles, one on each side, their dark recessed openings edged in silver. A soft key light from the upper left creates broad highlights across the blue lacquer and gentle form shadows beneath the hull. The entire vessel remains isolated and fully contained within the square composition.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 20847492353600 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:44:35Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

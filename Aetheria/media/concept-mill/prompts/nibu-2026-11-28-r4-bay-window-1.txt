@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-bay-window-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Rooms you can see
+Item: bay-window · Bay window · safe
+Group note: The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, revealing its dorsal surface and near flank through a moderate lens perspective. Its nose points toward the upper left while the tail extends toward the lower right. The streamlined pearl-white hull has flowing glossy panels that sweep backward in broad curved bands, catching pale highlights and muted reflections. At the nose, a large rounded bay-window bulge projects from the hull, enclosed by a rose-gold frame and smoked glass. Through the transparent front section, a compact lounge contains a long curved sofa following the inner curve of the window, with low cream cushions and a narrow polished table. Behind the nose, the hull continues into a bedroom suite with several small round windows set into smooth pearl-white panels. A recessed hatch for the galley sits on the near flank, framed by rose-gold trim. Two graphite thruster nozzles terminate the tail, each formed as a dark circular engine housing with a short metallic collar. Soft key light from the upper left creates gentle form shadows beneath the hull and along the underside. The entire vessel remains crisp, with clean panel seams, restrained rose-gold accents, and no surrounding scenery or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 89057582625294 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:54:02Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-two-tone-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Colourways
+Item: two-tone · Two-tone · safe
+Group note: Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, presented in a centered three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and sits within generous clear margins on every side, its bow pointing toward the upper left and its stern toward the lower right. The long rounded body follows a sweeping shoulder line that divides the hull into two broad color fields: warm ivory across the upper dorsal surface and deep jade green across the lower half. A narrow polished chrome trim follows the entire curved division, catching pale highlights along the hull’s length. Near the front, a wide smoked glass lounge canopy wraps around the upper section, revealing a dim interior with cream seating silhouettes and restrained amber cabin lights. Along the jade green lower half, a continuous band of evenly spaced suite windows forms small dark rectangular panes with warm interior illumination. The smooth dorsal surface carries shallow panel seams and restrained metallic fittings without logos or lettering. At the rear, two separate circular thruster nozzles sit side by side beneath the tail, each built from dark metal with bright chrome rims and compact blue-white exhaust cores. Soft key light falls from the upper left, producing gentle form shadows beneath the hull and along the underside while preserving the clean presentation. The surrounding background remains empty and evenly lit, with no floor line, stars, clouds, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 6003634471941 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:05:09Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

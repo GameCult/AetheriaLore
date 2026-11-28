@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-violin-waist-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: violin-waist · Violin waist · safe
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, using a moderate lens perspective that reveals the dorsal surface and one side while keeping the entire vessel sharply defined. Its hull follows the body of a violin: an amber-gold varnished shell with a rounded upper bout forming the lounge, a narrow curved waist, and a wider lower bout containing the bedroom suite. A transparent ebony-tinted glass roof covers the upper lounge, its curved panes divided by slender brass ribs; through the glazing sit low cream-colored sofas, a small table, and warm interior lamps. Along the narrow waist, a row of dark side windows follows the violin’s taper. The lower section contains the bedroom suite beneath another curved glass canopy, with a neatly made bed, bedside tables, and muted amber lighting visible inside. Two long curved sound-hole vents run along the dorsal surface, each edged by a polished brass rim and revealing dark internal machinery, pipes, and recessed structural components within. At the front, the vessel narrows into a short scroll-shaped nose with layered amber-gold plating and fine engraved contours. Graphite nozzles project from the underside of the wider lower bout, accompanied by compact maneuvering thrusters. Soft key light falls from the upper left, producing restrained highlights across the varnished shell and gentle form shadows beneath the ship.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 31428616412962 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:35:43Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. the hull has visible through-gaps and arches, and the design is not mirror-symmetric

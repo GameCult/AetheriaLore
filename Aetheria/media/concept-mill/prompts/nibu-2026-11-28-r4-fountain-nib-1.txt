@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-fountain-nib-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: fountain-nib · Fountain nib · safe
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the silhouette of a fountain pen: a long, thick, tapered barrel forms the main hull, narrowing toward a rounded bridge-glass nose shaped like an ornate fountain-pen nib. A polished gold band encircles the nose tip, while a second gold band marks the transition into the grip section. Around this grip section, a continuous polished band of dark lounge windows wraps around the hull, each window reflecting restrained interior cabin lights. Behind it, the vessel swells into a broad midnight-blue resin cabin barrel with smooth curved contours and a glossy finish. The rear ends in a flat fountain-pen cap, forming a compact geometric end plate with two graphite thruster nozzles mounted side by side. The spacecraft’s midnight-blue resin shell has a deep blue-black sheen, with narrow highlights tracing its upper curves. Soft key light falls from the upper left, producing controlled reflections across the resin and gentle form shadows beneath the hull. The composition contains only the single complete spacecraft, with no labels, supports, stars, or surrounding objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 163560090834626 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:39:10Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The object is a fountain pen, not a spacecraft, and lacks the structural characteristics of a spacecraft hull.

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-cowrie-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: cowrie · Cowrie · safe
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and near flank through a moderate lens perspective. Its entire body follows the form of a cowrie shell: one long, high-gloss domed oval hull with a perfectly smooth back, narrowing into a tapered tail. Amber-and-cream tortoiseshell lacquer flows across the curved shell in irregular amber, honey, cream, and dark brown marbling, contained beneath a polished reflective finish. At the front, a blunt rounded nose holds an integrated bridge of broad curved glass, framed by a thin gold rim. Along the near flank, a long continuous curved slit forms an unbroken band of lounge windows and the entrance, each window edged in gold; the warm interior glows through the glass while the doorway sits near the forward end of the slit. The rear section tapers smoothly into two polished graphite thruster nozzles mounted side by side at the tail, their dark metallic surfaces catching narrow highlights. Soft studio key light falls from the upper left, producing controlled reflections across the domed shell and gentle form shadows beneath the hull. No separate supports, platform, stars, lettering, or additional objects interrupt the clean background.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 126341783390648 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:28:07Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. the hull has visible through-gaps and arches

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-oblate-lens-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Plan views
+Item: oblate-lens · Oblate lens · safe
+Group note: Seen from above, each outline is different: the silhouette is the design.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The ship is about thirty metres across and shaped as a flattened oblate lens, its broad body forming a smooth horizontal disc with a gentle domed upper surface. The complete pearl-white hull has a continuous copper equatorial band wrapping around the middle. Across the top, a ring of smoked glass encloses the lounge beneath the dome, revealing restrained cream seating, low tables, curved wall panels, and warm interior lights. A broad rounded equatorial ridge carries a continuous band of evenly spaced suite windows, each set into the copper band as a dark rectangular aperture. Below the dome, the shallow sculpted keel tapers along the underside without breaking the streamlined silhouette. At the rear half, three graphite thruster nozzles are equally spaced beneath the rim, each formed as a deep circular engine opening with a short metallic collar; their orientation follows the ship’s perspective, with two clearly seen and the third partly foreshortened. The pearl-white shell catches a soft key light from the upper left, producing broad highlights and gentle form shadows along the lower side. The ship remains isolated with no ground plane, stars, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 228831008360777 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:49:45Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-terraces-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Rooms you can see
+Item: terraces · Terraces · moonshot
+Group note: The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D product render of a small luxury spacecraft, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its stern sits on the left and its bridge points toward the right. Three stepped terraces rise from the stern toward the bridge like a tiered cake, each forming a distinct glass-fronted room. The lowest terrace is the bedroom, enclosed by broad smoked-glass panels; the middle terrace is the lounge, with rose-gold trim around its curved windows; the top terrace is the bridge, rising beneath a compact glazed command deck. All three levels are wrapped within one continuous flowing glossy pearl-white shell, with rounded transitions and smooth contours. Rose-gold edges trace the three rounded steps, while the smoked glass reflects muted gray highlights without revealing occupants. Beneath the lowest terrace, two graphite thruster nozzles sit side by side, their dark metallic housings ending in short circular exhaust openings. The streamlined hull narrows toward the bow, with flush panel seams and a polished finish. Soft key light falls from the upper left, creating restrained highlights across the pearl-white shell and gentle form shadows beneath the terraces and along the lower side. No floor line, horizon, stars, lettering, or additional objects interrupt the light gray field.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 52831850908896 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:52:38Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

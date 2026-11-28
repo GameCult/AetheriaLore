@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-shell-spiral-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Streamline
+Item: shell-spiral · Shell spiral · moonshot
+Group note: Older, rounder luxury: streamlined forms seen again at 28th-century scale.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its elongated body winds through one gentle spiral like a conch shell, forming a continuous pearl-pink and cream lacquer coil with smooth curved segments and restrained metallic highlights. At the large end on the left, a wide glass-fronted opening faces the viewer, framed by a thick rose-gold rim. Inside the opening lies an elegant lounge with cream upholstered sofas, low pale tables, curved armchairs, and warm interior lighting behind the transparent glazing. The spiral narrows toward the right as it coils inward, ending in a compact bedroom suite set behind several round windows with cream curtains and small amber-lit interiors. At the tip of the coil, two graphite thruster nozzles sit side by side, each formed from dark metal with recessed circular exhaust ports. Fine panel seams follow the contours of the lacquered shell without interrupting its overall form. Soft key light falls from the upper left, creating broad highlights across the dorsal surface and gentle shadows beneath the lower curve of the vessel. The ship casts a diffuse form shadow directly below it while remaining isolated against the unmarked background.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 170428948143407 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:06:34Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

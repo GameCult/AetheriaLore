@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-flank-cutouts-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Machinery glimpsed
+Item: flank-cutouts · Flank cut-outs · moonshot
+Group note: The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, its bow pointing toward the lower left and its rear extending toward the upper right. Its streamlined body has a pearl-white glossy shell formed from broad curved panels that sweep around two large sculpted scoop cut-outs on each flank, four openings in total. Each scoop reveals a dark gunmetal keel beneath the white outer skin and a polished brass mechanism inside, with articulated rings, cylindrical housings, and reflective metal components. A long smoked-glass lounge canopy runs along the top dorsal surface, following the length of the ship as a continuous transparent enclosure with dark tinted glazing and narrow pearl-white framing. Two compact thruster nozzles sit at the rear, aligned along the central axis and finished in brushed gunmetal with dark inner mouths. Soft key light from the upper left creates restrained highlights across the pearl-white shell and gentle form shadows beneath the hull. The ship’s visible side shows the paired scoop recesses, panel seams, and the contrast between the smooth exterior and exposed mechanical interiors. The composition contains only the single spacecraft, with no floor line, stars, clouds, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 7065823803024 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:00:04Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

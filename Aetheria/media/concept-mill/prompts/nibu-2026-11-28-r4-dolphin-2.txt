@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-dolphin-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: dolphin · Dolphin · safe
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship follows the sweeping arc of a leaping dolphin in one continuous silhouette, shown in a three-quarter front view from slightly above so its dorsal surface and one side are visible through a moderate lens perspective. Its smooth, rounded, muscular body rises into a high domed forehead, curves upward along the back, narrows through two short pectoral sections, and ends in a broad thick tail block. The slate-blue upper hull has a pearl-white belly wrapping around the underside. At the front, the high domed forehead holds a curved bridge window edged by rose-gold metal rims, with dark tinted glass revealing only restrained interior shapes. A long arched lounge skylight follows the crest of the back, set into the central body as a narrow rose-gold-framed opening. Two short, thick pectoral pods project symmetrically from the sides, each ending in a graphite thruster nozzle recessed into its own rounded housing. The broad tail block carries two matching graphite nozzles, one on each side, angled downward behind the tail. Soft key light falls from the upper left, creating gentle form shadows beneath the hull and along the underside while preserving the clean slate-blue, pearl-white, and rose-gold finish. No separate supports, stars, clouds, or surrounding objects interrupt the isolated presentation.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 153934852312375 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:31:30Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. all checks passed

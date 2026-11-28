@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-satin-black-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Colourways
+Item: satin-black · Satin black · safe
+Group note: Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its sculpted, low body stretches horizontally across the center, with a broad tapered bow at frame-left and the stern at frame-right. Layered sweeping side panels flow along the hull in overlapping arcs, finished in satin black with fine copper lines tracing every crease, seam, recess, and panel transition. A single long smoked lounge canopy runs along the upper side of the vessel, its dark glass tint reflecting a muted gray highlight while retaining the suggestion of an elegant interior. Directly below the canopy, a continuous band of narrow suite windows follows the length of the ship, each window framed by thin copper trim. At the rear, two large copper-rimmed thruster nozzles sit side by side, their dark circular openings surrounded by concentric metallic copper rings. Soft key light falls from the upper left, creating restrained highlights across the black surfaces and gentle form shadows beneath the hull. The surrounding background remains uniform and untextured, with no floor line, stars, clouds, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 275058861401435 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:04:14Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The object is clearly a boat, not a spacecraft.

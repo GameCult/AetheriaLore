@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-arrowhead-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Plan views
+Item: arrowhead · Arrowhead · safe
+Group note: Seen from above, each outline is different: the silhouette is the design.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of one small luxury spacecraft, about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The ship is shown in a three-quarter front view from slightly above, revealing the dorsal surface and one side through a moderate lens perspective. Its outline from above forms a broad arrowhead: a sharp pointed nose leads toward the upper left, thick swept shoulders blend into one continuous body, and the raised central spine runs along the vessel’s length. The hull is finished in smooth ivory lacquer with restrained reflections and clean panel seams. A long burnt-orange spine rises above the body, carrying an elongated black-glass lounge skylight that follows its full length. Along each shoulder, orderly rows of dark suite windows sit flush within the ivory hull, their glass reflecting muted interior light. At the rear, the flat stern holds two wide circular thruster nozzles set side by side, each built from dark graphite metal with deep recessed openings. The complete ship remains fully contained within the composition, with the pointed bow occupying the upper-left portion and the broad stern resting toward the lower right. Soft studio key light falls from the upper left, creating gentle form shadows beneath the raised spine, along the hull underside, and under the ship without a cast floor line. The surrounding background remains uniform light gray, with no stars, clouds, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 125557641393805 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:51:41Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

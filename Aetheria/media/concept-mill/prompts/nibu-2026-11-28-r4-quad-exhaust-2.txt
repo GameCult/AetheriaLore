@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-quad-exhaust-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Machinery glimpsed
+Item: quad-exhaust · Quad exhaust · safe
+Group note: The mechanism is the second language: thrusters, radiators and the dark keel seen through deliberate openings.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its pointed nose faces the upper left while the muscular stern recedes toward the lower right, revealing the dorsal surface and one side. The streamlined pearl-white shell has a broad, sculpted body with smooth curved panels, narrow titanium seams, and restrained metallic highlights. At the rear, four large round thruster nozzles form a precise square arrangement like the quad exhaust of a supercar. Each nozzle is built from brushed titanium with concentric rings and a blue heat-tinted inner cone, producing a compact blue-white exhaust glow contained close to the openings. A wide, muscular stern flows forward into a long glossy lounge canopy extending along most of the hull. Dark smoked-glass windows run in evenly spaced bands along both flanks, forming a tinted suite with muted silhouettes of pale seating and warm interior lights behind the glass. The elongated canopy tapers into a sleek pointed nose with a faceted pearl-white tip. Soft key light falls from the upper left, creating broad reflections across the glossy canopy and gentle form shadows beneath the hull. No ground plane, horizon, stars, lettering, or additional objects interrupt the light gray field.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 29849120032057 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:58:15Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

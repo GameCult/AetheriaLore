@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-twin-lobes-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Plan views
+Item: twin-lobes · Twin lobes · moonshot
+Group note: Seen from above, each outline is different: the silhouette is the design.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D product render of one complete luxury spacecraft, centered against a plain seamless light gray background with generous clear margin on every side. The ship is about thirty metres long and shown in a three-quarter front view from slightly above, using a moderate lens that keeps the entire vessel sharply resolved while revealing its dorsal surface and one side. Its streamlined body consists of two swollen rounded lobes joined by a wide, smooth waist. The larger forward lobe forms the lounge section, with a pearl-pink lacquer shell curving into a broad nose and a continuous smoked-glass band revealing pale cream seating, low curved sofas, and warm interior lighting. The smaller rear lobe forms the bedroom suite, with another smoked-glass window band revealing a neatly made bed, a compact bedside table, and muted rose-colored wall panels. A long white-gold band wraps around the waist between the two sections, carrying an uninterrupted row of elongated smoked-glass windows across the full width of the connection. The glossy pearl-pink lacquer reflects broad highlights along the upper surfaces, with darker pink shading beneath the hull. At the rear, two graphite thruster nozzles project symmetrically from the smaller lobe, each formed as a short cylindrical engine with a dark recessed opening. Soft studio key light falls from the upper left, producing gentle form shadows beneath the hull and restrained reflections across the lacquered curves.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 2919435786169 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:50:15Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. symmetric

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-fender-arches-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: fender-arches · Fender arches · moonshot
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, shown in a centered three-quarter front view from slightly above with a moderate lens and generous clear margin around the entire vessel. The complete ship is about thirty metres long, its bow pointing toward the lower left and its stern toward the upper right so the dorsal surface and one side are both visible. The elongated hull has an ivory lacquer finish with smooth curved plating and restrained reflections. Four thick, rounded black thruster pods are integrated into the ends: two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch and fused seamlessly to the hull. Gold rims trace the upper curves of all four fenders, forming broad metallic arches around the black pods. Between the front and rear structures, a long, low glossy cabin runs along most of the hull. A continuous wraparound band of dark-tinted lounge windows follows the cabin’s curved sides, with warm amber interior lights revealing pale seating silhouettes inside. The central dorsal surface remains clean and streamlined, with narrow panel seams and no markings or lettering. Soft studio key light falls from the upper left, creating broad highlights across the ivory hull, controlled reflections on the cabin glazing, and gentle form shadows beneath the fenders and along the underside. The isolated ship casts a diffuse shadow directly below it while the surrounding background remains empty and evenly lit.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 37204025278858 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:46:01Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

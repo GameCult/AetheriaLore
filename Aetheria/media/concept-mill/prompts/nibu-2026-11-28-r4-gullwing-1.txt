@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-gullwing-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: gullwing · Gullwing · safe
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, its pointed nose facing toward the lower left and its stern extending toward the upper right. A silver-white lacquer hull sweeps back in a low, wide profile, with smooth curved surfaces, restrained panel seams, and deep sculpted side scoops along the visible flank. Two thick graphite gullwing hatch panels are hinged along the roofline and raised open, exposing their broad angular undersides and revealing a cream lounge below. Inside, a long cream sofa stretches across the cabin beneath the open hatches, accompanied by pale upholstered seating, a low central table, and warm cream wall panels. Across the stern, four small thrusters sit in one evenly spaced row, each with a compact metallic body and a copper-colored nozzle rim. The spacecraft rests on a clean presentation with no ground line or surrounding scenery. Soft key light falls from the upper left, creating gentle form shadows beneath the raised hatch panels, along the hull contours, and under the side scoops while preserving the polished silver-white finish.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 14376518777140 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:41:41Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: doubt. the hull is not closed as the cockpit is open, and the object is not symmetric as the cockpit is on the left side.

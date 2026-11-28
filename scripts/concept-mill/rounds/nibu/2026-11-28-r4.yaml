@@ -1,0 +1,406 @@
+bench: nibu
+round: 2026-11-28-r4
+label: r4
+size: 1024x1024
+enhance: true
+images:
+  - id: nibu-2026-11-28-r4-manta-suite-1
+    item: manta-suite
+    k: 1
+    seed: 261504017795108
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-manta-suite-2
+    item: manta-suite
+    k: 2
+    seed: 35109616946709
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a manta ray: one broad, rounded, glossy pearl-white wing-body, two thick swept wing lobes that hold the sleeping suites behind a row of small oval windows each, a raised central ridge carrying the lounge under one long smoked-glass canopy, and a short thick tail root with two polished thruster nozzles. Pearl-white shell, smoked-glass canopy, champagne-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-cowrie-1
+    item: cowrie
+    k: 1
+    seed: 8613982256548
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-cowrie-2
+    item: cowrie
+    k: 2
+    seed: 126341783390648
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a cowrie shell: one long, high-gloss, domed oval body with a perfectly smooth back, a long curved slit along its near flank that is a continuous band of lounge windows and the entrance, a blunt rounded nose holding the bridge glass, and a tapered tail with two polished thruster nozzles. Amber-and-cream tortoiseshell lacquer, gold window rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-scarab-1
+    item: scarab
+    k: 1
+    seed: 130642002082335
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-scarab-2
+    item: scarab
+    k: 2
+    seed: 158602253897416
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a scarab beetle: a high-domed glossy shell made of two thick wing-case panels meeting along a centre seam, a low rounded head shield at the front holding the bridge glass, and the rear edge of the wing cases lifted slightly to reveal a dark glass bedroom suite beneath, with two thruster nozzles under the lifted edge. Deep emerald lacquer shell, bronze seam, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-dolphin-1
+    item: dolphin
+    k: 1
+    seed: 118392790080597
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-dolphin-2
+    item: dolphin
+    k: 2
+    seed: 153934852312375
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a leaping dolphin: one smooth, rounded, muscular body with a high domed forehead holding the bridge glass, a long arched back carrying a lounge skylight, two short thick pectoral pods that each hold a thruster, and a broad thick tail block with two nozzles. Slate-blue back, pearl-white belly, rose-gold window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-panther-1
+    item: panther
+    k: 1
+    seed: 215321255444284
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-panther-2
+    item: panther
+    k: 2
+    seed: 50585201459968
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a crouching panther: a long, low, muscular body, heavy rounded rear haunches over the thruster nozzles, a narrow waist where the bedroom windows sit, a lowered head at the front with one wide dark wraparound bridge glass, and a long sweeping shoulder line carrying the lounge windows. Black-cherry lacquer, brushed gold trim along the shoulder line, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-firefly-1
+    item: firefly
+    k: 1
+    seed: 17112687531934
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-firefly-2
+    item: firefly
+    k: 2
+    seed: 260419781011777
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-violin-waist-1
+    item: violin-waist
+    k: 1
+    seed: 31428616412962
+    text: 'A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-violin-waist-2
+    item: violin-waist
+    k: 2
+    seed: 126338109151455
+    text: 'A small luxury spacecraft about thirty metres long whose hull follows the body of a violin: a rounded upper bout holding the lounge under a glass roof, a narrow curved waist with side windows, a wider lower bout holding the bedroom suite, two long curved sound-hole vents on the dorsal surface showing dark machinery, and a short scroll-shaped nose. Amber-gold varnished shell, ebony glass, brass vent rims, graphite nozzles at the lower bout, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-grand-lid-1
+    item: grand-lid
+    k: 1
+    seed: 172636029147826
+    text: 'A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-grand-lid-2
+    item: grand-lid
+    k: 2
+    seed: 176684770279383
+    text: 'A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-river-stone-1
+    item: river-stone
+    k: 1
+    seed: 192566558150550
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-river-stone-2
+    item: river-stone
+    k: 2
+    seed: 121006262017445
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a smooth river pebble: one low, rounded, seamless glossy oval with a single thin dark line running around its middle that is a continuous band of cabin windows, a small raised glass lounge dome on top, and two flush round thruster rings at the narrower end. Warm grey stone-pearl lacquer, white-gold window band, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-fountain-nib-1
+    item: fountain-nib
+    k: 1
+    seed: 163560090834626
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-fountain-nib-2
+    item: fountain-nib
+    k: 2
+    seed: 149800848539167
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a fountain pen: a long thick tapered barrel with a rounded bridge-glass nose like a nib, a polished band of lounge windows around the grip section, a swelling cabin barrel behind it, and a flat cap end with two thruster nozzles. Midnight-blue resin shell, gold bands at the nose and the grip, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-rosebud-1
+    item: rosebud
+    k: 1
+    seed: 95036620630323
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-rosebud-2
+    item: rosebud
+    k: 2
+    seed: 77712175186450
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a rosebud: a tight spiral of four thick, glossy, overlapping petal panels that wrap the cabin, the innermost petal parting at the front to reveal the bridge glass, a smooth sepal-green base at the rear with two thruster nozzles, and a band of lounge windows between the second and third petals. Deep crimson lacquer petals, sepal-green base, champagne trim lines, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-conker-1
+    item: conker
+    k: 1
+    seed: 264089483498504
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-conker-2
+    item: conker
+    k: 2
+    seed: 89589440794794
+    text: 'A small luxury spacecraft about thirty metres long whose whole body follows a polished horse chestnut: one rounded, deep mahogany, mirror-glossy shell, a large pale oval patch on the near flank that is a single curved lounge window, a slightly flattened base, and two thruster rings set into the rounded rear. Mahogany lacquer, cream window patch, brass window rim, graphite thruster rings, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.'
+  - id: nibu-2026-11-28-r4-gullwing-1
+    item: gullwing
+    k: 1
+    seed: 14376518777140
+    text: A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-gullwing-2
+    item: gullwing
+    k: 2
+    seed: 148193182156186
+    text: A small luxury spacecraft about thirty metres long with two thick gullwing hatch panels hinged along its roofline, raised open to show a cream lounge with a long sofa below them, a low wide glossy hull sweeping back from a pointed nose, deep sculpted side scoops, and four small thrusters in a row across the stern. Silver-white lacquer hull, graphite hatch panels, cream interior, copper nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-narrow-waist-1
+    item: narrow-waist
+    k: 1
+    seed: 27539591844525
+    text: A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-narrow-waist-2
+    item: narrow-waist
+    k: 2
+    seed: 139195898232710
+    text: A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-fastback-1
+    item: fastback
+    k: 1
+    seed: 169206001108033
+    text: A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-fastback-2
+    item: fastback
+    k: 2
+    seed: 185905424954035
+    text: A small luxury spacecraft about thirty metres long with one unbroken glossy roofline falling from the bridge glass to a cut-off flat tail, a long wraparound band of tinted windows along each flank for the lounge, galley and bedroom, wide muscular rear shoulders over the thruster nozzles, and a low stance. Deep racing-green lacquer, bronze window trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-long-hood-1
+    item: long-hood
+    k: 1
+    seed: 20847492353600
+    text: A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-long-hood-2
+    item: long-hood
+    k: 2
+    seed: 275228051888285
+    text: A small luxury spacecraft about thirty metres long with the living cabin set far back and a very long, smooth, domed forward hood covering a large reactor, rounded fender flanks along the hood, one lounge canopy of dark glass over the rear half, a wide tail with two thruster nozzles. Cobalt-blue lacquer hood, silver trim along the fender flanks, black glass canopy, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-fender-arches-1
+    item: fender-arches
+    k: 1
+    seed: 110022829892998
+    text: A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-fender-arches-2
+    item: fender-arches
+    k: 2
+    seed: 37204025278858
+    text: A small luxury spacecraft about thirty metres long with four thick rounded thruster pods, two at the front corners and two at the rear corners, each tucked into a deep sculpted fender arch of the hull and fused to it, between them a long low glossy cabin with a wraparound band of lounge windows. Ivory lacquer hull, black thruster pods, gold arch rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-crease-wedge-1
+    item: crease-wedge
+    k: 1
+    seed: 177400473210635
+    text: A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-crease-wedge-2
+    item: crease-wedge
+    k: 2
+    seed: 242551558253149
+    text: A small luxury spacecraft about thirty metres long built from sharp creased planes meeting soft curves, a low sharp-nosed wedge with hexagonal vents along the flanks, a Y-shaped light signature across the bow, a long angular glass canopy over the lounge, thick angular shoulders over the rear, and six small thrusters in a hexagonal cluster at the stern. Pearl-white wedge, orange-gold creases, black glass, graphite cluster, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-lozenge-1
+    item: lozenge
+    k: 1
+    seed: 74134820489963
+    text: A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-lozenge-2
+    item: lozenge
+    k: 2
+    seed: 50554410640811
+    text: A small luxury spacecraft about thirty metres long whose outline from above is a rounded lozenge, widest at the middle and tapering to a blunt nose and a blunt tail, thick and flat with soft rounded edges, a raised oval glass lounge at the centre, windows for the bedroom suite along the near edge, and three thruster nozzles in the tail. Pearl-white shell, smoked-glass lounge, rose-gold edge band, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-round-delta-1
+    item: round-delta
+    k: 1
+    seed: 244791125346782
+    text: A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-round-delta-2
+    item: round-delta
+    k: 2
+    seed: 271136815732902
+    text: A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-oblate-lens-1
+    item: oblate-lens
+    k: 1
+    seed: 210138273475637
+    text: A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-oblate-lens-2
+    item: oblate-lens
+    k: 2
+    seed: 228831008360777
+    text: A small luxury spacecraft about thirty metres across shaped as a flattened oblate lens, a gentle dome on top holding the lounge under a ring of glass, a broad rounded equatorial ridge with a continuous band of suite windows, a shallow sculpted keel below, and three thruster nozzles equally spaced under the rim at the rear half. Pearl-white shell, copper equatorial band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-twin-lobes-1
+    item: twin-lobes
+    k: 1
+    seed: 2919435786169
+    text: A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-twin-lobes-2
+    item: twin-lobes
+    k: 2
+    seed: 6141981756036
+    text: A small luxury spacecraft about thirty metres long made of two swollen rounded lobes of one glossy body, a larger forward lobe holding the lounge and a smaller rear lobe holding the bedroom suite, joined by a wide smooth waist carrying a long band of windows, two thruster nozzles at the rear lobe. Pearl-pink lacquer, white-gold waist band, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-arrowhead-1
+    item: arrowhead
+    k: 1
+    seed: 144063882741940
+    text: A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-arrowhead-2
+    item: arrowhead
+    k: 2
+    seed: 125557641393805
+    text: A small luxury spacecraft about thirty metres long whose outline from above is a broad arrowhead, a sharp nose, thick swept shoulders blended into one body, a raised central spine carrying a long lounge skylight, a flat stern holding two wide thruster nozzles, and windows for the suite along each shoulder. Ivory lacquer, burnt-orange spine, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-terraces-1
+    item: terraces
+    k: 1
+    seed: 164809747400494
+    text: A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-terraces-2
+    item: terraces
+    k: 2
+    seed: 52831850908896
+    text: A small luxury spacecraft about thirty metres long with three stepped terraces rising from the stern towards the bridge like a tiered cake, each terrace a glass-fronted room, the lowest the bedroom, the middle the lounge, the top the bridge, all wrapped in one flowing glossy shell with rounded steps, and two thruster nozzles under the lowest terrace. Pearl-white shell, rose-gold step edges, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-skylight-spine-1
+    item: skylight-spine
+    k: 1
+    seed: 257312845682869
+    text: A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-skylight-spine-2
+    item: skylight-spine
+    k: 2
+    seed: 46096408583115
+    text: A small luxury spacecraft about thirty metres long with one long continuous glass skylight running along its whole spine over a lounge, galley and bedroom in a row, warm light visible inside, thick glossy shell flanks falling away on either side with a band of windows, and a wide stern with two thruster nozzles. Silver-white shell, bronze skylight frame, warm cream interior, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-bay-window-1
+    item: bay-window
+    k: 1
+    seed: 89057582625294
+    text: A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-bay-window-2
+    item: bay-window
+    k: 2
+    seed: 201911816479354
+    text: A small luxury spacecraft about thirty metres long with a large rounded bay-window bulge at its nose holding a lounge with a long curved sofa, flowing glossy hull panels sweeping back from it over a bedroom suite with small round windows, a hatch for the galley on the near flank, and two thruster nozzles at the tail. Pearl-white hull, rose-gold bay-window frame, smoked glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-boarding-door-1
+    item: boarding-door
+    k: 1
+    seed: 12357448014110
+    text: A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-boarding-door-2
+    item: boarding-door
+    k: 2
+    seed: 274399898538754
+    text: A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-sunken-deck-1
+    item: sunken-deck
+    k: 1
+    seed: 27731788189030
+    text: A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-sunken-deck-2
+    item: sunken-deck
+    k: 2
+    seed: 196006699904248
+    text: A small luxury spacecraft about thirty metres long with a long oval sunken lounge cut into its dorsal surface, a cushioned bench running around it and a glossy shell wrapping its raised rim, a smoked-glass bridge dome at the nose, a band of bedroom windows along each flank, and two thruster nozzles at the stern. Pearl-white shell, teak-brown lounge floor, rose-gold rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-single-ring-1
+    item: single-ring
+    k: 1
+    seed: 15501557381790
+    text: A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-single-ring-2
+    item: single-ring
+    k: 2
+    seed: 52917038835169
+    text: A small luxury spacecraft about thirty metres long with one large polished thruster ring filling the centre of its stern, ringed by louvred vents, a long low glossy body flowing forward from it with a band of lounge windows along each flank and a rounded bridge glass at the nose. Midnight-blue pearl shell, polished steel ring, black glass, copper louvres, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-quad-exhaust-1
+    item: quad-exhaust
+    k: 1
+    seed: 88234907277074
+    text: A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-quad-exhaust-2
+    item: quad-exhaust
+    k: 2
+    seed: 29849120032057
+    text: A small luxury spacecraft about thirty metres long with four round thruster nozzles in a square arrangement at the stern like the quad exhaust of a supercar, a wide muscular stern flowing forward into a long glossy lounge canopy, tinted suite windows along the flanks and a pointed nose. Pearl-white shell, titanium nozzles with blue heat-tint, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-radiator-louvres-1
+    item: radiator-louvres
+    k: 1
+    seed: 123033628478438
+    text: A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-radiator-louvres-2
+    item: radiator-louvres
+    k: 2
+    seed: 126298402650339
+    text: A small luxury spacecraft about thirty metres long with a row of four thick, rounded radiator louvres set into the rear half of its dorsal surface, dark machinery glowing faintly between them, a glossy forward half with lounge windows and a smoked bridge canopy, and a wide stern with two thruster nozzles. Ivory shell, black louvres with orange edges, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-flank-cutouts-1
+    item: flank-cutouts
+    k: 1
+    seed: 196175187264021
+    text: A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-flank-cutouts-2
+    item: flank-cutouts
+    k: 2
+    seed: 7065823803024
+    text: A small luxury spacecraft about thirty metres long with two large sculpted scoop cut-outs in each flank, each scoop revealing a dark gunmetal keel and a polished mechanism inside, flowing glossy shell panels curving around them, a long glass lounge canopy on top and two thruster nozzles at the rear. Pearl-white shell, gunmetal keel, brass mechanism, smoked glass, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-light-blade-1
+    item: light-blade
+    k: 1
+    seed: 261567992911521
+    text: A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-light-blade-2
+    item: light-blade
+    k: 2
+    seed: 206397814445053
+    text: A small luxury spacecraft about thirty metres long with one continuous blade of white light across the full width of its stern joining two thruster nozzles at its ends, a long flowing glossy hull with a wraparound band of cabin windows and a raised lounge canopy, a smooth rounded nose. Deep teal lacquer hull, white light blade, silver window rims, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-oxblood-1
+    item: oxblood
+    k: 1
+    seed: 157695616206039
+    text: A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-oxblood-2
+    item: oxblood
+    k: 2
+    seed: 118883727825588
+    text: A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-midnight-flake-1
+    item: midnight-flake
+    k: 1
+    seed: 187948588989771
+    text: A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-midnight-flake-2
+    item: midnight-flake
+    k: 2
+    seed: 263010462162571
+    text: A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-champagne-1
+    item: champagne
+    k: 1
+    seed: 6552378296085
+    text: A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-champagne-2
+    item: champagne
+    k: 2
+    seed: 70721508973264
+    text: A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-satin-black-1
+    item: satin-black
+    k: 1
+    seed: 275058861401435
+    text: A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-satin-black-2
+    item: satin-black
+    k: 2
+    seed: 165754691673457
+    text: A small luxury spacecraft about thirty metres long, a sculpted low body with layered sweeping side panels, finished in satin black with fine copper lines tracing every crease, one long smoked lounge canopy and a band of suite windows, and two copper-rimmed thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-two-tone-1
+    item: two-tone
+    k: 1
+    seed: 6003634471941
+    text: A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-two-tone-2
+    item: two-tone
+    k: 2
+    seed: 49419701738681
+    text: A small luxury spacecraft about thirty metres long with a long rounded body split along a sweeping shoulder line, ivory above and jade green below, chrome trim along the split, a smoked glass lounge canopy, a band of suite windows in the green lower half, and two thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-streamliner-1
+    item: streamliner
+    k: 1
+    seed: 256927426777195
+    text: A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-streamliner-2
+    item: streamliner
+    k: 2
+    seed: 142038426432017
+    text: A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-shell-spiral-1
+    item: shell-spiral
+    k: 1
+    seed: 44617672867918
+    text: A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+  - id: nibu-2026-11-28-r4-shell-spiral-2
+    item: shell-spiral
+    k: 2
+    seed: 170428948143407
+    text: A small luxury spacecraft about thirty metres long whose body winds in a gentle spiral like a conch shell, a wide glass-fronted opening at the large end holding the lounge, the coil narrowing towards the tail where the bedroom suite sits behind round windows, and two thruster nozzles at the tip of the coil. Pearl-pink and cream lacquer, rose-gold opening rim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.

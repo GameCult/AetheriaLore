@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-boarding-door-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Rooms you can see
+Item: boarding-door · Boarding door · safe
+Group note: The living space shows in the shape: where the lounge, the bed, the galley and the way in sit.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a wide curved boarding door open on its near flank and a short thick gangway fused to the door sill, a warm lit lounge visible through the doorway, a long sweeping shoulder line above it, smoked windows for the suite toward the tail, and two thruster nozzles. Ivory hull, champagne-gold door frame, warm interior glow, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens and clear margin around the entire vessel. The complete ship is about thirty metres long, its ivory hull forming a compact horizontal silhouette with a long sweeping shoulder line across the upper dorsal surface. The near flank faces the viewer and carries a wide curved boarding door standing open within a champagne-gold frame. A short, thick gangway is fused directly to the doorway sill, extending outward toward the lower foreground without a separate platform. Through the opening, a warm-lit lounge contains amber wall panels, cream seating, low tables, and small pools of golden light. Behind the doorway, smoked windows run along the suite toward the tail, their dark tinted panes reflecting narrow bands of warm interior illumination. Two graphite thruster nozzles sit at the rear, one on each side of the tail section, with broad faceted housings and dark recessed openings. The near side remains ivory with restrained panel seams and muted metallic fittings. Above the open door, the elongated dorsal surface rises into a smooth aerodynamic shoulder before tapering toward the tail. Soft key light falls from the upper left, creating gentle form shadows beneath the hull and along the underside while preserving the ivory finish. The ship floats alone with no ground plane, stars, clouds, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 274399898538754 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:55:27Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

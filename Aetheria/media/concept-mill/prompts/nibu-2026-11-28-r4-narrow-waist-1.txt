@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-narrow-waist-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Supercar parts
+Item: narrow-waist · Narrow waist · safe
+Group note: Supercar parts lend the curves and the stance; the subject stays a small luxury spacecraft with a full living space.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a pinched narrow waist and swollen rounded shoulders at both ends like an hourglass seen from above, the forward shoulder holding the lounge glass, the rear shoulder holding the bedroom suite windows, thick glossy panels flowing around the waist, and two thruster nozzles at the rear. Pearl-grey lacquer, black glass, rose-gold waist trim, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft, centered against a plain seamless light gray background with generous clear margin on every side. The complete ship is about thirty metres long and shown in a three-quarter front view from slightly above, using a moderate lens that keeps the entire vessel sharply resolved while revealing its dorsal surface and one side. Its silhouette resembles an hourglass seen from above: a pinched narrow waist between two swollen rounded shoulders, with the forward shoulder at the upper left and the rear shoulder at the lower right. The hull is finished in pearl-grey lacquer with broad glossy panels flowing smoothly around the constricted waist. Rose-gold trim follows the circumference of the waist as a narrow metallic band, catching restrained highlights. The forward rounded shoulder holds a recessed lounge glass beneath a continuous black-glass canopy, with pale silhouettes of curved sofas, low tables, and warm interior lighting inside. The rear rounded shoulder contains the bedroom suite windows, arranged as dark panoramic glazing divided by slender rose-gold mullions, with a bed and bedside lamps discernible within. Black glass wraps around the upper surfaces and side panels, reflecting muted gray shapes without obscuring the ship’s form. At the rear, two graphite thruster nozzles sit side by side beneath the tail, each formed as a deep circular housing with a dark central opening. Soft key light falls from the upper left, producing controlled highlights across the lacquered hull and gentle form shadows beneath the ship. No lettering, logos, stars, or additional objects interrupt the empty background.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 27539591844525 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:42:40Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

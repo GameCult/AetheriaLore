@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-champagne-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Colourways
+Item: champagne · Champagne · safe
+Group note: Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long with a long rounded body, a wide curved lounge canopy and a band of suite windows, finished entirely in pale champagne-gold lacquer with white-gold window rims and two polished thruster nozzles at the stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its long rounded body stretches horizontally across the center, with the bow pointing toward the upper left and the stern receding toward the lower right. The entire vessel is finished in pale champagne-gold lacquer, its smooth curved hull reflecting broad highlights along the dorsal surface. A wide curved lounge canopy wraps around the upper middle section, formed from transparent glass with a thin white-gold rim and revealing muted cream seating silhouettes inside. Directly below the canopy, a continuous band of evenly spaced suite windows follows the hull’s curve, each window edged in white-gold metal. Two polished thruster nozzles sit at the stern, aligned along the central axis and rendered as dark circular openings surrounded by reflective gold housings. Soft key light falls from the upper left, creating gentle form shadows beneath the hull and restrained reflections across the lacquered panels. The ship remains isolated, with no ground plane, stars, clouds, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 70721508973264 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:03:47Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

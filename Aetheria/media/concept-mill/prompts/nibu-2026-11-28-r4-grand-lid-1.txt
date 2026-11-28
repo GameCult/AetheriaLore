@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-grand-lid-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Crafted objects
+Item: grand-lid · Grand lid · safe
+Group note: A made object lends its curves and parts, never its identity: the spacecraft stays the subject.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose hull follows the case of a grand piano: one long, glossy black, gently curved body with a single sweeping bentside along one flank, a long raised lid that is the lounge skylight, a rounded tail with two thruster nozzles and a thick solid fairing in place of legs. Piano-black lacquer, mirror-polished chrome window rims, cream interior glimpsed through the skylight, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one flank through a moderate lens perspective. Its hull follows the case of a grand piano: a long, glossy black body with a gently curved profile, finished in piano-black lacquer with mirror-like reflections. A single sweeping bentside runs along the visible flank, tapering toward the rounded tail. The upper hull rises into a long raised lid that forms the lounge skylight, its dark glass opening revealing a cream-colored interior with pale upholstered seating and warm ceiling lights. Mirror-polished chrome rims trace the skylight opening and the narrow window edges around it. At the rear, the hull ends in a smooth rounded tail fitted with two compact thruster nozzles, each surrounded by a polished metallic collar. A thick solid black fairing encloses the lower section in place of legs, giving the craft a continuous piano-case silhouette. Soft key light falls from the upper left, producing broad white highlights across the lacquered hull and gentle form shadows beneath the ship. The entire vessel remains isolated and fully contained within the square composition.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 172636029147826 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:37:24Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: fail. The object is clearly a toaster, not a spacecraft.

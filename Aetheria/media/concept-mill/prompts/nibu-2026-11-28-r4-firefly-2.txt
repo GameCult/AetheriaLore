@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-firefly-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Creature anatomy
+Item: firefly · Firefly · moonshot
+Group note: One animal lends the layout: where the lounge, the sleeping suite and the thrusters go.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long whose whole body follows a firefly: a compact dark head shield with the bridge glass, two thick glossy wing cases lying along the back with a lounge skylight between them, and a swollen rounded abdomen at the rear that is the bedroom suite, lit warmly through a wide band of windows, ending in two thruster nozzles. Deep charcoal wing cases, amber abdomen, smoked glass, bronze nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft about thirty metres long, centered against a plain seamless light gray background with generous empty margin on every side. The complete ship is shown in a three-quarter front view from slightly above, revealing its dorsal surface and one side through a moderate lens perspective. Its entire body follows the anatomy of a firefly: a compact dark head shield forms the forward section, with a faceted smoked-glass bridge canopy set into the upper surface like a glowing insect head. Two thick, glossy deep-charcoal wing cases lie lengthwise along the back, their rounded aerodynamic shells extending behind the bridge without becoming separate wings. Between them sits a broad lounge skylight, a warm amber-tinted glass panel framed by bronze ribs. The elongated central body narrows into a smooth transition before opening into a swollen, rounded abdomen at the rear, shaped as the bedroom suite. A wide band of large windows wraps around this amber abdomen, revealing warm interior light, low beds, and muted furnishings without fine detail. At the very rear, two bronze-rimmed thruster nozzles project outward beneath the rounded hull, each ending in a dark circular exhaust opening. Soft key light from the upper left creates restrained highlights across the charcoal casing and gentle form shadows beneath the ship. The vessel remains isolated, clean, and fully contained within the square composition.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 260419781011777 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:34:50Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

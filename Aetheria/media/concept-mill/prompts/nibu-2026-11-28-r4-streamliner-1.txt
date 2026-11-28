@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-streamliner-1
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Streamline
+Item: streamliner · Streamliner · safe
+Group note: Older, rounder luxury: streamlined forms seen again at 28th-century scale.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long shaped as a streamlined teardrop in the manner of 1930s art deco, one thick central tailfin on its spine, three long chrome strakes along each flank, a rounded bridge window set into the nose, a band of lounge windows between the strakes, and two thruster nozzles under the tailfin. Cream and burgundy lacquer, chrome strakes, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and shaped as a streamlined teardrop in the manner of 1930s Art Deco, with generous empty space surrounding its entire silhouette. Its pointed nose faces toward the lower left while the dorsal surface and right flank remain visible. Cream lacquer covers the main body, interrupted by broad burgundy lacquer panels and polished chrome trim. A rounded bridge window is set into the nose, formed as a dark-tinted oval with a thick chrome rim. Three long chrome strakes run along each flank, following the curve of the hull, while a continuous band of small rounded lounge windows sits between the strakes. One thick central tailfin rises along the ship’s spine, tapering backward in a sculpted Art Deco profile. Beneath it, two graphite thruster nozzles sit side by side under the tail section, each with a dark recessed opening and restrained metallic highlights. The remaining hull surfaces are smooth cream and burgundy lacquer with narrow chrome edging. Soft key light falls from the upper left, producing controlled reflections across the chrome strakes and gentle form shadows beneath the hull. The ship remains isolated with no ground plane, stars, clouds, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 256927426777195 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:05:56Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-oxblood-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Colourways
+Item: oxblood · Oxblood · safe
+Group note: Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long, low and wide, with flared rounded fender flanks, a teardrop lounge canopy of dark glass, a long band of suite windows, and two thruster nozzles at the stern, finished in deep oxblood lacquer with brass trim lines along the fenders and polished brass nozzle rims, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray background, presented in a centered three-quarter view from slightly above with a moderate lens. The complete ship is about thirty metres long and sits within generous clear margins on every side, its bow pointing toward the lower left and its stern toward the upper right. The low, wide hull has flared rounded fender flanks and a deep oxblood lacquer finish, with restrained reflections following the curved bodywork. Thin brass trim lines run along the full length of both fenders. A teardrop-shaped lounge canopy rises from the dorsal surface near the front, formed from dark tinted glass with a polished brass frame. Behind it, a long continuous band of suite windows follows the visible side of the hull, each window set into a narrow brass surround and glowing with muted amber interior light. The broad dorsal surface remains unobstructed around the canopy and windows, showing smooth oxblood panels divided by fine brass seams. At the stern, two compact thruster nozzles sit side by side, each finished with a polished brass rim and a dark recessed opening. Soft key light falls from the upper left, creating gentle highlights across the lacquer and subdued form shadows beneath the hull. The background contains no floor line, scenery, stars, lettering, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 118883727825588 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:01:57Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

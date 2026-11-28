@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-round-delta-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Plan views
+Item: round-delta · Round delta · safe
+Group note: Seen from above, each outline is different: the silhouette is the design.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long shaped as a thick rounded delta, a blunt nose and broad swept shoulders all blended into one smooth body without separate wings, a long central glass canopy over the lounge, a line of suite windows along each swept edge, and two thruster nozzles at the wide stern. Gunmetal-grey lacquer, white-gold edge trim, black glass, graphite nozzles, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft centered against a plain seamless light gray background, shown in a three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its form is a thick rounded delta: a blunt nose at the upper left, broad swept shoulders flowing continuously into one smooth body without separate wings, and a wide stern at the lower right. The hull is finished in gunmetal-gray lacquer with restrained white-gold trim following its outer edges. A long central black-glass canopy runs over the dorsal lounge, its curved surface reflecting pale highlights while revealing muted cream seating and warm interior lights within. Along each swept edge, a continuous line of evenly spaced suite windows forms narrow luminous bands, each window framed by thin white-gold metal. Two compact graphite thruster nozzles sit symmetrically at the wide stern, integrated into the rear body with dark recessed openings and angular collars. Soft key light falls from the upper left, creating broad highlights across the lacquered dorsal surface and gentle form shadows beneath the hull. The ship remains isolated with no ground plane, stars, clouds, text, or additional objects.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 271136815732902 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T14:48:49Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 

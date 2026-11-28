@@ -1,0 +1,23 @@
+# nibu-2026-11-28-r4-midnight-flake-2
+
+Bench: Nibu (nibu) · round r4 (2026-11-28-r4) · group R4 Colourways
+Item: midnight-flake · Midnight flake · safe
+Group note: Colour and finish carried by different silhouettes: gloss, flake, two-tone, satin.
+
+## Prompt as typed (the upsampler's input, before it rewrote it)
+
+A small luxury spacecraft about thirty metres long, a broad low wedge with a sweeping shoulder line, finished in midnight-blue metal-flake lacquer with one silver pinstripe along the shoulder, a smoked glass lounge canopy, a band of suite windows below the pinstripe, and two thruster nozzles in the wide stern, One complete ship, centered with clear margin around it, three-quarter front view from slightly above showing the dorsal surface and one side; moderate lens; plain seamless light gray background; soft key light with gentle form shadows.
+
+## Final caption
+
+The exact text the image model's encoder received, written by the upsampler from the prompt above.
+
+Photorealistic 3D render of a small luxury spacecraft against a plain seamless light gray studio background, shown in a centered three-quarter front view from slightly above with a moderate lens perspective. The complete ship is about thirty metres long and surrounded by generous clear margin on every side. Its broad, low wedge-shaped body stretches horizontally across the center, with a sweeping shoulder line running along the upper hull. The spacecraft is finished in midnight-blue metal-flake lacquer, its dark blue surface catching scattered metallic highlights. A single narrow silver pinstripe follows the full length of the shoulder line. Above it, a smoked glass lounge canopy forms a long transparent arc across the dorsal surface, revealing dim silhouettes of curved seating and warm interior lights without obscuring the glass tint. Below the pinstripe, a neat band of evenly spaced suite windows runs along the visible side, each window glowing with restrained amber cabin light. The pointed bow faces toward the lower left, while the wide stern extends toward the right. Two large thruster nozzles sit side by side at the rear, integrated into the broad stern with dark metallic rims and deep circular openings. Soft key light falls from the upper left, producing controlled reflections across the lacquered hull and gentle form shadows beneath the ship. The viewpoint clearly shows the dorsal surface and one side, with clean panel seams, recessed access panels, and no additional objects or text.
+
+## Generation
+
+Model flux3-image-klein-int8-convrot.safetensors · upsampler qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors · seed 263010462162571 · 1024x1024 · 16 steps · cfg 1 · euler/simple · raven-image 5ee0287bd440, graph 151a66f689aa · 2026-11-28T15:02:52Z
+
+## Structural screen
+
+qwen3.5:4b (2a654d98e6fb), rubric 7a8f78395b85: pass. 
