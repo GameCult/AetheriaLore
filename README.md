@@ -15,18 +15,17 @@ Writers do not need custody of the whole universe. Shared notes own their stated
 ## Status
 
 - **Live:** the vault is the source of [aetheria.gamecult.org](https://aetheria.gamecult.org), built and deployed by `.github/workflows/deploy-quartz.yml` through the shared engine in `GameCult-Quartz`; `scripts/quartz/quartz.ps1` runs it locally.
-- **Not canon:** `Brainstorming/` and `Inspiration/` branches are excluded from publication. They are working material, and notes in them become setting only when a finished story or an owner note adopts them.
+- **Not canon:** `Aetheria/Brainstorming/` is excluded from publication. It is working material, and notes in it become setting only when a finished story or an owner note adopts them.
 
 ## Repository Map
 
 - `Aetheria/`: source vault content and media; publication is filtered by the site configuration
 - `site/`: Aetheria-specific Quartz configuration, layout, components, and styles
 - `scripts/quartz/quartz.ps1`: local build and development launcher
-- `quartz-site/public/`: generated static output
 - `.github/workflows/deploy-quartz.yml`: deployment workflow using the shared engine
 - `AGENTS.md`: contribution, continuity, and writing conventions
 
-Internal `Brainstorming/` and `Inspiration/` branches are excluded from publication. They are working material, not automatic canon.
+Internal `Aetheria/Brainstorming/` notes are excluded from publication. They are working material, not automatic canon.
 
 ## Local Development
 
@@ -51,4 +50,4 @@ For a one-off production build:
 .\scripts\quartz\quartz.ps1 build
 ```
 
-The launcher stages the shared engine under `.quartz-build/engine` and writes the finished site to `quartz-site/public`.
+The launcher stages the shared engine under `.quartz-build/engine` and builds the static site locally (gitignored output).

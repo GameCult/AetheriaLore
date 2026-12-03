@@ -6,9 +6,9 @@ This repository is an Obsidian vault for the Aetheria setting. Make it accessibl
 
 ## Next Action
 
-The four-vault accessibility cleanup completed on 2026-09-05 and is integrated into main. Do not launch a duplicate cleanup. Preserve the accessible, grounded voice, with occasional feral or self-deprecating humor and understatement rather than grandiosity. Completion evidence and verified revisions are in `C:/Users/Meta/Documents/Codex/2026-09-04/c-users-meta-claude-worlds-readme/outputs/accessibility-completion.md`; article-level records are in `work/accessibility` under that task directory.
+The four-vault accessibility cleanup completed on 2026-09-05 and is integrated into main. Do not launch a duplicate cleanup. Preserve the accessible, grounded voice, with occasional feral or self-deprecating humor and understatement rather than grandiosity.
 
-The September 5 Elaborator campaign is complete. Read `outputs/elaboration-shortlist.md` and `outputs/elaboration-completion.md` under the same task directory for selected proposals and evidence. No next wave is automatic; do not launch the legacy scheduler. Reviewer promotion means operator review, not canon integration. Preserve the existing additions-review obligations: A2 and D1–D3 are approved but unintegrated. D3 also requires formalizing the relationship between gods, worship, high priests, and paladins in the relevant divinity notes. A1 is demoted; K1/K2/Z1–Z3 remain pending. The new shortlist grants no additional canon approval.
+The September 5 Elaborator campaign is complete. Historical completion and shortlist records from that campaign (`C:/Users/Meta/Documents/Codex/2026-09-04/c-users-meta-claude-worlds-readme/outputs/accessibility-completion.md`, `work/accessibility`, `outputs/elaboration-shortlist.md`, and `outputs/elaboration-completion.md`) are legacy task-directory artifacts superseded by Huginn (`weksa-body`). No next wave is automatic; do not launch the legacy scheduler. Reviewer promotion means operator review, not canon integration. Preserve the existing additions-review obligations: A2 and D1–D3 are approved but unintegrated. D3 also requires formalizing the relationship between gods, worship, high priests, and paladins in the relevant divinity notes. A1 is demoted; K1/K2/Z1–Z3 remain pending. The historical shortlist grants no additional canon approval.
 
 ## Project Conventions
 
@@ -19,7 +19,9 @@ The September 5 Elaborator campaign is complete. Read `outputs/elaboration-short
 - Favor creating or strengthening links between notes over repeating the same explanation in multiple places.
 - Avoid YAML frontmatter unless the repository begins using it consistently in the future.
 
-## Epiphany Swarm Boundary
+## Epiphany Swarm Boundary (Historical — Superseded by Huginn)
+
+> Historical note: the per-workspace Epiphany swarm boundary below is superseded by Huginn (`weksa-body`).
 
 - This workspace may expose its Epiphany internals for inspection: state,
   evidence, graph/model material, role memories, artifacts, and heartbeat output
@@ -84,9 +86,8 @@ The September 5 Elaborator campaign is complete. Read `outputs/elaboration-short
 
 ## Vault Navigation
 
-- Default to the global `voidbot` MCP server for vault discovery, concept navigation, and semantic recall. VoidBot owns the canonical retrieval surface for Aetheria lore.
-- Prefer `search_sources` for lore/source discovery and `get_source_context` for adjacent passages before broad manual searching.
-- Do not rebuild or maintain a separate local semantic index for this vault. A previous local `scripts/rag` Qdrant/FastEmbed toolchain was retired because it duplicated VoidBot's authority and created split-brain freshness risk.
+- Use `huginn sources` for vault discovery, concept navigation, and semantic lore search.
+- Do not rebuild or maintain a separate local semantic index for this vault. A previous local `scripts/rag` Qdrant/FastEmbed toolchain was retired to avoid split-brain freshness risk; Huginn owns source indexing.
 - Still open and read returned notes directly before making substantial edits. Retrieval locates context; it does not replace source inspection.
 - Prefer `rg` or direct file reads when you need exact filename matching, exact string matching, or repository-wide regex searches that semantic retrieval may miss.
 - In Windows PowerShell 5.1, always read and write vault Markdown with explicit UTF-8 handling. Do not rely on bare `Get-Content` or `Set-Content` defaults for note files, especially when notes contain non-ASCII characters such as `Framgång`.
