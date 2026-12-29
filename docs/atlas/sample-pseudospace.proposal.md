@@ -1,10 +1,11 @@
 ---
 kind: proposal
+author: Weksa
 ---
 
 # Atlas entry: Pseudospace (PROPOSALS)
 
-**Not canon.** Elaborations and illustration briefs for the Pseudospace entry. None of this is in the vault. Source page: `Aetheria/Worldbuilding/Post-Elysium/Concepts/Pseudospace.md`, commit `14d827c` (last changed 7fd9a41, Meta Vens, 2026-09-05; created 3655aeb). Author of proposals: Weksa.
+**Not canon.** Elaborations and illustration briefs for the Pseudospace entry. None of this is in the vault; this proposal stays unpublished in `docs/atlas/` and waits for Nibu's review before any move into `Aetheria/`. Source page: `Aetheria/Worldbuilding/Post-Elysium/Concepts/Pseudospace.md`, commit `14d827c` (last changed 7fd9a41, Meta Vens, 2026-09-05; created 3655aeb). Author of proposals: Weksa.
 
 ## Elaborations (each extends one canon sentence)
 
@@ -20,8 +21,11 @@ Style: painterly, restrained colour, dim light, no text.
 - **Spot: the checking line.** A hand-sized plumb line hanging steady beside a camp door at dusk, with a faint warping of the background behind it. Source: elaboration 2 (guess).
 - **Vignette: the edge.** A ruled border of straight lines that slowly loosen into spirals and knots toward one corner. Source: "Beyond it, that confidence fails."
 
-## Questions for Nibu
+## Review answers & remaining questions (Nibu, 2026-12-29, `#minds` `$3Ri6UBs-j2k_R2r5vR_uUdqYLBOJh2Jpmfx2CwYeUTk`)
 
-- Is "Flatlanders" a faction name, a nickname or an in-world slur? The entry uses it as the sentence does.
-- Which factions are the Chaos factions? The page does not list them; `Wonderland` is the only one it names.
-- May an Atlas illustration show Wonderland's colonised territory, or is that still unwritten?
+- **Flatlanders (answered):** General outsider label for flat-space dwellers, not a named faction (`Aetheria/Worldbuilding/Post-Elysium/Factions/Megiddo.md:21` uses lowercase `flatlander`). The entry keeps the term as an informal label, never capitalised as a formal polity outside `Pseudospace.md`'s verbatim text.
+- **Wonderland (answered — illustration does not wait on unwritten territory; drift recorded):** `Aetheria/Worldbuilding/Post-Elysium/Factions/Wonderland.md` is already published lore on `main` (a Lucent Media splinter descended from Reality Architects whose habitats stay intact only while staggered shifts perform a shared genre frame). Recorded vault drift across three files:
+  1. `Aetheria/Worldbuilding/Post-Elysium/Concepts/Pseudospace.md` calls Wonderland colonized territory ("colonizing and exploiting this territory — Wonderland").
+  2. `Aetheria/Worldbuilding/Post-Elysium/Factions/Wonderland.md:5` deliberately blurs territory and people ("Outsiders who say 'Wonderland' are rarely sure whether they mean the territory or the people in it, and the people prefer it that way").
+  3. `Aetheria/Game Design/Faction Play.md:497` notes the 2021 design discussion placed Miss Terri's as colonizing Wonderland (cut from the agents' side by Nibu's 2026-11-05 ruling at line 498).
+- **Still open — Chaos factions:** Beyond `Wonderland.md`, `Pseudospace.md` does not enumerate which other factions count as Chaos factions; left open for the setting owner.

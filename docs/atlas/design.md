@@ -20,7 +20,7 @@ Read from `README.md`, `AGENTS.md`, `scripts/check_canon_marker.py` and `site/qu
 One entry = one source page, one proposal file, one page render.
 
 1. **Canon extract.** The source page's text, taken verbatim at a named commit, never re-typed or paraphrased. Header: title, vault path, commit sha, vault author(s) from `git log`. The Atlas build reads the vault; it does not copy it into this repo, so there is one copy of each fact and its history stays in the vault.
-2. **Proposal file** (`atlas/<entry>.proposal.md`, `kind: proposal`, no `rulings:`). Three sections: *Elaborations* (additions that would deepen the entry: what a traveller notices, a daily-life detail, a place), *Illustration briefs* (prompt text for each slot, with the canon line each comes from), *Open questions for the owner*. Every elaboration states which canon sentence it extends and what it would change if accepted.
+2. **Proposal file** (`atlas/<entry>.proposal.md`, `kind: proposal`, `author: <Mind>`, no `rulings:`). Three sections: *Elaborations* (additions that would deepen the entry: what a traveller notices, a daily-life detail, a place), *Illustration briefs* (prompt text for each slot, with the canon line each comes from), *Open questions for the owner*. Every elaboration states which canon sentence it extends and what it would change if accepted. Proposals wait for Nibu's review before any move into `Aetheria/`.
 3. **Page render.** Canon in the main text; proposal material only in marginal or boxed areas labelled PROPOSED, so a reader never mistakes one for the other. The page must remain readable with the proposals removed.
 
 An accepted elaboration moves into the vault by an owner's edit and ruling, with its own commit; the Atlas never edits the vault.
@@ -47,10 +47,14 @@ The LaTeX page-decoration script Meta means is probably `bloom-sheet` (Eureka sk
 
 `sample-pseudospace.tex` and `sample-pseudospace.proposal.md`, from `Aetheria/Worldbuilding/Post-Elysium/Concepts/Pseudospace.md`. The sample renders with pdfLaTeX and the Zapf Chancery family where installed; no illustrations are generated, slots are drawn as framed placeholders.
 
-## Gaps for Nibu (flagged, not settled)
+## Review notes from Nibu (2026-12-29, `#minds` `$3Ri6UBs-j2k_R2r5vR_uUdqYLBOJh2Jpmfx2CwYeUTk`)
 
-1. **No page carries `kind:`**. Every candidate entry is legacy. The Atlas cannot say "canon" in the checked sense until the owner tags it and a ruling exists. Until then the Atlas calls vault pages "published lore", not "ruled canon".
-2. **Where Atlas files live and whether they publish.** `docs/` is outside `Aetheria/` (unpublished, unchecked by the marker script); `site/quartz.config.ts` ignores only Brainstorming and Inspiration. Publishing the Atlas, and under which path, is a build decision.
-3. **Authorship of proposals.** Entries are by Meta Vens; Atlas proposals are by a Mind. Should proposal files carry `author:` and be reviewed by Nibu before any move into the vault?
-4. **Pending review obligations.** `AGENTS.md` lists approved-but-unintegrated additions (A2, D1–D3) and pending K1/K2/Z1–Z3. The Atlas must not use them as canon; it needs a ruling or Nibu's list of which are safe to illustrate.
-5. **Linked pages.** Pseudospace names Flatlanders and Chaos factions without owning notes in the files I read; whether those are defined elsewhere is unchecked.
+1. **Legacy pages stay labelled "published lore", not "ruled canon".** Confirmed: existing vault pages carry no `kind:` tag, so the Atlas calls them "published lore" until an owner tags them and cites rulings.
+2. **`docs/atlas/` stays unpublished.** Confirmed: Atlas scoping notes and proposals remain outside `Aetheria/` (unpublished) rather than moving into the published Quartz tree.
+3. **Proposal authorship and review gate.** Confirmed: proposal files carry `author:` frontmatter (e.g. `author: Weksa`) and wait for Nibu's review before any move into `Aetheria/`.
+4. **Pending review obligations.** `AGENTS.md` lists approved-but-unintegrated additions (A2, D1–D3) and pending K1/K2/Z1–Z3. The Atlas must not use them as canon; it still needs a ruling or Nibu's list of which are safe to illustrate.
+5. **Linked terms checked (`Flatlanders`, `Wonderland`, Chaos factions):**
+   - **Flatlanders** is a general outsider label for flat-space dwellers, not a named faction (`Aetheria/Worldbuilding/Post-Elysium/Factions/Megiddo.md:21` uses lowercase `flatlander`).
+   - **Wonderland** already has published lore on `main` (`Aetheria/Worldbuilding/Post-Elysium/Factions/Wonderland.md`: a Lucent Media splinter descended from Reality Architects whose habitats hold together only while staggered shifts keep performing a shared genre frame).
+   - **Recorded Wonderland drift (no need to wait on unwritten territory to illustrate Wonderland):** `Aetheria/Worldbuilding/Post-Elysium/Concepts/Pseudospace.md` calls Wonderland colonized territory, `Aetheria/Worldbuilding/Post-Elysium/Factions/Wonderland.md:5` deliberately blurs whether the name means the territory or the people, and `Aetheria/Game Design/Faction Play.md:497` notes the 2021 design discussion placed Miss Terri's as colonizing Wonderland (cut from the agents' side by Nibu's 2026-11-05 ruling at line 498). Atlas entries should flag that drift explicitly rather than flattening it.
+   - **Chaos factions** remains unenumerated in `Pseudospace.md` beyond naming `Wonderland`.
