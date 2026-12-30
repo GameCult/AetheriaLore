@@ -5383,9 +5383,6 @@ They enjoyed it anyway.
 
 Sable felt the ship’s cognition around them: fast, legible, responsive.
 
-Exit code: 0
-Wall time: 0.4 seconds
-Output:
 ### Chapter 17: Exact Wrongness
 
 **Sable**
