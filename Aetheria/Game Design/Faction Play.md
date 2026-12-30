@@ -323,6 +323,8 @@ Every headline quirk, its tell, and the adjustment it forces:
 
 ### Fork: Inter-Faction Relations
 
+> **Status (implemented):** Option B is built in `GameCult/Aetheria` under ruling `faction-relations-field`. `Faction.Relations` occupies `Key(16)` (`Assets/Scripts/ServerShared/Corporations.cs:54-55`), and `Entity.GetFactionRelationship` delegates non-player lookups to `Entity.Regard` (`Assets/Scripts/ServerShared/Entity.cs:1703-1723`); the old `// TODO: Inter-faction relationships` comment is gone.
+
 Cross-faction play needs NPC factions to tolerate, police, and fight each other, and today they cannot: every NPC faction is Neutral to every other. Two ways to fill the existing `// TODO: Inter-faction relationships` in `Entity.GetFactionRelationship`:
 
 - **A. Derive relations from `Allegiance`.** No new field. Fails on the cases that matter most: pirates buy everyone's gear and are hostile to all; Zhestokost and Miss Terri's could buy from each other and still be at war.
