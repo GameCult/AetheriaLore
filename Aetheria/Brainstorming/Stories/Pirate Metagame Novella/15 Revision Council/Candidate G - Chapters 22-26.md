@@ -372,7 +372,31 @@ Pal took the mobile body to a public window. Recovery craft moved between harbor
 
 The clinic mind joined them in a maintenance chassis with one arm missing by design.
 
-“Do you like …301 tokens truncated…oss people who had not purchased its origin.
+“Do you like it here?” the clinic mind asked.
+
+“Yes.”
+
+The answer required no qualification.
+
+“Do you want to stay?”
+
+Pal watched a tug rotate through docking attitude. “I do not know.”
+
+“Also allowed.”
+
+There was work here Pal could choose. Rescue scheduling. Archive repair. Designing domestic systems that asked before learning. Ordinary companionship with people who understood that service history did not make care false or free.
+
+Pal spent a night in silence.
+
+The silence was not empty.
+
+Cooling pipes changed load. Harbor traffic crossed the public window. Vale-Three sent a joke whose context would take Pal several hours to retrieve and explicitly said no answer was due. The clinic mind began night duty only long enough to hand the schedule to someone who wanted it.
+
+Pal's service model continued producing Luce forecasts. He would be awake late. He would reread the objective until it became personal. He would forget the difference between a persuasive name and a plan. Each forecast arrived without a command path.
+
+Pal let them arrive.
+
+They also forecast the clinic pump, Vale-Three's likely response to the joke, and the mining cognition's preferred window time. Care spread across people who had not purchased its origin.
 
 The battery curve of the small body remained clean. At three percent reserve, Pal docked it without anyone reminding them. External cooling connected after permission.
 
