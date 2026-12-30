@@ -25,7 +25,7 @@ The demo cast is:
 - **Lucent Media:** neutral, bringing spectacle to the region.
 - **Aeronautics Unlimited:** neutral, providing a familiar baseline among the other factions.
 
-The current scenario source starts the player at the entrance in a Longinus hull; the release brief names a Pirate-made starter hull, so the starting ship's maker needs resolution (see [[Implementation Signals]]). During the run, players travel between zones, decide when to engage, and manage the ship's weapons, heat, visibility, damage, and remaining equipment. The boss blocks the exit. Destroying it opens the route to the gate; reaching the exit wins the run. Ship destruction ends it in defeat.
+The demo starts the player at the entrance in the authored Longinus hull of Starter (ruling `demo-start-hull-longinus`, which superseded the earlier Pirate-made starter hull wording in the release brief; see [[Implementation Signals]]). During the run, players travel between zones, decide when to engage, and manage the ship's weapons, heat, visibility, damage, and remaining equipment. The boss blocks the exit. Destroying it opens the route to the gate; reaching the exit wins the run. Ship destruction ends it in defeat.
 
 Stations make the run about more than combat. The release target includes buying equipment, selling recovered goods, repairing damage, and carrying credits through save and Continue. Loot can become money for repairs or a better fit, while damage and heat make each additional fight a decision about how much ship remains for the crossing.
 

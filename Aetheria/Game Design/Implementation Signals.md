@@ -31,6 +31,6 @@ The release target explicitly leaves authored narrative, storylets, Ink beats, m
 
 The game-design pages in this vault describe broader system intent. [[End of the Line|Aetheria: Terminus]] owns the product and demo description; [[Action RPG Layer]], [[Heat, Stealth, and Detection]], [[Gravity and Locomotion]], [[Faction Play]], and [[Economy and Production]] own the relevant play systems. Treat details in those design notes as design unless this dated source map records the behavior as inspected and the relevant test or build has actually been checked.
 
-## Open Source/Design Mismatch
+## Resolved Source/Design Mismatch
 
-The release target says the New Game ship is made by the Pirates. The inspected scenario test instead requires a Longinus made by Alakrita, with no player faction assigned. Resolve this with the product owner before writing player-facing release copy about the starting hull or changing either claim. The source test describes the current scenario contract; it does not silently rewrite the release target.
+The older wording in `docs/aetheria-release-target.md` said the New Game ship is made by the Pirates. Ruling `aetheria-release:ruling:demo-start-hull-longinus` (cited in `DemoTerminus.cs` and `docs/research/2026-10-18-faction-form-language-prior-art.md`) superseded that: the player, who is not a Pirate, flies the authored Longinus of Starter (made by Alakrita). The matching update to `docs/aetheria-release-target.md` is tracked alongside this note.
