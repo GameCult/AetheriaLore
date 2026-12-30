@@ -416,7 +416,7 @@ A player crossing between two factions' space should see the change before any i
 
 ## Lore Change Proposals
 
-*Staying here for now. Each accepted proposal moves to its faction note only once its ruling exists in the mind; until the ruling ids are posted, the text stays on this page.*
+*All five ruling ids are posted below (lines 425–438); accepted proposals stay summarized here until copied or folded into their individual faction notes (Megiddo is already recorded in [[Worldbuilding/Post-Elysium/Factions/Megiddo|Megiddo]]).*
 
 These bend or extend the faction notes. Each needs the setting owner's ruling:
 
